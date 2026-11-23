@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Tributário",
+    "titulo": "Câmara vota hoje regra que trava uso de créditos tributários por empresas",
+    "fonte": "Jornal Contábil",
+    "data": "23 Nov",
+    "resumo": "Projeto do ajuste fiscal, com votação marcada para esta segunda, dá ao governo poder de limitar a compensação de créditos tributários federais usados por empresas.",
+    "conteudo": "O projeto de ajuste fiscal do governo (PLP 299/2026), aprovado pelo Senado em 18 de novembro, chega à Câmara dos Deputados para votação nesta segunda-feira (23), em sessão extraordinária convocada pelo presidente Hugo Motta. Além do corte em benefícios já noticiado, o texto autoriza o Poder Executivo a limitar a compensação de débitos tributários federais com créditos de PIS/Cofins e de outras contribuições, restrição que o governo estima render entre R$ 12,8 bilhões e R$ 18,3 bilhões dentro do pacote de R$ 60 bilhões previsto para 2027. O relator Mauro Benevides Filho (União-CE) manteve o texto do Senado sem mudanças para evitar que o projeto volte para nova análise na Casa; entidades como Fiesp e CNA assinam manifesto contra o artigo, mesmo após o Senado abrir uma exceção parcial para créditos de PIS/Cofins.\n\nPara empresas que acumulam créditos tributários federais — caso comum entre exportadoras, indústrias com saldo de PIS/Cofins e negócios com créditos reconhecidos na Justiça —, a mudança pode travar ou atrasar o uso desse dinheiro para quitar outros tributos, afetando diretamente o caixa. Vale revisar com o contador, ainda antes do fechamento do ano, quanto do crédito acumulado da empresa pode ficar sujeito ao novo limite e ajustar a projeção de capital de giro para 2027 em vez de contar com a compensação integral e imediata desses valores.",
+    "url": "https://jornalcontabil.com.br/noticia/plp-299-2026-alerta-para-aumento-de-impostos-e-impactos-nas-empresas/",
+    "posicao": 1,
+    "batch_date": "2026-11-23"
+  },
+  {
+    "tag": "Inflação",
+    "titulo": "Focus reduz projeção de inflação para 2026, mas eleva a de 2027",
+    "fonte": "Gazeta do Povo",
+    "data": "23 Nov",
+    "resumo": "Boletim do Banco Central mostra mercado mais otimista com os preços neste ano, mas prevendo um 2027 mais apertado, com Selic também revisada para cima.",
+    "conteudo": "O Boletim Focus divulgado pelo Banco Central na segunda-feira (16/11), com base em 13/11, mostra a projeção de IPCA para 2026 recuando de 5,22% para 5,11% — primeira queda da série após semanas seguidas de alta —, enquanto a estimativa para 2027 subiu de 4,90% para 5,00%, quinta alta seguida. A mediana da Selic para o fim de 2026 permaneceu em 13,75% ao ano, mas a projeção para o fim de 2027 avançou de 12,50% para 12,75%, sinalizando que o mercado financeiro espera um ciclo de corte de juros mais lento e menos intenso do que apostava semanas atrás.\n\nA combinação de inflação mais alta e Selic mais resistente em 2027 é um alerta para quem monta o planejamento financeiro do ano que vem: o custo do crédito deve cair mais devagar do que o mercado imaginava há poucas semanas. Vale revisar contratos e reajustes atrelados à inflação pensando num IPCA mais perto de 5% do que de 4% em 2027, e evitar travar hoje uma dívida de longo prazo apostando numa Selic baixa que, pelos novos números, deve demorar mais para chegar.",
+    "url": "https://www.gazetadopovo.com.br/economia/mercado-eleva-previsao-de-inflacao-para-2027-e-reduz-estimativa-para-2026/",
+    "posicao": 2,
+    "batch_date": "2026-11-23"
+  },
+  {
+    "tag": "Reforma",
+    "titulo": "CGIBS ajusta regulamento do IBS e dá mais um mês para a DeRE",
+    "fonte": "LegisWeb",
+    "data": "23 Nov",
+    "resumo": "Comitê Gestor aprovou mudanças na 2ª versão do regulamento do novo imposto sobre consumo e prorrogou por um mês a declaração obrigatória do setor financeiro.",
+    "conteudo": "O Comitê Gestor do IBS (CGIBS) aprovou, em reunião ordinária em Joinville (SC), ajustes em três artigos do regulamento do novo imposto ligados ao setor financeiro, incorporando sugestões técnicas da Procuradoria-Geral da Fazenda Nacional e da Receita Federal, e prorrogou por um mês o prazo da DeRE — a obrigação acessória que recai sobre bancos, planos de saúde e empresas de loteria e concursos de prognósticos. O colegiado também aprovou regras de transição para o CNPJ de produtores rurais e transportadores autônomos, movimentos que fazem parte do ajuste fino da segunda versão do regulamento do IBS e da CBS antes da entrada em vigor plena da reforma tributária do consumo, prevista para janeiro de 2027.\n\nPara negócios do setor financeiro, planos de saúde ou que atuam com concursos de prognósticos, a prorrogação da DeRE dá um fôlego extra para ajustar sistemas e levantar as informações exigidas sem risco de multa pelo atraso. Produtor rural e transportador autônomo que ainda não regularizou o CNPJ também ganham uma regra de transição mais clara — vale conferir com o contador se o negócio se enquadra em alguma dessas mudanças, já que o cronograma da reforma tributária do consumo segue sendo ajustado mês a mês até a implementação completa em 2027.",
+    "url": "https://legisweb.com.br/noticia/?id=34822",
+    "posicao": 3,
+    "batch_date": "2026-11-23"
+  },
+  {
+    "tag": "Crédito",
+    "titulo": "Fintech Robbin capta US$ 108 milhões para financiar crédito B2B",
+    "fonte": "Startupi",
+    "data": "23 Nov",
+    "resumo": "Startup digitaliza o cartão que indústrias como Chilli Beans e Malwee oferecem a lojistas, com rodada seed e um fundo de recebíveis de US$ 100 milhões.",
+    "conteudo": "A fintech brasileira Robbin levantou US$ 108 milhões para expandir sua plataforma de crédito B2B, somando uma rodada seed de US$ 8 milhões — colíder por Canary, Atlântico e Caravela, com participação de AB Seed, Norte Ventures, Clocktower e Tomorrow Capital — e um FIDC de US$ 100 milhões estruturado com a Augme, gestora da XP Investimentos. O fundo financia só as operações de crédito da plataforma: cartões virtuais co-branded que indústrias como Chilli Beans, Malwee, Baterias Moura, Cantu e Brinox oferecem a seus lojistas e revendedores para financiar a reposição de estoque, enquanto o dinheiro da rodada seed vai para a plataforma de pagamentos com IA e agentes de automação financeira da empresa.\n\nPara o lojista que revende produto de uma indústria parceira, vale perguntar ao fornecedor se ele já oferece ou está testando esse tipo de cartão de crédito próprio para compra de mercadoria — pode ser uma linha mais barata e mais fácil de aprovar do que crédito bancário tradicional para repor estoque. Já para quem fabrica e vende por meio de uma rede de revendedores, embarcar um crédito desenhado para financiar a cadeia de distribuição é um jeito de sustentar vendas no canal sem assumir diretamente o risco de inadimplência do lojista.",
+    "url": "https://startupi.com.br/robbin-capta-us-108-milhoes/",
+    "posicao": 4,
+    "batch_date": "2026-11-23"
+  },
+  {
     "tag": "Fiscal",
     "titulo": "Câmara vota ajuste fiscal nesta segunda com corte dobrado em benefícios",
     "fonte": "Gazeta do Povo",
@@ -130,49 +174,5 @@
     "url": "https://startups.com.br/negocios/varejo/para-caito-maia-o-credito-do-varejo-mudou-de-balcao/",
     "posicao": 4,
     "batch_date": "2026-11-20"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Senado aprova ajuste fiscal por 69 votos a 2; texto agora vai à Câmara",
-    "fonte": "Mixvale",
-    "data": "19 Nov",
-    "resumo": "Em turno suplementar, Senado fechou acordo sobre Lei Kandir, diesel e supersalários e enviou o PLP 299/2026 à Câmara dos Deputados.",
-    "conteudo": "O Senado concluiu nesta quarta-feira (18) a votação do PLP 299/2026, projeto de ajuste fiscal do governo, aprovando o texto em turno suplementar por 69 votos a 2, com uma abstenção — resultado bem mais tranquilo do que os 45 a 31 do texto-base, aprovado em 12 de novembro. Para fechar o acordo, o relator Eduardo Braga (MDB-AM) cedeu em pontos sensíveis: manteve os repasses da Lei Kandir a estados e municípios sem o corte que o texto original previa, autorizou deduzir até R$ 10,5 bilhões gastos em 2026 com a subvenção ao diesel da meta fiscal do ano, e aceitou emenda que reduz de 120 para 60 dias o prazo para o Congresso regulamentar o teto dos supersalários do funcionalismo. O projeto segue agora para a Câmara, onde o deputado Mauro Benevides Filho (União-CE) é o relator, com votação prevista até a próxima terça-feira (24).\n\nPara quem empreende, o principal efeito indireto é sobre o espaço fiscal do governo para 2027: o pacote pretende gerar até R$ 56 bilhões em economia e ajuste de receita, o que tende a pesar na definição dos próximos passos da reforma tributária e no humor do mercado com os juros. Negócio que fornece para estado ou município ligado à exportação, setor que usava a Lei Kandir como argumento de pressão sobre caixa estadual, ganha mais previsibilidade; e quem opera com diesel subsidiado (transporte, agro) deve acompanhar se a União mantém o repasse sem atraso agora que a conta ficou fora da meta fiscal. Como o texto ainda pode mudar na Câmara, vale esperar a votação de terça antes de fazer qualquer aposta de planejamento baseada só no que já passou no Senado.",
-    "url": "https://www.mixvale.com.br/2026/11/18/senado-aprova-ajuste-fiscal-por-69-votos-a-2-e-envia-texto-a-camara/",
-    "posicao": 1,
-    "batch_date": "2026-11-19"
-  },
-  {
-    "tag": "Mercado",
-    "titulo": "Indicador do BC mostra economia encolhendo 0,9% no 3º trimestre",
-    "fonte": "Forbes Brasil",
-    "data": "19 Nov",
-    "resumo": "IBC-Br, a prévia oficial do PIB, recuou 0,9% entre julho e setembro, com queda em agropecuária, indústria e serviços.",
-    "conteudo": "O Banco Central informou, em 16 de novembro, que o IBC-Br — indicador usado como prévia do PIB — recuou 0,9% no terceiro trimestre de 2026 em relação ao trimestre anterior, já com ajuste sazonal, a maior retração trimestral do ano. A queda foi disseminada entre os três grandes setores: a agropecuária caiu 2%, a indústria recuou 1,1% e os serviços tiveram baixa de 0,5%. Mesmo com o tropeço do trimestre, o indicador ainda acumula alta de 1,4% tanto no ano quanto nos últimos 12 meses, e o resultado oficial do PIB, medido pelo IBGE, só sai em 2 de dezembro.\n\nComo o IBC-Br é um dos termômetros que o próprio Banco Central usa para calibrar a Selic, uma desaceleração como essa tende a reforçar o argumento de quem defende manter os juros altos por mais tempo — o que significa crédito e capital de giro caros por mais tempo também para quem empreende. Na prática, é hora de revisar a previsão de vendas do quarto trimestre com mais cautela, sobretudo em indústria e serviços, que respondem pela maior parte do recuo, e de evitar comprometer caixa com dívida nova enquanto a trajetória dos juros não ficar mais clara nas próximas decisões do Copom.",
-    "url": "https://forbes.com.br/forbes-money/2026/11/economia-brasileira-encolhe-09-no-3o-trimestre-aponta-banco-central/",
-    "posicao": 2,
-    "batch_date": "2026-11-19"
-  },
-  {
-    "tag": "Crédito",
-    "titulo": "Nubank bate recorde de lucro no 3T26, mas inadimplência também sobe",
-    "fonte": "Money Times",
-    "data": "19 Nov",
-    "resumo": "Lucro chegou a US$1,1 bi, alta de 31% em câmbio constante, enquanto atrasos acima de 90 dias passaram de 6,9% para 7,3% da carteira.",
-    "conteudo": "O Nubank reportou lucro líquido recorde de cerca de US$ 1,1 bilhão no terceiro trimestre de 2026, alta de 31% em câmbio constante sobre o mesmo período do ano anterior, com receita gerencial de US$ 6,26 bilhões (alta de 37%) e ROE de 32%. O balanço, divulgado nesta semana, também mostrou que a inadimplência de mais de 90 dias subiu de 6,9% no segundo trimestre para 7,3% no terceiro, acima do que parte do mercado projetava, enquanto os atrasos entre 15 e 90 dias ficaram em 4,9% da carteira.\n\nO dado importa além do balanço de um banco só: o Nubank hoje concentra uma fatia relevante do crédito a pessoa física e a pequenos negócios no Brasil, e inadimplência subindo nessa escala é sinal de que o consumidor e o pequeno empresário estão mais apertados para pagar em dia, mesmo com juro de cartão e de crédito pessoal entre os mais altos do mercado. Para quem vende a prazo ou fia para cliente final, vale reforçar a análise de crédito antes de ampliar limite ou prazo de pagamento, e não tratar a aprovação mais fácil de empréstimo como sinal de que o risco de atraso caiu — pelo contrário, ele está subindo.",
-    "url": "https://www.moneytimes.com.br/nubank-roxo34nu-lucro-bate-recorde-de-us-1-bilhao-no-3t26-alta-de-31/",
-    "posicao": 3,
-    "batch_date": "2026-11-19"
-  },
-  {
-    "tag": "Startups",
-    "titulo": "Nomad capta R$172 milhões com a Tether e dobra valuation para R$4 bi",
-    "fonte": "Startups.com.br",
-    "data": "19 Nov",
-    "resumo": "Fintech brasileira de conta global atraiu rodada Série C liderada pela Tether Capital e já soma 5 milhões de clientes.",
-    "conteudo": "A fintech brasileira Nomad, que oferece conta em dólar, cartão internacional e investimentos no exterior para brasileiros, anunciou em 16 de novembro uma rodada Série C de R$ 172 milhões liderada pela Tether Capital, com participação de Endeavor, Globo Ventures, Tiger Global e Spark Capital. A captação mais do que dobrou o valuation da empresa, para R$ 4 bilhões, e eleva para mais de R$ 800 milhões o total levantado desde a fundação, em 2020. A Nomad diz ter 5 milhões de clientes, mais de R$ 10 bilhões em ativos sob custódia e receita anualizada acima de R$ 880 milhões, tendo atingido EBITDA positivo em 2025.\n\nO caso mostra que o investidor ainda paga ágio alto por fintech brasileira focada em resolver uma dor concreta — levar dinheiro e investimento para fora do país com menos burocracia — desde que a empresa já mostre caixa saudável, não só crescimento. Para o pequeno empresário que exporta, recebe em dólar ou paga fornecedor no exterior, vale observar de perto esse tipo de serviço como alternativa à conta tradicional em banco múltiplo: tende a ficar mais barato e mais rápido abrir conta internacional nos próximos meses, à medida que mais capital entra nesse tipo de concorrente.",
-    "url": "https://startups.com.br/negocios/nomad-capta-r-172m-com-a-tether-e-mais-que-dobra-valuation-para-r-4b/",
-    "posicao": 4,
-    "batch_date": "2026-11-19"
   }
 ]
