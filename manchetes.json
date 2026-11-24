@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Fiscal",
+    "titulo": "Câmara aprova ajuste fiscal e trava alta de gastos em 2% ao ano",
+    "fonte": "Atlas Público",
+    "data": "24 Nov",
+    "resumo": "Texto-base do PLP 299/2026 passa por 353 votos a 128 e segue agora para sanção de Lula.",
+    "conteudo": "A Câmara dos Deputados aprovou nesta segunda-feira (23) o texto-base do PLP 299/2026, pacote de ajuste fiscal do governo, por 353 votos a 128, depois de o Senado ter concluído a tramitação em 18 de novembro. Entre os pontos aprovados, o crescimento real das despesas públicas fica limitado a 2% ao ano a partir de 2027 em exercícios sob contingenciamento, e até R$ 10,5 bilhões da subvenção ao diesel poderão ser deduzidos da meta fiscal de 2026. Em votação separada de destaques, o Plenário manteve o texto do Senado praticamente intacto, rejeitando por ampla margem as emendas da oposição; o projeto segue agora para sanção do presidente Lula, com ganho fiscal estimado pelo governo entre R$ 45,1 bilhões e R$ 56,1 bilhões para o resultado primário de 2027.\n\nPara quem empreende, a aprovação reduz um fator de incerteza que vinha pressionando juros e câmbio nas últimas semanas — regra fiscal mais clara tende a dar ao Banco Central mais espaço para começar a cortar a Selic ao longo de 2027. Ao mesmo tempo, o teto mais rígido de despesa sinaliza menos margem do governo para novos subsídios ou desonerações setoriais daqui para frente, o que reforça a importância de acompanhar de perto programas de crédito e incentivo que dependem do Orçamento, já que o espaço para ampliá-los ficou mais estreito.",
+    "url": "https://atlaspublico.com.br/camara/noticias/camara-aprova-plp-299-2026-com-regras-de-contingenciamento-104407",
+    "posicao": 1,
+    "batch_date": "2026-11-24"
+  },
+  {
+    "tag": "Mercado",
+    "titulo": "Dólar toca R$6 por minutos e Ibovespa cai pela 3ª sessão seguida",
+    "fonte": "InfoMoney",
+    "data": "24 Nov",
+    "resumo": "Moeda bateu a maior cotação intradiária desde abril de 2025 antes de perder força no fechamento de segunda.",
+    "conteudo": "O dólar comercial chegou a R$ 6,0055 durante o pregão desta segunda-feira (23), maior valor intradiário desde abril de 2025, mas devolveu parte da alta e fechou o dia em queda de 0,14%, a R$ 5,9262. O Ibovespa recuou 0,95%, a 164.796 pontos, terceira sessão seguida de perda, pressionado pela queda do petróleo no exterior — que penalizou as ações da Petrobras — e pela expectativa em torno da votação do pacote fiscal na Câmara. No mês, o índice acumula perda de 1,86%, mas ainda sobe 2,28% no ano.\n\nA oscilação acima de R$ 6, mesmo que por poucos minutos, é um alerta para quem compra insumo importado ou tem dívida em moeda estrangeira: mostra como o câmbio continua reagindo a cada notícia sobre o rumo fiscal do país. Negócios que dependem de importação ou de peças cotadas em dólar fazem bem em travar preço com o fornecedor e revisar proteção cambial enquanto essa volatilidade persistir, já que uma nova piora na percepção fiscal pode levar a moeda de volta à casa dos R$ 6 rapidamente.",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026/",
+    "posicao": 2,
+    "batch_date": "2026-11-24"
+  },
+  {
+    "tag": "Tributário",
+    "titulo": "Simples Nacional passa a exigir folha de 12 meses no PGDAS-D",
+    "fonte": "Fenacon",
+    "data": "24 Nov",
+    "resumo": "Mudança já vale na declaração de novembro e prepara terreno para as alíquotas de IBS e CBS nas notas fiscais.",
+    "conteudo": "A partir da competência de novembro de 2026, a Receita Federal passou a exigir que toda empresa optante pelo Simples Nacional informe no PGDAS-D a folha de salários dos últimos 12 meses, inclusive atividades que não se sujeitam ao Fator R. A mudança faz parte da atualização do programa para a reforma tributária do consumo e também elimina, na apuração mensal, a escolha entre regime de caixa e regime de competência. Os dados declarados vão servir de base para calcular as alíquotas efetivas de IBS e CBS que deverão constar nas notas fiscais eletrônicas emitidas pela empresa.\n\nNa prática, quem é optante do Simples precisa reunir agora, e não depois, os registros de folha de pagamento de todo o último ano para não travar a entrega da declaração mensal — erro ou atraso nessa informação pode distorcer o cálculo do Fator R e, a partir de 2027, as próprias alíquotas do novo imposto sobre consumo cobradas do cliente. Vale checar com o contador, ainda nesta semana, se o sistema de folha e o aplicativo do Simples da empresa já estão compatíveis com essa exigência antes do fechamento da competência de novembro.",
+    "url": "https://www.coad.com.br/home/noticias-detalhe/140785/pgdas-d-e-atualizado-para-atender-a-reforma-tributaria-a-partir-de-novembro-de-2026",
+    "posicao": 3,
+    "batch_date": "2026-11-24"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Fintech Nova capta US$ 24 milhões para unir cartão, Pix e boleto",
+    "fonte": "Startups.com.br",
+    "data": "24 Nov",
+    "resumo": "Rodada Série A liderada pelo fundo americano Canaan marca a entrada do investidor no mercado brasileiro.",
+    "conteudo": "A fintech brasileira Nova captou US$ 24 milhões, cerca de R$ 120 milhões, em rodada Série A liderada pelo fundo americano Canaan, que estreia assim no Brasil, com participação da Propel Ventures e aporte adicional dos já investidores Canary e Monashees. A empresa integra em um único aplicativo cartões de crédito de diferentes bancos via Open Finance, além de Pix e boleto, e afirma ter mais de 300 mil downloads, R$ 500 milhões em transações processadas e receita anualizada acima de R$ 60 milhões.\n\nO aporte mostra que investidores de fora continuam dispostos a apostar em fintech brasileira de meios de pagamento, mesmo num ano mais seletivo para captação de startup no país. Para o pequeno negócio, a Nova é um exemplo do tipo de ferramenta que tende a ganhar espaço: solução que junta crédito, Pix e checkout em um só lugar, prometendo reduzir atrito na hora de cobrar o cliente e organizar o fluxo de caixa do dia a dia.",
+    "url": "https://startups.com.br/negocios/rodada-de-investimento/nova-capta-us-24m-e-sai-do-stealth-para-conectar-credito-e-pagamentos/",
+    "posicao": 4,
+    "batch_date": "2026-11-24"
+  },
+  {
     "tag": "Tributário",
     "titulo": "Câmara vota hoje regra que trava uso de créditos tributários por empresas",
     "fonte": "Jornal Contábil",
@@ -130,49 +174,5 @@
     "url": "https://brasil61.com/n/empreendedoras-ganham-guia-gratuito-com-orientacoes-para-estruturar-negocios-cacb260289",
     "posicao": 4,
     "batch_date": "2026-11-21"
-  },
-  {
-    "tag": "Mercado",
-    "titulo": "Dólar fecha no maior nível em 19 meses e Ibovespa cai pela 2ª sessão",
-    "fonte": "InfoMoney",
-    "data": "20 Nov",
-    "resumo": "Moeda bateu R$5,9350 na quarta (18) e chegou a R$5,924 na quinta (19), enquanto a bolsa acumulou perda semanal de 3,53% com o noticiário fiscal no radar.",
-    "conteudo": "O dólar fechou a quarta-feira (18) em R$ 5,9350, alta de 1,16% no dia e o maior patamar de fechamento em 19 meses, e chegou a tocar R$ 5,924 na máxima da quinta-feira (19), segundo o InfoMoney. No mesmo pregão de quinta, o Ibovespa caiu 0,69%, a 166.376,43 pontos, fechando a semana com perda acumulada de 3,53% — o mercado segue monitorando a tramitação do pacote fiscal do governo no Congresso e o risco de o ajuste não ser suficiente para conter o gasto público em 2027.\n\nPara quem importa insumo, paga fornecedor em dólar ou tem dívida atrelada à moeda americana, essa alta encarece o custo em reais de um dia para o outro, e vale reprecificar contrato e revisar proteção cambial se a operação depende de câmbio importado. Quem exporta ou recebe em dólar, ao contrário, ganha margem extra enquanto a cotação seguir nesse patamar — mas, com bolsa em queda e câmbio nessa volatilidade, o mais seguro é evitar comprometer capital de giro em aposta de curto prazo até o mercado digerir os próximos passos do ajuste fiscal.",
-    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-19112026/",
-    "posicao": 1,
-    "batch_date": "2026-11-20"
-  },
-  {
-    "tag": "Crédito",
-    "titulo": "Febraban reduz projeção de crédito para empresas e vê inadimplência subir",
-    "fonte": "InfoMoney",
-    "data": "20 Nov",
-    "resumo": "Entidade cortou estimativa de crescimento do crédito livre a pessoa jurídica de 3,5% para 2,5% em 2026, citando juros altos e atraso em alta.",
-    "conteudo": "A Federação Brasileira de Bancos (Febraban) revisou para baixo, em pesquisa divulgada na quinta-feira (19), a projeção de crescimento do crédito em recursos livres para pessoa jurídica em 2026, de 3,5% para 2,5%, e reduziu também a estimativa para o total da carteira, de 8,9% para 8,6%. A entidade atribui o ajuste à combinação de juros ainda elevados com inadimplência em alta, enquanto o crédito direcionado a pessoa jurídica — puxado por programas oficiais para micro, pequenas e médias empresas — segue mais resiliente, com projeção de alta de 13,3%.\n\nNa prática, os bancos devem continuar mais seletivos e mais caros para conceder capital de giro e linhas livres neste fim de ano, o que reforça a importância de priorizar linha com aval de programa oficial para MPME, geralmente com taxa menor e prazo mais longo, em vez de recorrer a crédito rotativo ou cheque especial da empresa. Quem já tem empréstimo contratado com taxa pós-fixada também deve simular o efeito de uma Selic que não cede tão rápido quanto se esperava, e manter reserva de caixa maior do que o normal para não precisar renovar dívida cara no meio do caminho.",
-    "url": "https://www.infomoney.com.br/economia/pesquisa-da-febraban-mostra-carteira-credito-crescendo-menos-e-inadimplencia-em-alta/",
-    "posicao": 2,
-    "batch_date": "2026-11-20"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Avenia capta mais R$140 milhões e soma R$230 milhões captados em 2026",
-    "fonte": "Startups.com.br",
-    "data": "20 Nov",
-    "resumo": "Fintech de stablecoin, antes chamada BRLA, estendeu a rodada Série A liderada pela Lightspeed Faction para acelerar expansão na América Latina e nos EUA.",
-    "conteudo": "A Avenia, fintech de stablecoin antes chamada BRLA, anunciou uma extensão de R$ 140 milhões à sua rodada Série A, liderada pela gestora Lightspeed Faction, elevando para R$ 230 milhões o total captado pela empresa somente em 2026 — depois de uma primeira etapa da própria Série A, de cerca de R$ 90 milhões, fechada em fevereiro. A companhia opera emissão e movimentação de stablecoin atrelada ao real e vai usar o aporte para acelerar a expansão na América Latina e nos Estados Unidos.\n\nO caso confirma que gestoras internacionais continuam dispostas a apostar pesado em infraestrutura de stablecoin brasileira, num momento em que o dólar está caro e a demanda por proteção cambial cresce. Para o pequeno e médio empresário que recebe ou paga no exterior, vale observar de perto esse tipo de solução como alternativa às contas internacionais tradicionais: quanto mais capital entra nesse mercado, maior a chance de taxa de conversão e de transferência mais competitiva chegar ao varejo nos próximos meses.",
-    "url": "https://startups.com.br/negocios/rodada-de-investimento/avenia-estende-serie-a-e-soma-r-230m-captados-em-2026/",
-    "posicao": 3,
-    "batch_date": "2026-11-20"
-  },
-  {
-    "tag": "Franquias",
-    "titulo": "Chilli Beans usa venda do franqueado para destravar crédito negado por banco",
-    "fonte": "Startups.com.br",
-    "data": "20 Nov",
-    "resumo": "No Zoop Summit 2026, fundador da marca disse que 15% dos franqueados não conseguiam crédito bancário para comprar da franquia; solução interna já destravou 20% deles.",
-    "conteudo": "No Zoop Summit 2026, o fundador da Chilli Beans, Caito Maia, revelou que cerca de 15% dos quase 900 franqueados da marca estavam sem crédito bancário para comprar mercadoria da própria franqueadora — problema grave o bastante para a empresa montar um departamento interno só para tentar destravar esses casos junto a banco. A saída encontrada foi a Chilli Pay, solução de crédito desenvolvida com a fintech Zoop que usa o fluxo de vendas no cartão de cada loja como garantia, liberando limite de até 30% do faturamento registrado, sem depender da análise tradicional de crédito bancário. Segundo Maia, a ferramenta já destravou cerca de 20% dos franqueados que estavam impedidos de comprar, com a meta de chegar ao restante da rede.\n\nO caso ilustra uma saída cada vez mais comum para o aperto de crédito bancário que vem pressionando pequenos negócios: em vez de depender do banco tradicional, usar o próprio dado de venda — cartão, Pix, boleto — como garantia para liberar capital de giro. Para quem franqueia uma rede ou vende para revendedor, vale avaliar com a franqueadora ou com o fornecedor se existe, ou pode existir, esse tipo de linha baseada em faturamento; e para quem toca negócio próprio sem ligação com franquia, maquininha e adquirente que oferecem antecipação ou crédito via fluxo de cartão cumprem função parecida, geralmente com taxa mais previsível do que cheque especial ou cartão rotativo.",
-    "url": "https://startups.com.br/negocios/varejo/para-caito-maia-o-credito-do-varejo-mudou-de-balcao/",
-    "posicao": 4,
-    "batch_date": "2026-11-20"
   }
 ]
