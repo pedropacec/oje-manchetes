@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Política",
+    "titulo": "Haddad sinaliza saída do governo e banqueiro ganha força na Fazenda",
+    "fonte": "CNN Brasil",
+    "data": "24 Nov",
+    "resumo": "Ex-ministro disse a Lula que deve ficar fora do 4º mandato, abrindo espaço para Durigan continuar ou até um nome do mercado financeiro na pasta.",
+    "conteudo": "Nesta terça-feira (24), o ex-ministro da Fazenda Fernando Haddad sinalizou a Lula que não deve integrar a equipe do governo que toma posse em 2027 — decisão que auxiliares do Planalto tratam como ainda não definitiva. A fala fortalece a permanência de Dario Durigan, atual titular da Fazenda, no cargo, mas também abriu espaço nos bastidores para a cotação do banqueiro Luiz Carlos Trabuco Cappi, presidente do conselho do Bradesco, nome que ganhou força em reportagens paralelas na mesma semana. Lula pretende anunciar a equipe ministerial do quarto mandato até a primeira semana de dezembro, antes de viajar à Cúpula do Mercosul, em Montevidéu, nos dias 3 e 4.\n\nPara quem empreende, a demora na definição de quem comanda a Fazenda é mais um fator de incerteza num momento em que o mercado já tenta calibrar o ritmo de corte da Selic e o rumo da política fiscal para 2027. A simples especulação sobre um nome do mercado financeiro na pasta tende a ser lida como sinal de continuidade da agenda de ajuste fiscal, o que pode sustentar a confiança de investidores; já qualquer sinal de recuo nessa agenda tende a pressionar juros futuros e câmbio. Vale acompanhar os anúncios da primeira semana de dezembro antes de travar decisões de longo prazo que dependam do cenário de juros e crédito para 2027.",
+    "url": "https://www.cnnbrasil.com.br/politica/haddad-sinaliza-a-lula-disposicao-de-nao-integrar-equipe-ministerial/",
+    "posicao": 1,
+    "batch_date": "2026-11-26"
+  },
+  {
+    "tag": "Mercado",
+    "titulo": "Dólar cai a R$ 5,81 e Ibovespa sobe 1,58%, melhor dia em semanas",
+    "fonte": "B3 (Bora Investir)",
+    "data": "25 Nov",
+    "resumo": "Recuperação de Vale e Petrobras e leilão do Banco Central ajudaram a interromper sequência de quatro pregões de perdas na bolsa.",
+    "conteudo": "O dólar comercial fechou em queda de 1,58% nesta quarta-feira (25), cotado a R$ 5,8168, depois de ter oscilado perto de R$ 5,95 durante o pregão. O Ibovespa subiu 1,58%, encerrando o dia aos 166.684,61 pontos e interrompendo uma sequência de quatro pregões de perdas, impulsionado pela recuperação das ações de Vale e Petrobras e por um leilão do Banco Central que injetou cerca de US$ 2 bilhões no mercado de câmbio. O movimento também refletiu a queda dos juros futuros, com investidores reagindo às notícias sobre a composição do próximo governo e à sinalização fiscal do Planalto.\n\nA combinação de dólar mais baixo com bolsa em alta é um respiro depois de dias de nervosismo cambial, mas o histórico recente — com o dólar oscilando entre R$ 5,81 e quase R$ 6 em menos de uma semana — mostra que essa melhora pode não durar. Quem importa insumos ou tem contrato em moeda estrangeira faz bem em aproveitar a cotação mais baixa para travar parte da compra ou renovar proteção cambial, em vez de esperar uma queda ainda maior que o próprio mercado não cravou como tendência.",
+    "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-158-com-recuperacao-de-vale-e-petrobras-dolar-cai-a-r-581/",
+    "posicao": 2,
+    "batch_date": "2026-11-26"
+  },
+  {
+    "tag": "Fiscal",
+    "titulo": "Governo eleva previsão de déficit para R$ 89,3 bi, mas libera verba no Orçamento",
+    "fonte": "InfoMoney",
+    "data": "24 Nov",
+    "resumo": "Relatório bimestral do Ministério da Fazenda aumenta a estimativa de rombo nas contas de 2026, mas abre R$ 3,43 bi em despesas bloqueadas.",
+    "conteudo": "O relatório bimestral de receitas e despesas divulgado nesta terça-feira (24) pelo Ministério da Fazenda elevou a previsão de déficit primário de 2026 para R$ 89,3 bilhões, ante os R$ 80,9 bilhões estimados em setembro — alta puxada por um aumento de R$ 26,7 bilhões nas despesas primárias, parte dele ligado à ampliação do Bolsa Família. A receita líquida projetada também subiu, de R$ 2,587 trilhões para R$ 2,605 trilhões, beneficiada por uma sequência de arrecadações recordes. Com as exclusões já permitidas pela nova regra fiscal — caso da subvenção ao diesel —, o resultado considerado para a meta fica em déficit de cerca de R$ 77 bilhões, e o governo liberou R$ 3,43 bilhões em despesas que estavam bloqueadas, mantendo outros R$ 12,63 bilhões ainda congelados.\n\nPara o empresário, o dado mostra um governo que arrecada mais, mas também gasta mais — e segue usando brechas da própria regra fiscal para escapar de um corte de despesas mais agressivo. A liberação parcial de verba bloqueada é uma notícia de curto prazo positiva para quem depende de repasses, convênios ou contratos públicos, mas o aumento simultâneo do rombo reforça que o espaço fiscal para novos programas de crédito ou subsídio deve continuar escasso em 2027, o que pede cautela a quem planeja negócios que dependem de recursos públicos.",
+    "url": "https://www.infomoney.com.br/economia/governo-amplia-previsao-de-deficit-primario-para-2026/",
+    "posicao": 3,
+    "batch_date": "2026-11-26"
+  },
+  {
+    "tag": "Franquias",
+    "titulo": "Pequenos negócios são 88% das franquias no Brasil, mostra Sebrae",
+    "fonte": "Agência Sebrae",
+    "data": "24 Nov",
+    "resumo": "Levantamento com a ABF mostra que o setor faturou R$ 301,7 bi em 2025, mas carga tributária preocupa 55% dos franqueadores.",
+    "conteudo": "Levantamento do Sebrae com a Associação Brasileira de Franchising (ABF), feito pelo instituto Ipespe com 3.930 redes franqueadoras e divulgado novamente pela Agência Sebrae nesta terça-feira (24), mostra que microempresas e empresas de pequeno porte respondem por 88% das operações de franquia no país — o equivalente a cerca de 202 mil unidades e 1,76 milhão de empregos diretos. O setor faturou R$ 301,7 bilhões em 2025, alta de 10,5%, e 92% das redes ouvidas planejam abrir novas unidades nos próximos 12 meses, mesmo com 55% dos franqueadores citando a carga tributária, em especial as dúvidas da reforma tributária, como principal preocupação para o período.\n\nO retrato reforça a franquia como porta de entrada comum para quem quer empreender com um modelo de negócio já testado, em vez de abrir um negócio totalmente próprio do zero — mas a alta intenção de expansão das redes (92%) também significa mais concorrência por ponto comercial, franqueado qualificado e capital de giro no setor. Para quem avalia investir numa franquia, vale usar a proporção dominante de pequenos negócios no sistema como argumento de negociação por taxas e royalties mais compatíveis com o porte da operação, e perguntar diretamente ao franqueador como ele está se preparando para o impacto do IBS e da CBS no preço final ao consumidor.",
+    "url": "https://agenciasebrae.com.br/dados/com-88-das-operacoes-pequenos-negocios-sao-maioria-das-franquias-brasileiras/",
+    "posicao": 4,
+    "batch_date": "2026-11-26"
+  },
+  {
     "tag": "Fiscal",
     "titulo": "Lula sanciona ajuste fiscal sem vetos; nova lei já está em vigor",
     "fonte": "Câmara dos Deputados",
@@ -130,49 +174,5 @@
     "url": "https://startupi.com.br/robbin-capta-us-108-milhoes/",
     "posicao": 4,
     "batch_date": "2026-11-23"
-  },
-  {
-    "tag": "Fiscal",
-    "titulo": "Câmara vota ajuste fiscal nesta segunda com corte dobrado em benefícios",
-    "fonte": "Gazeta do Povo",
-    "data": "22 Nov",
-    "resumo": "Projeto aprovado pelo Senado chega à Câmara com votação marcada para segunda-feira (23), dobrando de 10% para 20% o corte em benefícios tributários federais.",
-    "conteudo": "O projeto de ajuste fiscal do governo (PLP 299/2026), aprovado pelo Senado em turno suplementar no dia 18 de novembro por 69 votos a 2, está na pauta da Câmara dos Deputados para votação nesta segunda-feira (23), segundo o presidente Hugo Motta. O relator Mauro Benevides Filho (União-CE) manteve o texto do Senado sem alterações para acelerar a tramitação — qualquer mudança agora obrigaria o projeto a voltar para análise do Senado. O texto dobra de 10% para 20% o corte linear sobre benefícios fiscais federais em vigor e limita a 2% ao ano o crescimento real das despesas primárias em anos de contenção de gastos, com impacto estimado pelo governo em até R$ 60 bilhões em 2027.\n\nPara quem tem empresa, o ponto que interessa é o corte nos benefícios: isenções e regimes tributários especiais hoje concedidos a setores específicos passam a pagar 20% da alíquota padrão, em vez dos atuais 10%, mudando a conta de imposto de negócios que dependem desses incentivos já no ano que vem. Vale checar com o contador se o setor do negócio está entre os beneficiados por algum desses regimes e simular o novo custo tributário antes de fechar o planejamento de 2027, em vez de esperar a sanção da lei para só então calcular o efeito no caixa.",
-    "url": "https://www.gazetadopovo.com.br/republica/motta-agenda-votacao-ajuste-fiscal-lula-camara-segunda-feira-23/",
-    "posicao": 1,
-    "batch_date": "2026-11-22"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "Mercado passa a apostar em Selic parada a 13,75% no Copom de dezembro",
-    "fonte": "SBT News",
-    "data": "22 Nov",
-    "resumo": "Analistas reduziram as apostas em novo corte e passaram a prever a taxa básica estável até o início de 2027, na última reunião do Copom no ano, em 8 e 9 de dezembro.",
-    "conteudo": "Depois de meses de expectativa por novos cortes, parte do mercado passou a trabalhar com a manutenção da Selic em 13,75% ao ano na última reunião do Copom em 2026, marcada para os dias 8 e 9 de dezembro. Segundo analistas consultados por veículos especializados, a taxa deve permanecer nesse nível também no início de 2027, revertendo projeções mais otimistas de corte feitas ainda no primeiro semestre.\n\nSelic parada por mais tempo significa crédito e capital de giro mais caros por mais tempo: quem contava com uma rodada de cortes para renegociar dívida ou tomar empréstimo mais barato no início do ano que vem precisa recalcular o prazo dessa conta. Vale repensar o momento de investimentos que dependem de financiamento bancário e priorizar linhas com taxa menor ou subsidiada, como as ligadas ao Pronampe, enquanto o custo do dinheiro não dá sinal de queda.",
-    "url": "https://sbtnews.sbt.com.br/noticia/economia/analistas-projetam-selic-estavel-em-13-75-no-inicio-de-2027",
-    "posicao": 2,
-    "batch_date": "2026-11-22"
-  },
-  {
-    "tag": "Crédito",
-    "titulo": "Demanda por crédito das empresas desacelera, mas pequenas resistem",
-    "fonte": "Jornal do Comércio",
-    "data": "22 Nov",
-    "resumo": "Levantamento da Serasa Experian, divulgado em 17/11, mostra procura por crédito crescendo 9,9% em 12 meses até setembro, ritmo bem menor que os 17,6% de julho.",
-    "conteudo": "Levantamento da Serasa Experian divulgado em 17 de novembro mostra que a procura das empresas brasileiras por crédito subiu 9,9% no acumulado de 12 meses até setembro — desaceleração forte frente aos 17,6% registrados em julho e aos 5,3% em agosto. Na comparação direta com setembro de 2025, o indicador avançou só 0,6%. Por setor, comércio (-1,4%) e indústria (-3,4%) recuaram na busca por crédito, enquanto serviços e agropecuária sustentaram o crescimento; no acumulado de 12 meses, foram as micro e pequenas empresas que mais buscaram crédito, com alta de cerca de 10%.\n\nO dado mostra duas velocidades dentro do mesmo cenário: negócio de comércio e de indústria já sente o crédito mais travado e os juros altos pesando na decisão de buscar financiamento, enquanto pequeno negócio de serviço ainda recorre mais ao crédito para sustentar a operação. Vale olhar o desempenho do próprio setor nesse recorte antes de decidir se é hora de buscar uma nova linha ou segurar o caixa — e, segundo a economista-chefe da Serasa, ainda é preciso acompanhar os próximos meses antes de confirmar se a desaceleração vai continuar.",
-    "url": "https://www.jornaldocomercio.com/economia/2026/11/1270851-serasa-experian-demanda-das-empresas-por-credito-segue-em-alta-mas-da-sinais-de-desaceleracao.html",
-    "posicao": 3,
-    "batch_date": "2026-11-22"
-  },
-  {
-    "tag": "Varejo",
-    "titulo": "CNC projeta R$ 11,5 bi em vendas na Black Friday, alta de só 1,8%",
-    "fonte": "Times Brasil",
-    "data": "22 Nov",
-    "resumo": "Com a data marcada para 27 de novembro, consultoria recomenda que o pequeno negócio negocie com fornecedores antes de entrar na guerra de desconto.",
-    "conteudo": "A Black Friday deste ano, no dia 27 de novembro, deve movimentar R$ 11,52 bilhões no varejo brasileiro, segundo projeção da Confederação Nacional do Comércio (CNC) — alta de apenas 1,8% sobre 2025, bem abaixo do avanço de 3,2% do ano passado. Levantamento do Sebrae-SP mostra que 59% dos consumidores que costumam comprar de pequenos negócios pretendem gastar mais neste ano, com ticket médio estimado em R$ 1.800 no período promocional.\n\nCom juros altos e consumidor mais endividado pressionando a margem, especialistas ouvidos pelo Times Brasil recomendam que o pequeno empresário negocie condições melhores com fornecedores antes de fechar os descontos, em vez de simplesmente cortar preço para competir com as grandes redes. Vale também definir um limite de desconto por produto já calculando o custo financeiro do prazo de pagamento ao cliente, para não entrar na data no vermelho mesmo com a demanda projetada para crescer menos do que no ano anterior.",
-    "url": "https://timesbrasil.com.br/brasil/pequenas-empresas-precisam-proteger-margens-e-negociar-fornecedores-na-black-friday-diz-sergio-all/",
-    "posicao": 4,
-    "batch_date": "2026-11-22"
   }
 ]
