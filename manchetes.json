@@ -1,6 +1,50 @@
 [
   {
     "tag": "Política",
+    "titulo": "Lula escolhe banqueiro Trabuco para comandar a Fazenda em 2027",
+    "fonte": "Gazeta do Povo",
+    "data": "26 Nov",
+    "resumo": "Presidente do conselho do Bradesco aceita convite para assumir o ministério no próximo mandato, e a bolsa tem a maior alta diária em meses.",
+    "conteudo": "Nesta quinta-feira (26), o presidente Luiz Inácio Lula da Silva confirmou o convite a Luiz Carlos Trabuco Cappi, presidente do conselho de administração do Bradesco, para comandar o Ministério da Fazenda a partir de 2027. O Palácio do Planalto confirmou a aceitação, e a escolha foi bem recebida por lideranças do Congresso, como o presidente do Senado, Davi Alcolumbre, mas gerou críticas da ala esquerda do PT e da oposição, que temem uma agenda mais alinhada ao mercado financeiro em detrimento de investimentos públicos e da política social. O mercado reagiu com força: o Ibovespa fechou o pregão em alta de cerca de 6%, acima dos 176 mil pontos, maior avanço diário em meses, puxado pelas ações do setor financeiro, enquanto o dólar recuou.\n\nPara quem empreende, a escolha de um nome de mercado para a Fazenda é lida como sinal de continuidade do ajuste fiscal e de disciplina nas contas públicas, o que tende a sustentar a confiança de investidores e pode abrir caminho para um ciclo de corte de juros mais consistente ao longo de 2027 — bom para quem depende de crédito para capital de giro ou expansão. Por outro lado, a reação forte e imediata do mercado também mostra como o humor dos investidores pode mudar rapidamente a cada notícia política; negócios que dependem de câmbio ou de juros futuros fazem bem em não travar decisões de longo prazo só com base no otimismo de um único dia, e acompanhar a formação do restante da equipe econômica até a posse em 2027.",
+    "url": "https://gazetadopovo.com.br/republica/governo-lula-anuncia-luiz-carlos-trabuco-para-o-ministerio-da-fazenda",
+    "posicao": 1,
+    "batch_date": "2026-11-27"
+  },
+  {
+    "tag": "Juros",
+    "titulo": "IGP-M sobe 0,99% em novembro e pressiona aluguel comercial",
+    "fonte": "InfoMoney",
+    "data": "27 Nov",
+    "resumo": "Índice usado para reajustar contratos de aluguel e serviços veio acima do esperado (0,94%) nesta sexta-feira (27).",
+    "conteudo": "O Índice Geral de Preços – Mercado (IGP-M), calculado pela FGV e divulgado nesta sexta-feira (27), subiu 0,99% em novembro, acima da expectativa do mercado, que era de alta de 0,94% no mês. O indicador acompanha oscilações de preços no atacado, na construção civil e ao consumidor, e é a referência mais comum para reajustar contratos de aluguel comercial e residencial, mensalidades de planos de saúde e parte dos contratos de prestação de serviço entre empresas.\n\nPara quem tem contrato de aluguel de loja, galpão ou escritório atrelado ao IGP-M, o resultado de novembro reforça a tendência de reajuste mais pesado no próximo aniversário do contrato — vale simular o impacto no custo fixo do negócio e, se possível, negociar com o locador um índice alternativo ou um teto de reajuste antes da renovação. Prestadores de serviço B2B que usam o IGP-M como referência em contratos também podem aproveitar o momento para repassar parte do reajuste ao cliente, desde que a cláusula permita e a negociação seja feita com antecedência, evitando surpresa no caixa no início de 2027.",
+    "url": "https://www.infomoney.com.br/mercados/trabuco-fazenda-desemprego-igp-m-agenda-27112026/",
+    "posicao": 2,
+    "batch_date": "2026-11-27"
+  },
+  {
+    "tag": "Varejo",
+    "titulo": "Black Friday mobiliza R$ 11,5 bi hoje, mas crédito caro freia alta",
+    "fonte": "CNC (Confederação Nacional do Comércio)",
+    "data": "27 Nov",
+    "resumo": "Projeção é a maior movimentação desde 2014, mas o crescimento de 1,8% fica bem abaixo dos 3,2% do ano passado, aponta a CNC.",
+    "conteudo": "A Black Friday de hoje (27) deve movimentar R$ 11,52 bilhões no varejo brasileiro, a maior cifra desde 2014, segundo projeção da Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC). O avanço de 1,8% em relação ao ano passado fica bem abaixo da alta de 3,2% registrada em 2025, e a entidade aponta o crédito caro como principal freio: a taxa média do crédito livre para pessoa física está em 61,7% ao ano, a maior para o período desde 2017, enquanto o endividamento das famílias limita a compra parcelada. Eletroeletrônicos e móveis/eletrodomésticos devem concentrar mais de 60% do faturamento da data.\n\nPara o pequeno varejista, o dado reforça que o consumidor está mais seletivo e sensível ao juro do parcelamento — vale evitar prazos muito longos sem taxa compatível e priorizar meios como Pix e cartão à vista, que não embutem o custo do crédito rotativo no preço final. Uma pesquisa paralela do Sebrae-SP mostra que 59% dos consumidores que compram de pequenos negócios pretendem gastar mais nesta Black Friday do que em 2025, sinal de que o pequeno comércio pode captar parte dessa demanda represada se investir em divulgação direcionada e em condições de pagamento mais simples do que a concorrência de grandes redes e plataformas internacionais.",
+    "url": "https://economicnewsbrasil.com.br/2026/11/13/black-friday-2026-queda-vendas-eletrodomesticos/",
+    "posicao": 3,
+    "batch_date": "2026-11-27"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Avra capta US$ 6 milhões para ampliar IA de crédito e antifraude",
+    "fonte": "Space Money",
+    "data": "26 Nov",
+    "resumo": "Rodada liderada pela gestora NXTP amplia o modelo de inteligência artificial da startup brasileira para análise de risco de PMEs além do crédito.",
+    "conteudo": "A startup brasileira Avra, que usa inteligência artificial para analisar risco de crédito de pequenas e médias empresas, anunciou nesta quinta-feira (26) a captação de US$ 6 milhões em uma rodada liderada pela gestora NXTP, com participação da aceleradora Endeavor, da Vivo Ventures, da ClockTower Ventures e da japonesa Credit Saison. O aporte vai financiar a expansão do modelo de IA da empresa para além da análise de crédito, incluindo detecção de fraude, hoje usado por clientes como Mercado Livre, Stone e Banco Votorantim para avaliar o risco de PMEs que vendem ou buscam crédito nessas plataformas.\n\nO caso mostra que, mesmo com juros altos no Brasil, segue havendo capital disponível para startups que resolvem um problema concreto de outras empresas — nesse caso, decifrar o risco de um público, as PMEs, que bancos tradicionais têm dificuldade de avaliar com os dados que já possuem. Para o pequeno empresário, a expansão de ferramentas assim tende a significar, na prática, análises de crédito mais rápidas e menos burocráticas na hora de pedir um empréstimo ou habilitar um limite em marketplaces e adquirentes que já usam esse tipo de tecnologia.",
+    "url": "https://www.spacemoney.com.br/tecnologia/avra-capta-us-6-milhoes-rodada-nxtp",
+    "posicao": 4,
+    "batch_date": "2026-11-27"
+  },
+  {
+    "tag": "Política",
     "titulo": "Haddad sinaliza saída do governo e banqueiro ganha força na Fazenda",
     "fonte": "CNN Brasil",
     "data": "24 Nov",
@@ -72,7 +116,7 @@
     "data": "25 Nov",
     "resumo": "Rodada liderada por investidora-anjo avalia a startup brasileira em US$ 6,5 milhões.",
     "conteudo": "A startup brasileira Zippy anunciou nesta terça-feira (24) a captação de US$ 490 mil em uma rodada pré-seed liderada pela investidora-anjo Müge Nallar Bouillon, com aporte adicional de US$ 150 mil da gestora Alexia Ventures. A rodada avalia a empresa em US$ 6,5 milhões e vai financiar o desenvolvimento de uma tecnologia de inteligência artificial multimodal voltada à proteção de crianças no ambiente digital.\n\nO aporte confirma que investidores continuam dispostos a apostar em teses de nicho com aplicação prática imediata, mesmo em rodadas pequenas — sinal de que negócios com solução bem definida para um problema específico ainda encontram capital, mesmo num cenário de juros altos que costuma esfriar o investimento em empresas em estágio inicial. Para empreendedores que buscam captar, o caso reforça a importância de mostrar um caminho claro de monetização e um problema concreto a resolver, já que tickets desse tamanho tendem a priorizar tração e clareza de proposta em vez de apenas potencial de mercado.",
-    "url": "https://startups.com.br/negocios/zippy-capta-pre-seed-e-aposta-em-ia-para-proteger-criancas-na-internet/",
+    "url": "https://startups.com.br/negocios/rodada-de-investimento/zippy-capta-pre-seed-e-aposta-em-ia-para-proteger-criancas-na-internet/",
     "posicao": 3,
     "batch_date": "2026-11-25"
   },
@@ -130,49 +174,5 @@
     "url": "https://startups.com.br/negocios/rodada-de-investimento/nova-capta-us-24m-e-sai-do-stealth-para-conectar-credito-e-pagamentos/",
     "posicao": 4,
     "batch_date": "2026-11-24"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Câmara vota hoje regra que trava uso de créditos tributários por empresas",
-    "fonte": "Jornal Contábil",
-    "data": "23 Nov",
-    "resumo": "Projeto do ajuste fiscal, com votação marcada para esta segunda, dá ao governo poder de limitar a compensação de créditos tributários federais usados por empresas.",
-    "conteudo": "O projeto de ajuste fiscal do governo (PLP 299/2026), aprovado pelo Senado em 18 de novembro, chega à Câmara dos Deputados para votação nesta segunda-feira (23), em sessão extraordinária convocada pelo presidente Hugo Motta. Além do corte em benefícios já noticiado, o texto autoriza o Poder Executivo a limitar a compensação de débitos tributários federais com créditos de PIS/Cofins e de outras contribuições, restrição que o governo estima render entre R$ 12,8 bilhões e R$ 18,3 bilhões dentro do pacote de R$ 60 bilhões previsto para 2027. O relator Mauro Benevides Filho (União-CE) manteve o texto do Senado sem mudanças para evitar que o projeto volte para nova análise na Casa; entidades como Fiesp e CNA assinam manifesto contra o artigo, mesmo após o Senado abrir uma exceção parcial para créditos de PIS/Cofins.\n\nPara empresas que acumulam créditos tributários federais — caso comum entre exportadoras, indústrias com saldo de PIS/Cofins e negócios com créditos reconhecidos na Justiça —, a mudança pode travar ou atrasar o uso desse dinheiro para quitar outros tributos, afetando diretamente o caixa. Vale revisar com o contador, ainda antes do fechamento do ano, quanto do crédito acumulado da empresa pode ficar sujeito ao novo limite e ajustar a projeção de capital de giro para 2027 em vez de contar com a compensação integral e imediata desses valores.",
-    "url": "https://jornalcontabil.com.br/noticia/plp-299-2026-alerta-para-aumento-de-impostos-e-impactos-nas-empresas/",
-    "posicao": 1,
-    "batch_date": "2026-11-23"
-  },
-  {
-    "tag": "Inflação",
-    "titulo": "Focus reduz projeção de inflação para 2026, mas eleva a de 2027",
-    "fonte": "Gazeta do Povo",
-    "data": "23 Nov",
-    "resumo": "Boletim do Banco Central mostra mercado mais otimista com os preços neste ano, mas prevendo um 2027 mais apertado, com Selic também revisada para cima.",
-    "conteudo": "O Boletim Focus divulgado pelo Banco Central na segunda-feira (16/11), com base em 13/11, mostra a projeção de IPCA para 2026 recuando de 5,22% para 5,11% — primeira queda da série após semanas seguidas de alta —, enquanto a estimativa para 2027 subiu de 4,90% para 5,00%, quinta alta seguida. A mediana da Selic para o fim de 2026 permaneceu em 13,75% ao ano, mas a projeção para o fim de 2027 avançou de 12,50% para 12,75%, sinalizando que o mercado financeiro espera um ciclo de corte de juros mais lento e menos intenso do que apostava semanas atrás.\n\nA combinação de inflação mais alta e Selic mais resistente em 2027 é um alerta para quem monta o planejamento financeiro do ano que vem: o custo do crédito deve cair mais devagar do que o mercado imaginava há poucas semanas. Vale revisar contratos e reajustes atrelados à inflação pensando num IPCA mais perto de 5% do que de 4% em 2027, e evitar travar hoje uma dívida de longo prazo apostando numa Selic baixa que, pelos novos números, deve demorar mais para chegar.",
-    "url": "https://www.gazetadopovo.com.br/economia/mercado-eleva-previsao-de-inflacao-para-2027-e-reduz-estimativa-para-2026/",
-    "posicao": 2,
-    "batch_date": "2026-11-23"
-  },
-  {
-    "tag": "Reforma",
-    "titulo": "CGIBS ajusta regulamento do IBS e dá mais um mês para a DeRE",
-    "fonte": "LegisWeb",
-    "data": "23 Nov",
-    "resumo": "Comitê Gestor aprovou mudanças na 2ª versão do regulamento do novo imposto sobre consumo e prorrogou por um mês a declaração obrigatória do setor financeiro.",
-    "conteudo": "O Comitê Gestor do IBS (CGIBS) aprovou, em reunião ordinária em Joinville (SC), ajustes em três artigos do regulamento do novo imposto ligados ao setor financeiro, incorporando sugestões técnicas da Procuradoria-Geral da Fazenda Nacional e da Receita Federal, e prorrogou por um mês o prazo da DeRE — a obrigação acessória que recai sobre bancos, planos de saúde e empresas de loteria e concursos de prognósticos. O colegiado também aprovou regras de transição para o CNPJ de produtores rurais e transportadores autônomos, movimentos que fazem parte do ajuste fino da segunda versão do regulamento do IBS e da CBS antes da entrada em vigor plena da reforma tributária do consumo, prevista para janeiro de 2027.\n\nPara negócios do setor financeiro, planos de saúde ou que atuam com concursos de prognósticos, a prorrogação da DeRE dá um fôlego extra para ajustar sistemas e levantar as informações exigidas sem risco de multa pelo atraso. Produtor rural e transportador autônomo que ainda não regularizou o CNPJ também ganham uma regra de transição mais clara — vale conferir com o contador se o negócio se enquadra em alguma dessas mudanças, já que o cronograma da reforma tributária do consumo segue sendo ajustado mês a mês até a implementação completa em 2027.",
-    "url": "https://legisweb.com.br/noticia/?id=34822",
-    "posicao": 3,
-    "batch_date": "2026-11-23"
-  },
-  {
-    "tag": "Crédito",
-    "titulo": "Fintech Robbin capta US$ 108 milhões para financiar crédito B2B",
-    "fonte": "Startupi",
-    "data": "23 Nov",
-    "resumo": "Startup digitaliza o cartão que indústrias como Chilli Beans e Malwee oferecem a lojistas, com rodada seed e um fundo de recebíveis de US$ 100 milhões.",
-    "conteudo": "A fintech brasileira Robbin levantou US$ 108 milhões para expandir sua plataforma de crédito B2B, somando uma rodada seed de US$ 8 milhões — colíder por Canary, Atlântico e Caravela, com participação de AB Seed, Norte Ventures, Clocktower e Tomorrow Capital — e um FIDC de US$ 100 milhões estruturado com a Augme, gestora da XP Investimentos. O fundo financia só as operações de crédito da plataforma: cartões virtuais co-branded que indústrias como Chilli Beans, Malwee, Baterias Moura, Cantu e Brinox oferecem a seus lojistas e revendedores para financiar a reposição de estoque, enquanto o dinheiro da rodada seed vai para a plataforma de pagamentos com IA e agentes de automação financeira da empresa.\n\nPara o lojista que revende produto de uma indústria parceira, vale perguntar ao fornecedor se ele já oferece ou está testando esse tipo de cartão de crédito próprio para compra de mercadoria — pode ser uma linha mais barata e mais fácil de aprovar do que crédito bancário tradicional para repor estoque. Já para quem fabrica e vende por meio de uma rede de revendedores, embarcar um crédito desenhado para financiar a cadeia de distribuição é um jeito de sustentar vendas no canal sem assumir diretamente o risco de inadimplência do lojista.",
-    "url": "https://startupi.com.br/robbin-capta-us-108-milhoes/",
-    "posicao": 4,
-    "batch_date": "2026-11-23"
   }
 ]
