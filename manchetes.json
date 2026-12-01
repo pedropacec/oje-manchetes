@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Mercado",
+    "titulo": "Ibovespa fecha novembro em alta de 6,2%; dólar sobe a R$ 5,57",
+    "fonte": "Money Times",
+    "data": "30 Nov",
+    "resumo": "Bolsa brasileira faz o melhor mês desde janeiro, mas o mercado agora vira o olho para a formação do novo ministério e do pacote fiscal de 2027.",
+    "conteudo": "O Ibovespa fechou o pregão de segunda-feira, 30 de novembro, com alta de 1,01%, aos 178.348 pontos, enquanto o dólar subiu 0,95% e terminou o dia em R$ 5,568, segundo o Money Times. Com o resultado, a bolsa brasileira encerrou novembro com ganho acumulado de 6,21%, a maior alta mensal desde janeiro, impulsionada pelo anúncio do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027. No mesmo pregão, papéis como Petrobras e Natura recuaram mais de 2%, puxados por rebaixamentos de bancos como JPMorgan e Santander.\n\nPara quem empreende, o movimento mostra um mercado mais otimista com a transição econômica, mas ainda nervoso com cada notícia sobre o pacote fiscal de 2027 e a nova equipe do Banco Central. Dono de negócio que importa insumos ou tem dívida em dólar ganha uma folga no custo agora, mas deve travar preços e contratos de câmbio enquanto a cotação está mais baixa, já que qualquer ruído nas próximas indicações pode reverter o movimento rapidamente.",
+    "url": "https://www.moneytimes.com.br/ibovespa-30-11-2026-davs/",
+    "posicao": 1,
+    "batch_date": "2026-12-01"
+  },
+  {
+    "tag": "Inflação",
+    "titulo": "IPCA-15 desacelera em novembro, mas inflação em 12 meses sobe a 4,64%",
+    "fonte": "Agência Brasil",
+    "data": "26 Nov",
+    "resumo": "Prévia da inflação de novembro veio mais fraca que o esperado, mas o indicador em 12 meses segue acima do teto da meta, a duas semanas da última decisão do Copom no ano.",
+    "conteudo": "O IPCA-15, prévia oficial da inflação, subiu 0,22% em novembro, desacelerando frente aos 0,32% de outubro e vindo abaixo da mediana de 0,37% estimada por 24 instituições consultadas pelo mercado, segundo o IBGE, em dados de 26 de novembro reproduzidos pela Agência Brasil. Apesar do resultado mensal mais ameno, o indicador acumulado em 12 meses subiu de 4,62% para 4,64%, ultrapassando o teto de 4,50% da meta contínua do Banco Central, pressionado por alta nos preços de tomate, cebola, carnes e arroz.\n\nCom a inflação ainda acima da meta a duas semanas da última reunião do Copom no ano, marcada para 8 e 9 de dezembro, o mercado trabalha com juros altos por mais tempo também em 2027. Na prática, isso significa crédito empresarial caro por mais alguns meses e custo de insumos alimentícios em alta, o que torna estratégico renegociar contratos com fornecedores e travar preços antes do fim do ano.",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ipca-15-teve-alta-de-022-em-novembro",
+    "posicao": 2,
+    "batch_date": "2026-12-01"
+  },
+  {
+    "tag": "Comércio Exterior",
+    "titulo": "Balança comercial soma superávit de US$ 74,3 bi no ano, alta de 34%",
+    "fonte": "Canal Rural",
+    "data": "20 Nov",
+    "resumo": "Saldo positivo do Brasil no comércio exterior segue em ritmo forte em 2026, mas o próprio governo já revisou a projeção de superávit para baixo.",
+    "conteudo": "A balança comercial brasileira registrou superávit de US$ 1,979 bilhão na segunda semana de novembro, com exportações de US$ 8,090 bilhões e importações de US$ 6,111 bilhões, segundo dados da Secex/MDIC divulgados pelo Canal Rural. No acumulado do ano até aquela semana, o saldo chegava a US$ 74,301 bilhões, 34,1% acima dos US$ 58,745 bilhões do mesmo período de 2025, mesmo com o Ministério do Desenvolvimento, Indústria, Comércio e Serviços já tendo revisado a projeção de superávit para 2026 de US$ 90 bilhões para US$ 84,4 bilhões.\n\nO fluxo forte de dólares do comércio exterior ajuda a manter o câmbio mais estável no fim do ano, o que é uma boa notícia para quem importa insumos ou equipamentos. Já para quem exporta, a revisão da projeção para baixo é um alerta de que o ritmo recorde de 2026 pode perder força em 2027, o que torna mais importante fechar contratos e travar preços agora, enquanto as condições externas ainda estão favoráveis.",
+    "url": "https://www.canalrural.com.br/economia/superavit-da-balanca-comercial-soma-us-1979-bilhao-na-2a-semana-de-novembro/",
+    "posicao": 3,
+    "batch_date": "2026-12-01"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Healthtech Rivio capta R$ 180 milhões e valuation passa de R$ 1 bi",
+    "fonte": "Startups.com.br",
+    "data": "04 Nov",
+    "resumo": "Healthtech que usa IA para gestão hospitalar dobrou de valor em menos de um ano e já nasce perto do status de unicórnio.",
+    "conteudo": "A Rivio, healthtech que usa inteligência artificial para otimizar a gestão de hospitais, fechou uma extensão de R$ 80 milhões em sua rodada Série A, somando R$ 180 milhões captados ao todo e elevando seu valuation para mais de R$ 1 bilhão, segundo o Startups.com.br, em matéria de 4 de novembro. A primeira parte da rodada, de R$ 100 milhões, veio em janeiro, liderada pela Monashees e pela Valor Capital Group, quando a empresa, fundada em 2025, valia pouco mais de R$ 500 milhões; a nova fase contou também com Positive Ventures e APL.\n\nO caso mostra que investidores continuam dispostos a apostar em soluções de IA aplicadas a problemas concretos de operação, como custos e eficiência hospitalar, mesmo em um ano mais seletivo para captações no Brasil. Para donos de negócio em saúde, tecnologia ou serviços B2B, o aprendizado é que soluções que comprovam ganho de eficiência operacional, e não apenas crescimento de usuários, têm sido o critério que mais abre porta de investidor hoje.",
+    "url": "https://startups.com.br/negocios/rodada-de-investimento/rivio-fecha-serie-a-de-r-180m-e-passa-de-r-1-bi-em-valuation/",
+    "posicao": 4,
+    "batch_date": "2026-12-01"
+  },
+  {
     "tag": "Câmbio",
     "titulo": "Dólar cai pela 4ª sessão seguida com efeito Trabuco no mercado",
     "fonte": "InfoMoney",
@@ -130,49 +174,5 @@
     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-faz-aceno-a-ajustes-e-diz-nao-poder-gastar-a-toa",
     "posicao": 4,
     "batch_date": "2026-11-28"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Lula escolhe banqueiro Trabuco para comandar a Fazenda em 2027",
-    "fonte": "Gazeta do Povo",
-    "data": "26 Nov",
-    "resumo": "Presidente do conselho do Bradesco aceita convite para assumir o ministério no próximo mandato, e a bolsa tem a maior alta diária em meses.",
-    "conteudo": "Nesta quinta-feira (26), o presidente Luiz Inácio Lula da Silva confirmou o convite a Luiz Carlos Trabuco Cappi, presidente do conselho de administração do Bradesco, para comandar o Ministério da Fazenda a partir de 2027. O Palácio do Planalto confirmou a aceitação, e a escolha foi bem recebida por lideranças do Congresso, como o presidente do Senado, Davi Alcolumbre, mas gerou críticas da ala esquerda do PT e da oposição, que temem uma agenda mais alinhada ao mercado financeiro em detrimento de investimentos públicos e da política social. O mercado reagiu com força: o Ibovespa fechou o pregão em alta de cerca de 6%, acima dos 176 mil pontos, maior avanço diário em meses, puxado pelas ações do setor financeiro, enquanto o dólar recuou.\n\nPara quem empreende, a escolha de um nome de mercado para a Fazenda é lida como sinal de continuidade do ajuste fiscal e de disciplina nas contas públicas, o que tende a sustentar a confiança de investidores e pode abrir caminho para um ciclo de corte de juros mais consistente ao longo de 2027 — bom para quem depende de crédito para capital de giro ou expansão. Por outro lado, a reação forte e imediata do mercado também mostra como o humor dos investidores pode mudar rapidamente a cada notícia política; negócios que dependem de câmbio ou de juros futuros fazem bem em não travar decisões de longo prazo só com base no otimismo de um único dia, e acompanhar a formação do restante da equipe econômica até a posse em 2027.",
-    "url": "https://gazetadopovo.com.br/republica/governo-lula-anuncia-luiz-carlos-trabuco-para-o-ministerio-da-fazenda",
-    "posicao": 1,
-    "batch_date": "2026-11-27"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "IGP-M sobe 0,99% em novembro e pressiona aluguel comercial",
-    "fonte": "InfoMoney",
-    "data": "27 Nov",
-    "resumo": "Índice usado para reajustar contratos de aluguel e serviços veio acima do esperado (0,94%) nesta sexta-feira (27).",
-    "conteudo": "O Índice Geral de Preços – Mercado (IGP-M), calculado pela FGV e divulgado nesta sexta-feira (27), subiu 0,99% em novembro, acima da expectativa do mercado, que era de alta de 0,94% no mês. O indicador acompanha oscilações de preços no atacado, na construção civil e ao consumidor, e é a referência mais comum para reajustar contratos de aluguel comercial e residencial, mensalidades de planos de saúde e parte dos contratos de prestação de serviço entre empresas.\n\nPara quem tem contrato de aluguel de loja, galpão ou escritório atrelado ao IGP-M, o resultado de novembro reforça a tendência de reajuste mais pesado no próximo aniversário do contrato — vale simular o impacto no custo fixo do negócio e, se possível, negociar com o locador um índice alternativo ou um teto de reajuste antes da renovação. Prestadores de serviço B2B que usam o IGP-M como referência em contratos também podem aproveitar o momento para repassar parte do reajuste ao cliente, desde que a cláusula permita e a negociação seja feita com antecedência, evitando surpresa no caixa no início de 2027.",
-    "url": "https://www.infomoney.com.br/mercados/trabuco-fazenda-desemprego-igp-m-agenda-27112026/",
-    "posicao": 2,
-    "batch_date": "2026-11-27"
-  },
-  {
-    "tag": "Varejo",
-    "titulo": "Black Friday mobiliza R$ 11,5 bi hoje, mas crédito caro freia alta",
-    "fonte": "CNC (Confederação Nacional do Comércio)",
-    "data": "27 Nov",
-    "resumo": "Projeção é a maior movimentação desde 2014, mas o crescimento de 1,8% fica bem abaixo dos 3,2% do ano passado, aponta a CNC.",
-    "conteudo": "A Black Friday de hoje (27) deve movimentar R$ 11,52 bilhões no varejo brasileiro, a maior cifra desde 2014, segundo projeção da Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC). O avanço de 1,8% em relação ao ano passado fica bem abaixo da alta de 3,2% registrada em 2025, e a entidade aponta o crédito caro como principal freio: a taxa média do crédito livre para pessoa física está em 61,7% ao ano, a maior para o período desde 2017, enquanto o endividamento das famílias limita a compra parcelada. Eletroeletrônicos e móveis/eletrodomésticos devem concentrar mais de 60% do faturamento da data.\n\nPara o pequeno varejista, o dado reforça que o consumidor está mais seletivo e sensível ao juro do parcelamento — vale evitar prazos muito longos sem taxa compatível e priorizar meios como Pix e cartão à vista, que não embutem o custo do crédito rotativo no preço final. Uma pesquisa paralela do Sebrae-SP mostra que 59% dos consumidores que compram de pequenos negócios pretendem gastar mais nesta Black Friday do que em 2025, sinal de que o pequeno comércio pode captar parte dessa demanda represada se investir em divulgação direcionada e em condições de pagamento mais simples do que a concorrência de grandes redes e plataformas internacionais.",
-    "url": "https://economicnewsbrasil.com.br/2026/11/13/black-friday-2026-queda-vendas-eletrodomesticos/",
-    "posicao": 3,
-    "batch_date": "2026-11-27"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Avra capta US$ 6 milhões para ampliar IA de crédito e antifraude",
-    "fonte": "Space Money",
-    "data": "26 Nov",
-    "resumo": "Rodada liderada pela gestora NXTP amplia o modelo de inteligência artificial da startup brasileira para análise de risco de PMEs além do crédito.",
-    "conteudo": "A startup brasileira Avra, que usa inteligência artificial para analisar risco de crédito de pequenas e médias empresas, anunciou nesta quinta-feira (26) a captação de US$ 6 milhões em uma rodada liderada pela gestora NXTP, com participação da aceleradora Endeavor, da Vivo Ventures, da ClockTower Ventures e da japonesa Credit Saison. O aporte vai financiar a expansão do modelo de IA da empresa para além da análise de crédito, incluindo detecção de fraude, hoje usado por clientes como Mercado Livre, Stone e Banco Votorantim para avaliar o risco de PMEs que vendem ou buscam crédito nessas plataformas.\n\nO caso mostra que, mesmo com juros altos no Brasil, segue havendo capital disponível para startups que resolvem um problema concreto de outras empresas — nesse caso, decifrar o risco de um público, as PMEs, que bancos tradicionais têm dificuldade de avaliar com os dados que já possuem. Para o pequeno empresário, a expansão de ferramentas assim tende a significar, na prática, análises de crédito mais rápidas e menos burocráticas na hora de pedir um empréstimo ou habilitar um limite em marketplaces e adquirentes que já usam esse tipo de tecnologia.",
-    "url": "https://www.spacemoney.com.br/tecnologia/avra-capta-us-6-milhoes-rodada-nxtp",
-    "posicao": 4,
-    "batch_date": "2026-11-27"
   }
 ]
