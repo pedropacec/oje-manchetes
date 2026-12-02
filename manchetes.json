@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Política",
+    "titulo": "Discurso de Trabuco frustra mercado; Ibovespa cai 2,08% e dólar sobe",
+    "fonte": "Gazeta do Povo",
+    "data": "01 Dez",
+    "resumo": "Primeiro discurso público do futuro ministro da Fazenda veio sem medidas concretas de ajuste fiscal e irritou investidores.",
+    "conteudo": "O banqueiro Luiz Carlos Trabuco, indicado para comandar o Ministério da Fazenda a partir de 2027, fez nesta terça-feira (1º), em almoço da Febraban, seu primeiro discurso público desde a confirmação no cargo — e frustrou o mercado por não detalhar medidas de ajuste fiscal. Ele prometeu \"cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida pública\", defendeu harmonia entre as políticas fiscal e monetária diante do presidente do Banco Central, Gabriel Galípolo, e disse que qualquer medida da Fazenda dependerá do aval do presidente Lula. Com a decepção, o Ibovespa caiu 2,08%, a 174.631 pontos, e o dólar subiu a R$ 5,586, revertendo parte do otimismo que havia levado a bolsa a fechar novembro com alta de 6,2%.\n\nPara o empreendedor, o episódio mostra que o mercado só deve relaxar quando houver sinalização concreta sobre corte de gastos e equipe econômica — até lá, câmbio e juros tendem a seguir voláteis a cada declaração de Brasília. Quem tem dívida ou compromissos em dólar, ou depende de insumos importados, faz bem em travar preços e evitar decisões de longo prazo baseadas na cotação de um único dia.",
+    "url": "https://www.gazetadopovo.com.br/economia/discurso-de-trabuco-frustra-mercado-e-aumenta-pressao-por-ajuste-fiscal/",
+    "posicao": 1,
+    "batch_date": "2026-12-02"
+  },
+  {
+    "tag": "PIB",
+    "titulo": "IBGE divulga hoje PIB do 3º trimestre com 1ª retração em cinco anos",
+    "fonte": "InfoMoney",
+    "data": "02 Dez",
+    "resumo": "Mercado projeta queda de 0,3% no trimestre, o que encerraria a mais longa sequência de crescimento já registrada pela série do IBGE.",
+    "conteudo": "O IBGE divulga nesta quarta-feira (2), às 9h, o Produto Interno Bruto do terceiro trimestre de 2026. A mediana das projeções de analistas aponta retração de 0,3% em relação ao segundo trimestre, o que seria a primeira queda trimestral em cinco anos e interromperia uma sequência de 20 trimestres consecutivos de crescimento — a mais longa da série histórica. As estimativas variam: XP e MAG Investimentos projetam -0,2%, o Itaú calcula -0,1%, enquanto a 4intelligence e a ASA apontam -0,3%; indicadores antecedentes como o IBC-Br (-0,9%) e o Monitor do PIB da FGV (-0,2%) também sinalizam fraqueza no período. Analistas atribuem a desaceleração aos juros ainda elevados, com a Selic em 13,75% ao ano após ter saído de 10,50% em 2024.\n\nPara quem empreende, uma eventual confirmação da retração reforça o que muitos negócios já sentem na ponta: demanda mais fraca e crédito caro pressionando vendas e caixa. Vale redobrar a atenção ao planejamento de estoque e fluxo de caixa para o início de 2027 e evitar comprometer capital de giro em expansões, já que o próprio governo revisou a projeção de crescimento de 2027 para baixo, de 2,3% para 1,8%.",
+    "url": "https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/",
+    "posicao": 2,
+    "batch_date": "2026-12-02"
+  },
+  {
+    "tag": "Câmbio",
+    "titulo": "Focus eleva projeção de dólar a R$ 5,60 e inflação a 5,17% para 2026",
+    "fonte": "Istoé Dinheiro",
+    "data": "30 Nov",
+    "resumo": "Boletim do Banco Central traz a 5ª alta semanal seguida na cotação do dólar e reduz a previsão de crescimento do PIB em 2027 para 0,9%.",
+    "conteudo": "O Boletim Focus divulgado pelo Banco Central em 30 de novembro mostrou a quinta elevação semanal consecutiva na projeção do dólar para o fim de 2026, agora em R$ 5,60 — ante R$ 5,34 quatro semanas antes. A estimativa de inflação (IPCA) também subiu, de 5,15% para 5,17%, bem acima do teto de 4,5% da meta. Já a Selic para o fim de 2026 ficou estável em 13,75% ao ano, e a previsão de crescimento do PIB para 2027 caiu de 2,3% para 0,9%, refletindo um cenário mais fraco para o próximo ano. A coleta de dados foi encerrada em 27 de novembro, um dia após o anúncio de Trabuco para a Fazenda.\n\nNa prática, o mercado está precificando um dólar mais caro e inflação mais persistente até o fim do ano, mesmo sem alta adicional de juros — o que mantém pressão sobre o custo de insumos importados e sobre o crédito para quem empreende. É um bom momento para revisar contratos de câmbio e repasses de preço antes do fechamento de 2026, já que as sucessivas revisões para cima indicam que o mercado não espera alívio rápido.",
+    "url": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar",
+    "posicao": 3,
+    "batch_date": "2026-12-02"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Agent.Shop capta R$ 12 milhões para vender via WhatsApp com IA nos EUA",
+    "fonte": "Exame",
+    "data": "01 Dez",
+    "resumo": "Rodada liderada pela Caravela Capital, com participação do fundo BB Ventures 2, eleva para R$ 17,5 milhões o total captado pela startup desde 2025.",
+    "conteudo": "A Agent.Shop, startup brasileira que usa agentes de inteligência artificial para fechar vendas por WhatsApp, anunciou em 1º de dezembro uma nova rodada de R$ 12 milhões (cerca de US$ 2 milhões), liderada pela Caravela Capital e com participação do fundo BB Ventures 2, ligado ao Banco do Brasil. O aporte soma-se a uma rodada seed anterior de R$ 5,5 milhões e eleva o total captado pela empresa a R$ 17,5 milhões desde 2025; os recursos vão para o desenvolvimento da plataforma e para testes em outros mercados, com os Estados Unidos como prioridade.\n\nO caso reforça uma tendência que já aparece em outras rodadas recentes no Brasil: investidores dispostos a apostar em ferramentas de IA que automatizam venda e atendimento no comércio, do varejo de rua ao e-commerce. Para o pequeno e médio empresário, é um sinal de que esse tipo de solução está amadurecendo e pode virar opção viável para reduzir custo de atendimento e aumentar conversão — vale acompanhar quando a tecnologia abrir para novos clientes no Brasil.",
+    "url": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/",
+    "posicao": 4,
+    "batch_date": "2026-12-02"
+  },
+  {
     "tag": "Mercado",
     "titulo": "Ibovespa fecha novembro em alta de 6,2%; dólar sobe a R$ 5,57",
     "fonte": "Money Times",
@@ -49,7 +93,7 @@
     "fonte": "InfoMoney",
     "data": "30 Nov",
     "resumo": "Moeda americana estende a queda hoje e amplia o alívio iniciado após a confirmação do novo ministro da Fazenda.",
-    "conteudo": "O dólar opera hoje, 30 de novembro, na quarta sessão seguida de queda, segundo o InfoMoney, aprofundando o movimento iniciado na sexta-feira (27/11), quando a moeda recuou cerca de 4% no dia e fechou a R$ 5,51 — uma queda acumulada de aproximadamente 7% na semana. O Ibovespa, que havia chegado a subir quase 4% no pregão de sexta, perdeu força ao longo da própria sessão e fechou perto dos 177 mil pontos. O movimento é atribuído pelo mercado à confirmação do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027, lida como sinal de continuidade na agenda fiscal.\n\nPara quem importa insumos, equipamentos ou componentes, a sequência de quedas do dólar reduz o custo de reposição de estoque no curto prazo, mas o próprio ritmo acelerado da queda mostra como a cotação pode reverter com a mesma velocidade diante de qualquer ruído político até a posse do novo ministro. Donos de negócio que compram em dólar fazem bem em aproveitar a janela para travar preços ou contratos de câmbio, em vez de apostar que o nível atual vai se manter até o fechamento do ano.",
+    "conteudo": "O dólar opera hoje, 30 de novembro, na quarta sessão seguida de queda, segundo o InfoMoney, aprofundando o movimento iniciado na sexta-feira (27/11), quando a moeda recuou cerca de 4% no dia e fechou a R$ 5,51 — uma queda acumulada de aproximadamente 7% na semana. O Ibovespa, que havia chegado a subir quase 4% no pregão de sexta, perdeu força ao longo da própria sessão e fechou perto dos 177 mil pontos. O movimento é atribuído pelo mercado à confirmação do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027, lida como sinal de continuidade na agenda fiscal.\n\nPara quem importa insumos, equipamentos ou componentes, a sequência de quedas do dólar reduz o custo de reposição de estoque no curto prazo, mas o próprio ritmo acelerado da queda mostra como a cotação pode reverter com a mesma velocidade diante de qualquer ruído político até a posse do novo ministro. Donos de negócio que dependem de câmbio ou de contratos futuros de juros fazem bem em travar parte da proteção aos preços atuais em vez de apostar que a trajetória de queda vai continuar no mesmo ritmo.",
     "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-30112026/",
     "posicao": 1,
     "batch_date": "2026-11-30"
@@ -130,49 +174,5 @@
     "url": "https://startups.com.br/negocios/nomad-capta-r-172m-com-a-tether-e-mais-que-dobra-valuation-para-r-4b/",
     "posicao": 4,
     "batch_date": "2026-11-29"
-  },
-  {
-    "tag": "Câmbio",
-    "titulo": "Dólar cai quase 4% e fecha a R$ 5,51 após confirmação de Trabuco",
-    "fonte": "InfoMoney",
-    "data": "28 Nov",
-    "resumo": "Moeda tem a quinta sessão seguida de queda e acumula recuo de 7% na semana, enquanto o Tesouro Direto também registra forte alta nos prefixados.",
-    "conteudo": "Nesta sexta-feira (27), o dólar comercial fechou a R$ 5,5156, queda de 4,03% no dia — a quinta sessão consecutiva de perdas da moeda, que acumula recuo de cerca de 7% só nesta semana. O movimento acompanha a confirmação de Luiz Carlos Trabuco Cappi para o Ministério da Fazenda a partir de 2027 e se soma à forte reação já registrada na quinta-feira (26), quando o Ibovespa havia avançado cerca de 6%. No Tesouro Direto, o título Prefixado 2032 chegou a cair 86 pontos-base na abertura do pregão, acionando um circuit breaker, e encerrou o dia com queda de 65 pontos-base.\n\nA queda acelerada do dólar é um alívio imediato para quem importa insumos, peças ou equipamentos cotados em moeda estrangeira, encurtando o custo de reposição de estoque justamente na reta final do ano. Mas a sequência de cinco pregões de queda também mostra como o humor do mercado pode mudar rápido em cima de uma única notícia política — por isso, negócios que dependem de câmbio ou de contratos futuros de juros fazem bem em travar parte da proteção aos preços atuais em vez de apostar que a trajetória de queda vai continuar no mesmo ritmo.",
-    "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-27112026/",
-    "posicao": 1,
-    "batch_date": "2026-11-28"
-  },
-  {
-    "tag": "Crédito",
-    "titulo": "Busca de micro e pequenas empresas por crédito desacelera, mostra Serasa",
-    "fonte": "Jornal do Comércio",
-    "data": "28 Nov",
-    "resumo": "Demanda das empresas por crédito acumula alta de 9,9% em 12 meses até setembro, abaixo dos 11,2% de agosto, em cenário de concessão mais restritiva.",
-    "conteudo": "Levantamento da Serasa Experian, divulgado nesta semana ao Jornal do Comércio, mostra que a busca das empresas brasileiras por crédito acumulou alta de 9,9% nos 12 meses até setembro de 2026 — ritmo menor que os 11,2% registrados até agosto, sinal de que a procura por recursos começa a perder força depois de meses resistindo aos juros altos. Entre os portes, micro e pequenas empresas continuam na liderança da demanda, com alta de 10,5% até julho, a maior entre todos os tamanhos de negócio, enquanto bancos e financeiras mantêm critérios de concessão mais seletivos.\n\nNa prática, o dado confirma o que muitos pequenos empresários já sentem no dia a dia: crédito mais caro, com análise mais rigorosa e prazos mais curtos. Para quem precisa de capital de giro para fechar o ano ou repor estoque depois da Black Friday, vale comparar propostas de pelo menos duas ou três instituições, priorizar linhas específicas para pequenos negócios — como as com aval de fundos garantidores — e negociar o pagamento a fornecedores com antecedência, em vez de recorrer ao cheque especial ou ao rotativo do cartão quando a conta não fecha.",
-    "url": "https://www.jornaldocomercio.com/economia/2026/11/1270851-serasa-experian-demanda-das-empresas-por-credito-segue-em-alta-mas-da-sinais-de-desaceleracao.html",
-    "posicao": 2,
-    "batch_date": "2026-11-28"
-  },
-  {
-    "tag": "Pagamentos",
-    "titulo": "Pagaleve capta R$ 250 milhões em FIDC para ampliar parcelamento via Pix",
-    "fonte": "TV Sim Brasil",
-    "data": "28 Nov",
-    "resumo": "Operação estruturada com coordenação do banco BV leva a mais de R$ 520 milhões o total já captado pela fintech no mercado de capitais.",
-    "conteudo": "A Pagaleve, fintech especializada em parcelamento de compras via Pix sem depender do limite do cartão de crédito, fechou uma nova emissão de Fundo de Investimento em Direitos Creditórios (FIDC) de R$ 250 milhões, com coordenação do banco BV. Somada a captações anteriores, a empresa já levantou mais de R$ 520 milhões no mercado de capitais para financiar sua carteira de crédito, em um momento em que projeta fechar 2026 com receita próxima de US$ 200 milhões.\n\nO caso ilustra como o parcelamento via Pix virou uma frente de disputa entre fintechs para oferecer ao varejista uma alternativa à maquininha de cartão, geralmente com taxas menores e sem travar o limite de crédito do cliente. Para quem vende on-line ou em loja física, vale avaliar esse tipo de solução como forma de aumentar o ticket médio e reduzir a dependência de poucas adquirentes, especialmente agora que o consumidor sai do período de Black Friday mais endividado e mais seletivo na hora de parcelar uma compra.",
-    "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/11/28/pagaleve-capta-250-milhoes-parcelamento-pix",
-    "posicao": 3,
-    "batch_date": "2026-11-28"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Lula defende ajuste fiscal e diz que governo não vai \"gastar à toa\"",
-    "fonte": "SBT News",
-    "data": "28 Nov",
-    "resumo": "Em discurso em Niterói nesta sexta (27), presidente sinalizou continuidade do aperto nas contas públicas e citou saúde, educação e economia digital como prioridades do próximo mandato.",
-    "conteudo": "Em discurso em Niterói nesta sexta-feira (27), o presidente Luiz Inácio Lula da Silva defendeu a continuidade do ajuste fiscal e afirmou que o governo \"não vai poder gastar dinheiro à toa\" a partir de 2027, no mesmo dia em que o mercado comemorava a confirmação de Luiz Carlos Trabuco para a Fazenda. Lula disse que pretende preservar investimentos em saúde e educação, mas citou a economia digital entre as prioridades do próximo mandato, reforçando o discurso de disciplina fiscal que vem sustentando a reação positiva de bolsa e câmbio nos últimos dias.\n\nPara quem empreende, a fala reforça a leitura de que o aperto fiscal deve continuar sendo a âncora da política econômica em 2027, o que tende a ajudar a confiança de investidores e a trajetória de juros no médio prazo — mas também sinaliza que programas de crédito, subsídio ou desoneração setorial dependentes de verba pública devem continuar disputados. Vale acompanhar se a menção à economia digital como prioridade vira política concreta de apoio a pequenos negócios digitais já no início do novo mandato.",
-    "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-faz-aceno-a-ajustes-e-diz-nao-poder-gastar-a-toa",
-    "posicao": 4,
-    "batch_date": "2026-11-28"
   }
 ]
