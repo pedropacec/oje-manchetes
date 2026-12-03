@@ -1,5 +1,49 @@
 [
   {
+    "tag": "PIB",
+    "titulo": "PIB brasileiro recua 0,4% no 3º trimestre, 1ª queda em cinco anos",
+    "fonte": "Agência IBGE Notícias",
+    "data": "02 Dez",
+    "resumo": "Resultado veio puxado pelos Serviços, surpreendeu o mercado e derrubou o Ibovespa mais de 1%, com o dólar voltando a subir.",
+    "conteudo": "O IBGE confirmou nesta quarta-feira (2) que o PIB brasileiro recuou 0,4% no terceiro trimestre de 2026 frente ao trimestre anterior, na série com ajuste sazonal — a primeira retração nessa comparação desde o segundo trimestre de 2021, encerrando uma sequência de 20 trimestres seguidos de crescimento, a mais longa já registrada pela série do instituto. A queda foi puxada pelos Serviços (-0,4%), com recuo em comércio, informação e administração pública, enquanto a Agropecuária seguiu em alta (6,5% em 12 meses) e a indústria extrativa cresceu 11,6% no mesmo período, impulsionada por petróleo e gás. Na comparação com o terceiro trimestre de 2025 a economia ainda cresceu 1,1%, e o PIB acumula alta de 1,9% no ano. O resultado, pior do que o mercado esperava, derrubou o Ibovespa 1,15%, a 172.625 pontos, com o dólar fechando em R$ 5,587.\n\nPara quem empreende, o recuo confirma que o desaquecimento sentido nas vendas no fim do ano não é impressão: a combinação de juros ainda em 13,75% com uma economia de serviços perdendo força tende a manter a demanda mais fraca pelo menos até o Copom se reunir em 9 de dezembro, reunião na qual o mercado não espera corte. Vale calibrar estoques e metas de vendas para o início de 2027 com um cenário mais conservador, em vez de apostar numa retomada rápida do consumo para fechar o caixa do ano.",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
+    "posicao": 1,
+    "batch_date": "2026-12-03"
+  },
+  {
+    "tag": "Fiscal",
+    "titulo": "Governo quer enviar novo pacote fiscal ao Congresso ainda em 2026, diz Durigan",
+    "fonte": "InfoMoney",
+    "data": "02 Dez",
+    "resumo": "Ministro afirma que a medida, provavelmente uma PEC para conter despesas obrigatórias, já é discutida com Trabuco antes de ele assumir a Fazenda.",
+    "conteudo": "O ministro da Fazenda, Dario Durigan, afirmou que o governo quer enviar ao Congresso, ainda em 2026, uma nova etapa do ajuste fiscal, provavelmente por meio de uma Proposta de Emenda à Constituição voltada a conter o crescimento das despesas obrigatórias da União. Segundo Durigan, todas as decisões da Fazenda até o fim do ano estão sendo compartilhadas com Luiz Carlos Trabuco, banqueiro indicado para assumir o ministério em janeiro de 2027, de forma a dar continuidade ao ajuste antes mesmo da troca de comando. Líderes do Congresso avaliam que a escolha de Trabuco facilita a aprovação da nova medida, mas o tempo é curto: o primeiro pacote de ajuste, com impacto estimado entre R$ 45,1 bilhões e R$ 56,1 bilhões no resultado primário de 2027, já havia enfrentado resistência na tramitação, e o recesso parlamentar se aproxima.\n\nPara o empresário, a notícia é um alerta de que o esforço fiscal do governo ainda não terminou — despesas obrigatórias como previdência, saúde e benefícios sociais continuarão sob pressão de cortes ou mudanças de regras em 2027. Setores que dependem de programas federais, subsídios ou crédito público fazem bem em acompanhar de perto o texto da PEC quando for enviado, já que ajustes desse tipo costumam vir acompanhados de revisão de renúncias fiscais e incentivos setoriais.",
+    "url": "https://www.infomoney.com.br/politica/governo-quer-enviar-medida-fiscal-a-tempo-de-ser-aprovada-neste-ano-diz-durigan/",
+    "posicao": 2,
+    "batch_date": "2026-12-03"
+  },
+  {
+    "tag": "Tributário",
+    "titulo": "Simples Nacional: empresas têm até 20/12 para decidir sobre IBS e CBS",
+    "fonte": "Jornal Contábil",
+    "data": "01 Dez",
+    "resumo": "Janela aberta pela Receita Federal permite cancelar a opção pelo regime híbrido do novo IVA dual, mas a decisão é irretratável até junho de 2027.",
+    "conteudo": "Empresas optantes pelo Simples Nacional têm até 20 de dezembro, um domingo, para decidir se cancelam a opção pelo regime híbrido de recolhimento do IBS e da CBS, os dois tributos que vão substituir PIS, Cofins, ICMS e ISS na reforma tributária. A janela de cancelamento, aberta em 3 de novembro pela Resolução CGSN nº 194/2026, vale tanto para quem quer voltar ao regime tradicional do Simples quanto para quem optou pelo regime regular do IVA dual e deseja reconsiderar. O pedido é feito pelo Portal do Simples Nacional, na aplicação de cancelamento da opção, e a decisão tomada agora é irretratável para todo o primeiro semestre de 2027.\n\nNa prática, é a última chance do ano para o pequeno negócio ajustar, com o contador, qual regime de apuração do novo IVA é mais vantajoso para o seu fluxo de caixa e para a relação com clientes que pedem crédito de IBS e CBS nas notas fiscais. Quem perder o prazo permanece automaticamente no regime escolhido anteriormente até junho de 2027 — por isso vale revisar a situação antes do fim do ano, e não deixar a decisão para os últimos dias de dezembro.",
+    "url": "https://jornalcontabil.com.br/noticia/o-que-rever-com-o-cliente-do-simples-antes-de-20-de-dezembro/",
+    "posicao": 3,
+    "batch_date": "2026-12-03"
+  },
+  {
+    "tag": "Pagamentos",
+    "titulo": "Fintech Transferbank capta R$ 8 milhões e se torna FX55 para crescer na América Latina",
+    "fonte": "Startups.com.br",
+    "data": "01 Dez",
+    "resumo": "Com recursos próprios somados ao aporte, plano chega a R$ 11 milhões para expandir pagamentos internacionais a partir do Paraguai.",
+    "conteudo": "A fintech de câmbio Transferbank, que tem entre os sócios os cofundadores da Ebanx, anunciou em 1º de dezembro uma rodada de R$ 8 milhões (cerca de US$ 1,44 milhão) e, junto com o aporte, uma mudança de marca para FX55 — nome que combina a sigla em inglês para câmbio (FX) com o código telefônico do Brasil (55). Somando recursos próprios, o plano de investimento chega a cerca de R$ 11 milhões, destinados a marca, tecnologia, novos produtos e expansão para outros países da América Latina, começando por um piloto em Ciudad del Este, no Paraguai. A empresa diz ter atingido o ponto de equilíbrio financeiro e processado mais de US$ 1,5 bilhão em 120 mil transações em 2026, com receita mais do que quintuplicada desde 2022.\n\nO movimento mostra fintechs de câmbio voltadas a remessas e pagamentos internacionais se reposicionando diante de regras mais rígidas de capital mínimo do Banco Central — a própria Transferbank avalia buscar uma licença de corretora. Para o pequeno e médio empresário que compra insumos no exterior, vende para fora ou recebe de clientes estrangeiros, vale comparar essa categoria de serviço: taxas e prazos de fintechs especializadas em câmbio costumam ser mais competitivos do que os de bancos tradicionais em operações de menor porte.",
+    "url": "https://startups.com.br/negocios/rodada-de-investimento/transferbank-capta-r-8m-e-vira-fx55-para-ganhar-a-america-latina/",
+    "posicao": 4,
+    "batch_date": "2026-12-03"
+  },
+  {
     "tag": "Política",
     "titulo": "Discurso de Trabuco frustra mercado; Ibovespa cai 2,08% e dólar sobe",
     "fonte": "Gazeta do Povo",
@@ -130,49 +174,5 @@
     "url": "https://finsidersbrasil.com.br/giro-noticias/nova-capta-us-24-milhoes-para-construir-a-camada-de-inteligencia-para-pagamentos-no-brasil/",
     "posicao": 4,
     "batch_date": "2026-11-30"
-  },
-  {
-    "tag": "Fiscal",
-    "titulo": "Câmara analisa texto que pode travar créditos tributários de empresas",
-    "fonte": "Jornal Contábil",
-    "data": "18 Nov",
-    "resumo": "Pacote de ajuste fiscal aprovado no Senado restringe compensações de PIS/Cofins e pode apertar o caixa das empresas a partir de 2027.",
-    "conteudo": "O Senado concluiu em 18 de novembro a votação do PLP 299/2026, texto-base do pacote de ajuste fiscal do governo aprovado por 45 votos a 31 e, no turno final, por 69 votos a 2. A proposta deve melhorar o resultado primário de 2027 entre R$ 45,1 bilhões e R$ 56,1 bilhões, segundo estimativa oficial, e o ponto mais contestado permite ao governo restringir temporariamente a compensação de créditos de PIS e Cofins, com impacto estimado entre R$ 12,8 bilhões e R$ 18,3 bilhões. O texto agora tramita na Câmara dos Deputados, onde precisa de pelo menos 257 votos para seguir à sanção presidencial.\n\nPara quem tem empresa, o alerta é sobre fluxo de caixa: se a restrição for mantida, créditos tributários que hoje abatem impostos a pagar podem ficar represados por mais tempo, sem prazo definido de liberação — motivo pelo qual a CNI e um manifesto de 119 entidades, entre elas Fiesp e CNA, já pedem a retirada do dispositivo. Donos de negócio que usam compensação cruzada de PIS/Cofins para aliviar o caixa devem acompanhar a votação na Câmara e simular desde já o impacto de um represamento desses créditos no planejamento financeiro de 2027.",
-    "url": "https://jornalcontabil.com.br/noticia/plp-299-2026-alerta-para-aumento-de-impostos-e-impactos-nas-empresas/",
-    "posicao": 1,
-    "batch_date": "2026-11-29"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "Copom trava Selic em 13,75% e encerra sequência de cortes",
-    "fonte": "Metrópoles",
-    "data": "04 Nov",
-    "resumo": "Banco Central surpreendeu o mercado ao manter os juros, de olho na inflação mais alta; próxima decisão sai em 9 de dezembro.",
-    "conteudo": "O Copom manteve a Selic em 13,75% ao ano por unanimidade em 4 de novembro, interrompendo o ciclo de cortes em curso e surpreendendo a maioria dos analistas, que apostava em nova redução. A decisão veio depois que as expectativas do boletim Focus para a inflação de 2026 e 2027 se afastaram ainda mais da meta, para 5,2% e 4,8% respectivamente, enquanto a própria projeção do Banco Central aponta IPCA de 5,6% em 2026 e 4,7% em 2027 — ambos acima do teto da meta, de 4,5%. A próxima reunião do comitê está marcada para 8 e 9 de dezembro.\n\nJuros parados em patamar elevado significam crédito caro por mais tempo para capital de giro, financiamento de estoque e compra de máquinas, e analistas já indicam que a Selic deve seguir perto desse nível até pelo menos o fim de 2027. Donos de negócio que dependem de linhas de crédito bancário ou antecipação de recebíveis devem rever o custo financeiro embutido no preço final e evitar fechar contratos longos com taxas pós-fixadas sem simular esse cenário de juros ainda altos.",
-    "url": "https://www.metropoles.com/brasil/copom-mantem-taxa-selic-e-juros-ficam-em-1375-ao-ano",
-    "posicao": 2,
-    "batch_date": "2026-11-29"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Simples Nacional vai acabar com o regime de caixa a partir de 2027",
-    "fonte": "Jornal Contábil",
-    "data": "11 Ago",
-    "resumo": "Mudança do CGSN obriga micro e pequenas empresas a pagar imposto pela venda, não pelo recebimento.",
-    "conteudo": "O Comitê Gestor do Simples Nacional (CGSN) publicou resolução extinguindo, a partir de 1º de janeiro de 2027, a opção pelo regime de caixa na apuração mensal do imposto — hoje usada por empresas que vendem a prazo para recolher o DAS só quando o dinheiro efetivamente entra no caixa. Com a mudança, todas as micro e pequenas empresas optantes pelo Simples passam a apurar pelo regime de competência, ou seja, o imposto passa a incidir no momento da venda ou da prestação do serviço, independentemente de quando o cliente paga.\n\nNa prática, quem vende parcelado ou a prazo — do comércio varejista a prestadores de serviço B2B — vai ter que recolher o imposto antes de receber o dinheiro do cliente, o que aperta o caixa logo no início do ano. O conselho prático para donos de pequenos negócios é simular, já com a contabilidade, qual será o novo valor do DAS a partir de janeiro de 2027 e reforçar o capital de giro antes que o descasamento entre venda e recebimento vire um problema de caixa.",
-    "url": "https://jornalcontabil.com.br/noticia/simples-nacional-elimina-o-regime-de-caixa-na-apuracao-de-impostos-em-2027/",
-    "posicao": 3,
-    "batch_date": "2026-11-29"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Fintech Nomad capta R$ 172 milhões e dobra valor para R$ 4 bi",
-    "fonte": "Startups",
-    "data": "16 Nov",
-    "resumo": "Rodada liderada pela Tether Capital mostra apetite por fintechs brasileiras de conta em dólar com caixa equilibrado.",
-    "conteudo": "A fintech brasileira Nomad, que oferece contas em dólar para brasileiros, anunciou em 16 de novembro uma rodada Série C de R$ 172 milhões liderada pela Tether Capital, com a avaliação da empresa saltando para R$ 4 bilhões — mais que o dobro dos R$ 1,8 bilhão atribuídos à companhia na rodada anterior, de 2023. Participaram também investidores que já estavam na base acionária, como Tiger Global e Spark Capital; segundo a empresa, a receita anualizada já passa de R$ 880 milhões, com a operação atingindo o break-even em 2025.\n\nO aporte mostra que, mesmo com o mercado de capital de risco mais seletivo neste ano, fintechs com receita recorrente e caixa equilibrado continuam atraindo investidor de peso — um sinal para empreendedores em captação de que métricas de rentabilidade pesam hoje mais do que crescimento a qualquer custo. Para quem vende para o exterior ou lida com câmbio no dia a dia, a entrada da Tether também aponta para novos produtos de pagamento internacional mais baratos chegando ao mercado brasileiro em breve.",
-    "url": "https://startups.com.br/negocios/nomad-capta-r-172m-com-a-tether-e-mais-que-dobra-valuation-para-r-4b/",
-    "posicao": 4,
-    "batch_date": "2026-11-29"
   }
 ]
