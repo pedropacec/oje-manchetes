@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Mercado",
+    "titulo": "Ibovespa cai pela 3ª vez seguida; dólar sobe a R$ 5,69 com impasse fiscal",
+    "fonte": "Money Times",
+    "data": "03 Dez",
+    "resumo": "Bolsa e câmbio reagiram mal à notícia de que Lula vetou, dentro da própria equipe econômica, o teto proposto para gastos com saúde e educação no novo pacote fiscal.",
+    "conteudo": "O Ibovespa fechou a quinta-feira (3) em queda de 1,11%, aos 170.703 pontos, a terceira sessão seguida de perdas, com dezembro já acumulando retração de cerca de 4,3%. O dólar subiu 1,77% no dia, para R$ 5,69, e os juros futuros avançaram em todos os vencimentos, com os prazos mais longos subindo mais de 30 pontos-base, segundo o Money Times. O gatilho foi a notícia de que o presidente Lula vetou, dentro da própria equipe econômica, a ideia de limitar o ritmo de crescimento das despesas com saúde e educação no novo pacote de ajuste fiscal que a Fazenda prepara para enviar ao Congresso, lido pelos investidores como sinal de que o ajuste final pode sair mais fraco do que o esperado.\n\nPara quem toca um negócio, a combinação de bolsa em queda, câmbio mais caro e juros futuros subindo pressiona ao mesmo tempo o custo de equipamentos e insumos importados e o custo de qualquer crédito novo tomado nos próximos dias. Antes de travar um contrato de câmbio, financiamento ou reajuste de preço, vale esperar os próximos capítulos da disputa sobre o tamanho do ajuste fiscal, já que o mercado tem reagido com força a cada sinal — positivo ou negativo — sobre o que o governo vai realmente cortar.",
+    "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/",
+    "posicao": 1,
+    "batch_date": "2026-12-04"
+  },
+  {
+    "tag": "Fiscal",
+    "titulo": "Governo articula PEC de R$ 20 bi para conter despesas obrigatórias",
+    "fonte": "Band",
+    "data": "02 Dez",
+    "resumo": "Proposta em discussão na Fazenda ligaria os pisos de saúde e educação a um teto individualizado de 2,5% de crescimento real, mas ainda não tem redação final.",
+    "conteudo": "O Ministério da Fazenda, ainda sob o comando de Dario Durigan até a posse de Luiz Carlos Trabuco em 2027, articula uma nova Proposta de Emenda à Constituição com impacto fiscal estimado em R$ 20 bilhões, voltada a conter o crescimento de despesas obrigatórias da União. Entre os pontos em discussão estão um teto individualizado de 2,5% de crescimento real para determinadas despesas obrigatórias e um mecanismo que passaria a vincular os pisos constitucionais de saúde e educação a esse mesmo limite, segundo apuração da Band. O texto ainda não tem redação final e divide integrantes do próprio governo sobre o tamanho do ajuste, enquanto o STF se prepara para julgar, ainda em dezembro, uma proposta do ministro Gilmar Mendes que passaria a exigir estimativa de impacto fiscal e indicação de compensação para qualquer lei que amplie despesa obrigatória ou reduza receita.\n\nSetores que dependem de gasto público, repasses federais ou de programas sociais como clientes indiretos devem acompanhar de perto essa PEC: qualquer mudança nas regras de saúde e educação tende a vir acompanhada de revisão de outras despesas obrigatórias, o que pode afetar contratos e cronogramas de pagamento do setor público em 2027. Como o texto ainda está em negociação e pode mudar bastante até chegar ao Congresso, o mais seguro é monitorar a tramitação antes de fechar compromissos de longo prazo que dependam de recursos ou políticas federais.",
+    "url": "https://www.band.com.br/politica/fazenda-articula-nova-pec-de-r-20-bi-para-conter-gastos-obrigatorios",
+    "posicao": 2,
+    "batch_date": "2026-12-04"
+  },
+  {
+    "tag": "Emprego",
+    "titulo": "Caged: Brasil cria só 3,3 mil vagas em outubro, pior resultado desde 2020",
+    "fonte": "O Liberal",
+    "data": "30 Nov",
+    "resumo": "Indústria e construção perderam postos de trabalho no mês, e o saldo dos dez primeiros meses do ano foi o mais fraco desde 2020.",
+    "conteudo": "O Novo Caged mostrou que o Brasil abriu saldo líquido de apenas 3.271 vagas com carteira assinada em outubro, o resultado mais fraco para esse mês entre os primeiros dez meses do ano desde 2020, segundo dados do Ministério do Trabalho e Emprego divulgados em 30 de novembro. A indústria fechou 11.764 postos no mês e a construção perdeu 15.486 vagas, enquanto o setor de serviços seguiu como o principal gerador de empregos no ano, com saldo acumulado de 809.233 postos formais. No acumulado de janeiro a outubro, o país criou 1.263.935 vagas com carteira assinada, e o total de vínculos formais no Brasil chegou à máxima histórica de 48.374.598.\n\nPara o empresário, o dado reforça o sinal de um mercado de trabalho perdendo fôlego ao mesmo tempo em que os juros continuam altos, o que tende a significar menos pressão para reajustar salários no curto prazo, mas também menos renda circulando entre os clientes finais. Negócios que dependem do consumo das famílias — comércio, serviços e alimentação — fazem bem em calibrar o planejamento de vendas do início de 2027 para um cenário de demanda mais contida, em vez de repetir o ritmo de contratação e expansão observado em anos de geração de emprego mais forte.",
+    "url": "https://www.oliberal.com/economia/saldo-liquido-de-emprego-formal-e-positivo-em-3-271-vagas-em-outubro-diz-caged-1.1199822",
+    "posicao": 3,
+    "batch_date": "2026-12-04"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Startup Khal capta R$ 10 milhões para agentes de IA em vendas e atendimento",
+    "fonte": "Brazil Journal",
+    "data": "01 Dez",
+    "resumo": "Rodada seed liderada pela Big Bets, com Vivo Ventures entre os investidores, financia a automação de atendimento, vendas e cobrança com inteligência artificial.",
+    "conteudo": "A startup brasileira Khal, que desenvolve agentes de inteligência artificial para automatizar atendimento, vendas e cobrança por telefone, WhatsApp, e-mail e chat, captou R$ 10 milhões em uma rodada seed liderada pela gestora Big Bets, com participação da Vivo Ventures, Norte Ventures e Valutia, segundo o Brazil Journal. A empresa diz que seus agentes já processam mais de três milhões de interações por mês para clientes como Hapvida, Callink e Vale Card, e que o trabalho feito para a Hapvida teria elevado a taxa de conversão de vendas em 2 pontos percentuais, além de melhorar indicadores de satisfação do cliente. Os recursos serão usados para ampliar a equipe comercial e desenvolver um modelo de IA próprio, com a meta de chegar a 40 milhões de interações mensais até o fim de 2027.\n\nO caso mostra que agentes de IA para atendimento e vendas já saíram da fase de piloto e estão sendo adotados por empresas de porte médio e grande no Brasil, com resultados mensuráveis em conversão e retenção de cliente. Para o pequeno e médio empresário, vale observar esse tipo de ferramenta como alternativa para reduzir custo de atendimento e ganhar velocidade em vendas por WhatsApp e telefone — mesmo sem o orçamento de uma grande empresa, já existem soluções de IA voltadas a negócios menores no mercado brasileiro.",
+    "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
+    "posicao": 4,
+    "batch_date": "2026-12-04"
+  },
+  {
     "tag": "PIB",
     "titulo": "PIB brasileiro recua 0,4% no 3º trimestre, 1ª queda em cinco anos",
     "fonte": "Agência IBGE Notícias",
@@ -130,49 +174,5 @@
     "url": "https://startups.com.br/negocios/rodada-de-investimento/rivio-fecha-serie-a-de-r-180m-e-passa-de-r-1-bi-em-valuation/",
     "posicao": 4,
     "batch_date": "2026-12-01"
-  },
-  {
-    "tag": "Câmbio",
-    "titulo": "Dólar cai pela 4ª sessão seguida com efeito Trabuco no mercado",
-    "fonte": "InfoMoney",
-    "data": "30 Nov",
-    "resumo": "Moeda americana estende a queda hoje e amplia o alívio iniciado após a confirmação do novo ministro da Fazenda.",
-    "conteudo": "O dólar opera hoje, 30 de novembro, na quarta sessão seguida de queda, segundo o InfoMoney, aprofundando o movimento iniciado na sexta-feira (27/11), quando a moeda recuou cerca de 4% no dia e fechou a R$ 5,51 — uma queda acumulada de aproximadamente 7% na semana. O Ibovespa, que havia chegado a subir quase 4% no pregão de sexta, perdeu força ao longo da própria sessão e fechou perto dos 177 mil pontos. O movimento é atribuído pelo mercado à confirmação do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027, lida como sinal de continuidade na agenda fiscal.\n\nPara quem importa insumos, equipamentos ou componentes, a sequência de quedas do dólar reduz o custo de reposição de estoque no curto prazo, mas o próprio ritmo acelerado da queda mostra como a cotação pode reverter com a mesma velocidade diante de qualquer ruído político até a posse do novo ministro. Donos de negócio que dependem de câmbio ou de contratos futuros de juros fazem bem em travar parte da proteção aos preços atuais em vez de apostar que a trajetória de queda vai continuar no mesmo ritmo.",
-    "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-30112026/",
-    "posicao": 1,
-    "batch_date": "2026-11-30"
-  },
-  {
-    "tag": "Fiscal",
-    "titulo": "Governo tem superávit de R$ 52,3 bi em outubro, mas ano segue no vermelho",
-    "fonte": "Agência Gov",
-    "data": "27 Nov",
-    "resumo": "Tesouro Nacional registrou o melhor outubro em quase uma década, porém o déficit acumulado no ano ainda soma R$ 37,9 bilhões.",
-    "conteudo": "O Governo Central fechou outubro com superávit primário de R$ 52,3 bilhões, resultado da soma de R$ 73,8 bilhões de superávit do Tesouro Nacional com déficits de R$ 21,4 bilhões na Previdência Social e de R$ 100,9 milhões no Banco Central, segundo dados divulgados em 27 de novembro pela Secretaria do Tesouro Nacional. Apesar do número positivo no mês, o acumulado de janeiro a outubro de 2026 ainda é negativo em R$ 37,9 bilhões — uma redução real de 42,2% frente ao déficit de R$ 63,7 bilhões do mesmo período de 2025. A projeção oficial para o fechamento do ano aponta déficit de R$ 89,3 bilhões, e a equipe econômica já prevê um contingenciamento de R$ 12,6 bilhões em gastos discricionários.\n\nA melhora pontual nas contas públicas ajuda a explicar o alívio recente nos juros futuros e no dólar, mas o contingenciamento anunciado é um alerta direto para empresas que dependem de contratos, repasses ou programas com o governo federal: parte da verba discricionária pode ficar represada nas próximas semanas. Quem fatura com o setor público ou com políticas de crédito subsidiado deve confirmar cronogramas de pagamento e evitar comprometer caixa com base em recursos que ainda não foram liberados.",
-    "url": "https://agenciagov.ebc.com.br/noticias/202611/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro",
-    "posicao": 2,
-    "batch_date": "2026-11-30"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Sebrae reúne 100 startups e mais de 50 investidores no Deal Day, em SP",
-    "fonte": "Agência Sebrae de Notícias",
-    "data": "30 Nov",
-    "resumo": "Evento gratuito do Sebrae encerra o ciclo 2026 do Capital Empreendedor com rodadas diretas de negociação entre fundadores e fundos.",
-    "conteudo": "O Sebrae promove hoje e amanhã, 30 de novembro e 1º de dezembro, o Deal Day 2026 no Novotel São Paulo Center Norte, etapa final do programa Capital Empreendedor. O evento conecta quase 100 startups de 12 estados brasileiros a mais de 50 investidores, em 50 mesas de negociação simultâneas nas quais cada startup tem 20 minutos de apresentação direta, seguidos de interação com os fundos presentes.\n\nPara fundadores que buscam captação, o Deal Day mostra um caminho gratuito e estruturado para chegar a investidores sem depender de indicação ou de rodadas informais: o Sebrae já fez a triagem e a preparação das startups ao longo do ano via diagnóstico e mentoria. Donos de pequenos negócios em fase de crescimento que pensam em buscar capital externo em 2027 podem usar este ciclo como referência e já se inscrever nas próximas edições regionais do Capital Empreendedor nos escritórios estaduais do Sebrae.",
-    "url": "https://agenciasebrae.com.br/inovacao-e-tecnologia/sebrae-conecta-quase-100-startups-de-12-estados-a-investidores-no-deal-day-2026/",
-    "posicao": 3,
-    "batch_date": "2026-11-30"
-  },
-  {
-    "tag": "Pagamentos",
-    "titulo": "Fintech Nova capta US$ 24 milhões para unir cartão de crédito e Pix com IA",
-    "fonte": "Finsiders Brasil",
-    "data": "18 Nov",
-    "resumo": "Rodada Série A liderada pela gestora americana Canaan deve financiar uma versão do produto voltada para empresas e bancos.",
-    "conteudo": "A fintech brasileira Nova captou US$ 24 milhões (cerca de R$ 120 milhões) em rodada Série A liderada pela gestora americana Canaan, com participação da Propel Ventures e aportes adicionais dos investidores já existentes Canary e Monashees. O produto usa inteligência artificial para permitir que o consumidor pague Pix e boletos — incluindo aluguel e mensalidades, que normalmente não aceitam cartão — usando o limite do cartão de crédito; a empresa diz ter mais de 300 mil downloads e receita anualizada acima de R$ 60 milhões.\n\nO aporte deve financiar a expansão do produto para pessoa física e o lançamento de soluções voltadas a empresas e bancos, o que interessa direto a quem vende para o consumidor final: uma camada de pagamento que transforma limite de cartão em Pix amplia a capacidade de compra do cliente sem que o lojista precise mudar sua forma de receber. Donos de negócio que vendem a prazo ou com boleto podem acompanhar o lançamento da oferta B2B da Nova como alternativa a antecipação de recebíveis tradicional.",
-    "url": "https://finsidersbrasil.com.br/giro-noticias/nova-capta-us-24-milhoes-para-construir-a-camada-de-inteligencia-para-pagamentos-no-brasil/",
-    "posicao": 4,
-    "batch_date": "2026-11-30"
   }
 ]
