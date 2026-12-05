@@ -1,6 +1,50 @@
 [
   {
     "tag": "Mercado",
+    "titulo": "Ibovespa cai pelo 4º pregão seguido; dólar sobe a R$ 5,70 com pacote adiado",
+    "fonte": "Money Times",
+    "data": "04 Dez",
+    "resumo": "Bolsa e câmbio fecharam a semana pressionados pelo adiamento do novo pacote fiscal do governo e por dados fracos de emprego nos EUA.",
+    "conteudo": "O Ibovespa fechou a sexta-feira (4) em queda de 0,25%, aos 170.284 pontos, o quarto pregão seguido de perdas, acumulando retração de 3,56% na semana. O dólar subiu 0,39% no dia, para R$ 5,7084, segundo o Money Times. A piora do humor do mercado teve duas causas: o adiamento, pelo governo, do envio do novo pacote fiscal ao Congresso — que só deve ser apresentado na segunda-feira (7) — e dados mais fracos de emprego nos Estados Unidos, que pressionaram as bolsas de Nova York, puxadas por vendas de ações de tecnologia e inteligência artificial.\n\nPara quem toca um negócio, a mensagem do mercado é clara: câmbio e juros futuros seguem reagindo a cada sinal sobre o tamanho do ajuste fiscal, e a indefinição sobre a PEC que o governo prepara tende a manter essa volatilidade pelo menos até a semana que vem. Quem depende de insumos importados ou tem parcela da dívida em dólar faz bem em evitar travar contratos longos com base na cotação de hoje, e vale aguardar o desenho final do pacote fiscal antes de qualquer decisão financeira maior.",
+    "url": "https://www.moneytimes.com.br/ibovespa-4-12-26-lils/",
+    "posicao": 1,
+    "batch_date": "2026-12-05"
+  },
+  {
+    "tag": "Fiscal",
+    "titulo": "Governo adia novo pacote fiscal para 2ª; proposta corta até 30% das emendas",
+    "fonte": "Metrópoles",
+    "data": "04 Dez",
+    "resumo": "Texto da PEC de ajuste fiscal, que deveria ter sido enviado nesta semana, só deve chegar ao Congresso na segunda-feira, com corte de emendas e mudanças em precatórios.",
+    "conteudo": "O governo deve enviar ao Congresso somente na segunda-feira (7) a nova Proposta de Emenda à Constituição de ajuste fiscal, que havia sido prometida ainda para esta semana, segundo apuração do Metrópoles com o senador Randolfe Rodrigues. A proposta em discussão prevê corte de até 30% nas emendas parlamentares obrigatórias, além de mudanças nas regras de precatórios e nas despesas administrativas da União, mas ainda não tem redação final nem aval definitivo do presidente Lula. A meta do governo é que o texto comece a tramitar pelo Senado e seja aprovado antes do recesso parlamentar, em 17 de dezembro — prazo que líderes do Congresso já veem como apertado, com chance de votação extraordinária em janeiro caso não seja cumprido.\n\nPara o empresário, o atraso reforça que o desenho final do ajuste fiscal de 2027 ainda está em aberto, o que deve manter juros futuros e câmbio sensíveis a cada notícia sobre a PEC nas próximas semanas. Negócios que dependem de emendas parlamentares, convênios ou repasses federais como fonte de receita ou de clientes indiretos fazem bem em acompanhar de perto o texto quando for enviado, já que um corte de até 30% nesse tipo de recurso pode afetar contratos e cronogramas de pagamento do setor público em 2027.",
+    "url": "https://metropoles.com/brasil/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-ate-2a-diz-randolfe",
+    "posicao": 2,
+    "batch_date": "2026-12-05"
+  },
+  {
+    "tag": "Juros",
+    "titulo": "Focus eleva Selic esperada para 13,75% em 2026; Copom decide dia 9",
+    "fonte": "DGABC",
+    "data": "04 Dez",
+    "resumo": "Mercado já não espera corte de juros na última reunião do ano do Banco Central, marcada para 8 e 9 de dezembro.",
+    "conteudo": "O boletim Focus do Banco Central passou a projetar a Selic em 13,75% ao ano no fim de 2026, ante 13,50% na pesquisa anterior, sinalizando que os analistas de mercado não esperam mais nenhum corte de juros neste ano. A mediana das projeções para o fim de 2027 também subiu, de 12,50% para 12,75% ao ano. A decisão final sobre os juros básicos sai na última reunião do Copom em 2026, marcada para os dias 8 e 9 de dezembro, quando o comitê deve manter a Selic estável pela quarta vez seguida, segundo analistas consultados por veículos como o DGABC.\n\nJuros básicos mais altos por mais tempo significam crédito mais caro para o pequeno e médio negócio: linhas como o Pronampe, por exemplo, têm custo atrelado à Selic mais um adicional de 6% ao ano. Com o mercado descartando corte em dezembro e revisando para cima a expectativa também para 2027, vale repensar qualquer plano de expansão que dependa de financiamento bancário no curto prazo e priorizar a renegociação de dívidas caras antes que o custo do crédito suba ainda mais no início do próximo ano.",
+    "url": "https://www.dgabc.com.br/Noticia/4367682/projecao-para-selic-no-fim-de-2026-passa-de-13-50-para-13-75-no-relatorio-focus-do-bc",
+    "posicao": 3,
+    "batch_date": "2026-12-05"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Avra capta US$ 6 milhões para levar IA de crédito a mais PMEs no Brasil",
+    "fonte": "Startups.com.br",
+    "data": "26 Nov",
+    "resumo": "Rodada seed liderada pelo fundo argentino NXTP financia a expansão do modelo de inteligência artificial usado por bancos e fintechs para avaliar risco de pequenas empresas.",
+    "conteudo": "A Avra, startup brasileira que desenvolve um modelo de inteligência artificial relacional para avaliar crédito, fraude e potencial de clientes de pequenas e médias empresas, captou US$ 6 milhões (cerca de R$ 35 milhões) em uma rodada seed liderada pelo fundo argentino NXTP. O aporte vem depois de a empresa fechar seis novos clientes em 2026, entre eles Banco Inter, Getnet, PicPay, Vivo, Ambev e Stone, que usam o modelo da Avra para decidir a quem conceder crédito ou limite com base em dados de comportamento das PMEs. A rodada atual sucede um aporte inicial de US$ 2 milhões captado em 2024, liderado pela gestora MAYA Capital.\n\nO caso mostra que grandes bancos e fintechs já usam inteligência artificial para decidir, de forma mais rápida e granular, a quem oferecer crédito empresarial — o que tende a mudar a experiência do pequeno empresário na hora de pedir um empréstimo ou aumentar um limite. Para quem tem um negócio pequeno ou médio, isso significa que o histórico de dados da própria empresa (vendas, recebíveis, comportamento de pagamento) passa a pesar mais na aprovação de crédito do que apenas garantias tradicionais — vale organizar essas informações e manter um bom histórico financeiro digital, já que são elas que os modelos de IA dos bancos parceiros estão aprendendo a analisar.",
+    "url": "https://startups.com.br/negocios/rodada-de-investimento/com-mais-us-6m-no-caixa-avra-aposta-em-pd-para-crescer-dentro-da-base/",
+    "posicao": 4,
+    "batch_date": "2026-12-05"
+  },
+  {
+    "tag": "Mercado",
     "titulo": "Ibovespa cai pela 3ª vez seguida; dólar sobe a R$ 5,69 com impasse fiscal",
     "fonte": "Money Times",
     "data": "03 Dez",
@@ -108,71 +152,5 @@
     "url": "https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/",
     "posicao": 2,
     "batch_date": "2026-12-02"
-  },
-  {
-    "tag": "Câmbio",
-    "titulo": "Focus eleva projeção de dólar a R$ 5,60 e inflação a 5,17% para 2026",
-    "fonte": "Istoé Dinheiro",
-    "data": "30 Nov",
-    "resumo": "Boletim do Banco Central traz a 5ª alta semanal seguida na cotação do dólar e reduz a previsão de crescimento do PIB em 2027 para 0,9%.",
-    "conteudo": "O Boletim Focus divulgado pelo Banco Central em 30 de novembro mostrou a quinta elevação semanal consecutiva na projeção do dólar para o fim de 2026, agora em R$ 5,60 — ante R$ 5,34 quatro semanas antes. A estimativa de inflação (IPCA) também subiu, de 5,15% para 5,17%, bem acima do teto de 4,5% da meta. Já a Selic para o fim de 2026 ficou estável em 13,75% ao ano, e a previsão de crescimento do PIB para 2027 caiu de 2,3% para 0,9%, refletindo um cenário mais fraco para o próximo ano. A coleta de dados foi encerrada em 27 de novembro, um dia após o anúncio de Trabuco para a Fazenda.\n\nNa prática, o mercado está precificando um dólar mais caro e inflação mais persistente até o fim do ano, mesmo sem alta adicional de juros — o que mantém pressão sobre o custo de insumos importados e sobre o crédito para quem empreende. É um bom momento para revisar contratos de câmbio e repasses de preço antes do fechamento de 2026, já que as sucessivas revisões para cima indicam que o mercado não espera alívio rápido.",
-    "url": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar",
-    "posicao": 3,
-    "batch_date": "2026-12-02"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Agent.Shop capta R$ 12 milhões para vender via WhatsApp com IA nos EUA",
-    "fonte": "Exame",
-    "data": "01 Dez",
-    "resumo": "Rodada liderada pela Caravela Capital, com participação do fundo BB Ventures 2, eleva para R$ 17,5 milhões o total captado pela startup desde 2025.",
-    "conteudo": "A Agent.Shop, startup brasileira que usa agentes de inteligência artificial para fechar vendas por WhatsApp, anunciou em 1º de dezembro uma nova rodada de R$ 12 milhões (cerca de US$ 2 milhões), liderada pela Caravela Capital e com participação do fundo BB Ventures 2, ligado ao Banco do Brasil. O aporte soma-se a uma rodada seed anterior de R$ 5,5 milhões e eleva o total captado pela empresa a R$ 17,5 milhões desde 2025; os recursos vão para o desenvolvimento da plataforma e para testes em outros mercados, com os Estados Unidos como prioridade.\n\nO caso reforça uma tendência que já aparece em outras rodadas recentes no Brasil: investidores dispostos a apostar em ferramentas de IA que automatizam venda e atendimento no comércio, do varejo de rua ao e-commerce. Para o pequeno e médio empresário, é um sinal de que esse tipo de solução está amadurecendo e pode virar opção viável para reduzir custo de atendimento e aumentar conversão — vale acompanhar quando a tecnologia abrir para novos clientes no Brasil.",
-    "url": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/",
-    "posicao": 4,
-    "batch_date": "2026-12-02"
-  },
-  {
-    "tag": "Mercado",
-    "titulo": "Ibovespa fecha novembro em alta de 6,2%; dólar sobe a R$ 5,57",
-    "fonte": "Money Times",
-    "data": "30 Nov",
-    "resumo": "Bolsa brasileira faz o melhor mês desde janeiro, mas o mercado agora vira o olho para a formação do novo ministério e do pacote fiscal de 2027.",
-    "conteudo": "O Ibovespa fechou o pregão de segunda-feira, 30 de novembro, com alta de 1,01%, aos 178.348 pontos, enquanto o dólar subiu 0,95% e terminou o dia em R$ 5,568, segundo o Money Times. Com o resultado, a bolsa brasileira encerrou novembro com ganho acumulado de 6,21%, a maior alta mensal desde janeiro, impulsionada pelo anúncio do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027. No mesmo pregão, papéis como Petrobras e Natura recuaram mais de 2%, puxados por rebaixamentos de bancos como JPMorgan e Santander.\n\nPara quem empreende, o movimento mostra um mercado mais otimista com a transição econômica, mas ainda nervoso com cada notícia sobre o pacote fiscal de 2027 e a nova equipe do Banco Central. Dono de negócio que importa insumos ou tem dívida em dólar ganha uma folga no custo agora, mas deve travar preços e contratos de câmbio enquanto a cotação está mais baixa, já que qualquer ruído nas próximas indicações pode reverter o movimento rapidamente.",
-    "url": "https://www.moneytimes.com.br/ibovespa-30-11-2026-davs/",
-    "posicao": 1,
-    "batch_date": "2026-12-01"
-  },
-  {
-    "tag": "Inflação",
-    "titulo": "IPCA-15 desacelera em novembro, mas inflação em 12 meses sobe a 4,64%",
-    "fonte": "Agência Brasil",
-    "data": "26 Nov",
-    "resumo": "Prévia da inflação de novembro veio mais fraca que o esperado, mas o indicador em 12 meses segue acima do teto da meta, a duas semanas da última decisão do Copom no ano.",
-    "conteudo": "O IPCA-15, prévia oficial da inflação, subiu 0,22% em novembro, desacelerando frente aos 0,32% de outubro e vindo abaixo da mediana de 0,37% estimada por 24 instituições consultadas pelo mercado, segundo o IBGE, em dados de 26 de novembro reproduzidos pela Agência Brasil. Apesar do resultado mensal mais ameno, o indicador acumulado em 12 meses subiu de 4,62% para 4,64%, ultrapassando o teto de 4,50% da meta contínua do Banco Central, pressionado por alta nos preços de tomate, cebola, carnes e arroz.\n\nCom a inflação ainda acima da meta a duas semanas da última reunião do Copom no ano, marcada para 8 e 9 de dezembro, o mercado trabalha com juros altos por mais tempo também em 2027. Na prática, isso significa crédito empresarial caro por mais alguns meses e custo de insumos alimentícios em alta, o que torna estratégico renegociar contratos com fornecedores e travar preços antes do fim do ano.",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ipca-15-teve-alta-de-022-em-novembro",
-    "posicao": 2,
-    "batch_date": "2026-12-01"
-  },
-  {
-    "tag": "Comércio Exterior",
-    "titulo": "Balança comercial soma superávit de US$ 74,3 bi no ano, alta de 34%",
-    "fonte": "Canal Rural",
-    "data": "20 Nov",
-    "resumo": "Saldo positivo do Brasil no comércio exterior segue em ritmo forte em 2026, mas o próprio governo já revisou a projeção de superávit para baixo.",
-    "conteudo": "A balança comercial brasileira registrou superávit de US$ 1,979 bilhão na segunda semana de novembro, com exportações de US$ 8,090 bilhões e importações de US$ 6,111 bilhões, segundo dados da Secex/MDIC divulgados pelo Canal Rural. No acumulado do ano até aquela semana, o saldo chegava a US$ 74,301 bilhões, 34,1% acima dos US$ 58,745 bilhões do mesmo período de 2025, mesmo com o Ministério do Desenvolvimento, Indústria, Comércio e Serviços já tendo revisado a projeção de superávit para 2026 de US$ 90 bilhões para US$ 84,4 bilhões.\n\nO fluxo forte de dólares do comércio exterior ajuda a manter o câmbio mais estável no fim do ano, o que é uma boa notícia para quem importa insumos ou equipamentos. Já para quem exporta, a revisão da projeção para baixo é um alerta de que o ritmo recorde de 2026 pode perder força em 2027, o que torna mais importante fechar contratos e travar preços agora, enquanto as condições externas ainda estão favoráveis.",
-    "url": "https://www.canalrural.com.br/economia/superavit-da-balanca-comercial-soma-us-1979-bilhao-na-2a-semana-de-novembro/",
-    "posicao": 3,
-    "batch_date": "2026-12-01"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Healthtech Rivio capta R$ 180 milhões e valuation passa de R$ 1 bi",
-    "fonte": "Startups.com.br",
-    "data": "04 Nov",
-    "resumo": "Healthtech que usa IA para gestão hospitalar dobrou de valor em menos de um ano e já nasce perto do status de unicórnio.",
-    "conteudo": "A Rivio, healthtech que usa inteligência artificial para otimizar a gestão de hospitais, fechou uma extensão de R$ 80 milhões em sua rodada Série A, somando R$ 180 milhões captados ao todo e elevando seu valuation para mais de R$ 1 bilhão, segundo o Startups.com.br, em matéria de 4 de novembro. A primeira parte da rodada, de R$ 100 milhões, veio em janeiro, liderada pela Monashees e pela Valor Capital Group, quando a empresa, fundada em 2025, valia pouco mais de R$ 500 milhões; a nova fase contou também com Positive Ventures e APL.\n\nO caso mostra que investidores continuam dispostos a apostar em soluções de IA aplicadas a problemas concretos de operação, como custos e eficiência hospitalar, mesmo em um ano mais seletivo para captações no Brasil. Para donos de negócio em saúde, tecnologia ou serviços B2B, o aprendizado é que soluções que comprovam ganho de eficiência operacional, e não apenas crescimento de usuários, têm sido o critério que mais abre porta de investidor hoje.",
-    "url": "https://startups.com.br/negocios/rodada-de-investimento/rivio-fecha-serie-a-de-r-180m-e-passa-de-r-1-bi-em-valuation/",
-    "posicao": 4,
-    "batch_date": "2026-12-01"
   }
 ]
