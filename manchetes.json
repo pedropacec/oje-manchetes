@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Tributário",
+    "titulo": "Simples Nacional: nova exigência do Fisco tem prazo até 20 de dezembro",
+    "fonte": "LegisWeb",
+    "data": "09 Dez",
+    "resumo": "Receita Federal libera módulo que obriga confirmação de receitas e da folha de salários dos últimos 12 meses, com prazo apertado para quem é do Simples.",
+    "conteudo": "A Receita Federal colocou em produção, em 3 de dezembro, o módulo \"Receitas Anteriores à Opção\" dentro do PGDAS-D, o aplicativo de cálculo do Simples Nacional. A ferramenta exige que o empresário confirme, corrija ou complemente as receitas referentes aos meses de dezembro de 2025 a novembro de 2026, com prazo até 20 de dezembro — para os dados do próprio mês de dezembro de 2026, o prazo vai até 20 de janeiro de 2027. A exigência vale especialmente para quem vai entrar no Simples em 1º de janeiro de 2027 sem ter sido optante antes, para quem esteve no regime só parte de 2026 ou foi desenquadrado do Simei. Além disso, nas apurações de novembro e dezembro de 2026, todas as atividades do Simples passam a ter de informar a folha de salários dos últimos 12 meses (FS12), usada no cálculo do Fator R.\n\nNa prática, quem é optante do Simples precisa reservar esta semana para revisar com o contador as receitas digitadas nos últimos 12 meses e confirmar os valores da folha de pagamento, porque erro ou omissão no FS12 pode mudar a faixa de tributação pelo Fator R e pesar na conta de 2027. Como o prazo de 20 de dezembro cai pouco antes das festas de fim de ano, deixar essa conferência para a última hora é arriscado: o sistema da Receita tende a ficar mais lento justamente na reta final do prazo.",
+    "url": "https://www.legisweb.com.br/noticia/?id=35074",
+    "posicao": 1,
+    "batch_date": "2026-12-09"
+  },
+  {
+    "tag": "Juros",
+    "titulo": "Super Quarta: Copom e Fed decidem juros hoje, com Selic ainda em 13,75%",
+    "fonte": "Exame",
+    "data": "09 Dez",
+    "resumo": "Última decisão de juros do Banco Central em 2026 sai às 18h30, no mesmo dia em que o Federal Reserve também anuncia sua taxa nos EUA.",
+    "conteudo": "Nesta quarta-feira (9), o Comitê de Política Monetária (Copom) do Banco Central anuncia às 18h30 sua última decisão de 2026 sobre a Selic, hoje em 13,75% ao ano. Segundo a Exame, o mercado — com destaque para a leitura do Itaú BBA — espera manutenção unânime da taxa, numa \"Super Quarta\" em que o Federal Reserve também decide os juros americanos no mesmo dia, com coletiva marcada para as 16h30 (horário de Brasília). A atenção dos analistas está menos no número da Selic, já dado como certo, e mais no texto do comunicado, em busca de pistas sobre o ritmo de cortes a partir de 2027.\n\nPara quem toma crédito para o negócio, a notícia prática é que o custo do dinheiro não deve mudar nesta semana, mas o comunicado do Copom hoje à noite tende a mexer com o câmbio e com as taxas de financiamento oferecidas pelos bancos nos próximos dias — e uma decisão do Fed mais dura que o esperado pode pressionar o dólar e encarecer insumos importados. Vale acompanhar o resultado desta noite antes de fechar operações de crédito, câmbio ou importação que possam esperar até quinta-feira.",
+    "url": "https://exame.com/invest/mercados/ultima-super-quarta-do-ano-testa-fed-e-pressiona-banco-central/",
+    "posicao": 2,
+    "batch_date": "2026-12-09"
+  },
+  {
+    "tag": "Startups",
+    "titulo": "Khal capta R$ 10 milhões para automatizar atendimento com IA",
+    "fonte": "Brazil Journal",
+    "data": "09 Dez",
+    "resumo": "Rodada seed liderada pela Big Bets tem a Vivo entre os investidores, depois de a operadora virar cliente da startup.",
+    "conteudo": "A Khal, startup brasileira que automatiza atendimento, vendas e retenção de clientes com agentes de inteligência artificial, captou R$ 10 milhões em uma rodada seed liderada pela gestora Big Bets, com participação da Vivo Ventures, da Norte Ventures e da Valutia. Segundo o Brazil Journal, a Vivo conheceu a Khal como cliente antes de decidir investir: a startup já atende seis grandes empresas, entre elas Vivo, Hapvida e Cogna, por telefone, WhatsApp, e-mail e chat, somando mais de 3 milhões de atendimentos por mês. O dinheiro vai para expansão comercial e para o desenvolvimento de um modelo de IA proprietário — hoje a Khal roda seus agentes sobre modelos de terceiros, como OpenAI e Anthropic.\n\nO caso da Khal mostra um caminho que interessa a pequenos e médios negócios que vendem para grandes empresas: conquistar o cliente primeiro como fornecedor de um problema real de atendimento, e só depois atrair o investidor que esse mesmo cliente já validou. Para quem lida com grande volume de atendimento ao consumidor — varejo, planos de saúde, serviços financeiros —, a aposta em agentes de IA para telefone e WhatsApp deixou de ser experimento e já compete diretamente com call center tradicional em custo e velocidade.",
+    "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
+    "posicao": 3,
+    "batch_date": "2026-12-09"
+  },
+  {
+    "tag": "Empreendedorismo",
+    "titulo": "Lei Geral das Micro e Pequenas Empresas completa 20 anos em 14/12",
+    "fonte": "Fenacon",
+    "data": "09 Dez",
+    "resumo": "Norma que criou o Simples Nacional e abriu caminho para o MEI chega à maioridade com mais de 24 milhões de CNPJs ativos no país.",
+    "conteudo": "Em 14 de dezembro, a Lei Geral da Micro e Pequena Empresa (Lei Complementar 123/2006) completa 20 anos. Foi essa lei que criou o Simples Nacional, e dois anos depois, em 2008, o regime deu origem à figura do MEI. Segundo a Fenacon, o conjunto de micro e pequenas empresas e MEIs hoje reúne mais de 24 milhões de CNPJs ativos, responde por mais de 96% das empresas do país e movimenta 26,5% do PIB nacional — um salto que a entidade credita diretamente à simplificação tributária trazida pela norma.\n\nApesar do avanço, o próprio Sebrae reconhece que o acesso a crédito continua sendo o maior gargalo do segmento: a entidade cita que em 2023 cerca de 78% das micro e pequenas empresas não conseguiam crédito, índice que caiu para uma faixa entre 60% e 70% nos últimos dois anos, ainda alto para quem precisa de capital de giro ou investimento. Na prática, o aniversário da lei é um bom gancho para o pequeno empresário revisar se já aproveita todos os benefícios do Simples e do MEI — e para cobrar do poder público avanços equivalentes em crédito, já que a simplificação tributária resolveu parte do problema, mas não todo.",
+    "url": "https://fenacon.org.br/noticias/dia-nacional-da-micro-e-pequena-empresa-destaca-20-anos-da-lei-geral/",
+    "posicao": 4,
+    "batch_date": "2026-12-09"
+  },
+  {
     "tag": "Juros",
     "titulo": "Véspera do Copom: Focus trava Selic em 13,75% e reduz PIB de 2027 a 0,71%",
     "fonte": "IstoÉ Dinheiro",
@@ -130,49 +174,5 @@
     "url": "https://viva.com.br/dinheiro/credito-do-trabalhador-supera-r-200-bilhoes-em-emprestimos-como-funciona.html",
     "posicao": 4,
     "batch_date": "2026-12-06"
-  },
-  {
-    "tag": "Mercado",
-    "titulo": "Ibovespa cai pelo 4º pregão seguido; dólar sobe a R$ 5,70 com pacote adiado",
-    "fonte": "Money Times",
-    "data": "04 Dez",
-    "resumo": "Bolsa e câmbio fecharam a semana pressionados pelo adiamento do novo pacote fiscal do governo e por dados fracos de emprego nos EUA.",
-    "conteudo": "O Ibovespa fechou a sexta-feira (4) em queda de 0,25%, aos 170.284 pontos, o quarto pregão seguido de perdas, acumulando retração de 3,56% na semana. O dólar subiu 0,39% no dia, para R$ 5,7084, segundo o Money Times. A piora do humor do mercado teve duas causas: o adiamento, pelo governo, do envio do novo pacote fiscal ao Congresso — que só deve ser apresentado na segunda-feira (7) — e dados mais fracos de emprego nos Estados Unidos, que pressionaram as bolsas de Nova York, puxadas por vendas de ações de tecnologia e inteligência artificial.\n\nPara quem toca um negócio, a mensagem do mercado é clara: câmbio e juros futuros seguem reagindo a cada sinal sobre o tamanho do ajuste fiscal, e a indefinição sobre a PEC que o governo prepara tende a manter essa volatilidade pelo menos até a semana que vem. Quem depende de insumos importados ou tem parcela da dívida em dólar faz bem em evitar travar contratos longos com base na cotação de hoje, e vale aguardar o desenho final do pacote fiscal antes de qualquer decisão financeira maior.",
-    "url": "https://www.moneytimes.com.br/ibovespa-4-12-26-lils/",
-    "posicao": 1,
-    "batch_date": "2026-12-05"
-  },
-  {
-    "tag": "Fiscal",
-    "titulo": "Governo adia novo pacote fiscal para 2ª; proposta corta até 30% das emendas",
-    "fonte": "Metrópoles",
-    "data": "04 Dez",
-    "resumo": "Texto da PEC de ajuste fiscal, que deveria ter sido enviado nesta semana, só deve chegar ao Congresso na segunda-feira, com corte de emendas e mudanças em precatórios.",
-    "conteudo": "O governo deve enviar ao Congresso somente na segunda-feira (7) a nova Proposta de Emenda à Constituição de ajuste fiscal, que havia sido prometida ainda para esta semana, segundo apuração do Metrópoles com o senador Randolfe Rodrigues. A proposta em discussão prevê corte de até 30% nas emendas parlamentares obrigatórias, além de mudanças nas regras de precatórios e nas despesas administrativas da União, mas ainda não tem redação final nem aval definitivo do presidente Lula. A meta do governo é que o texto comece a tramitar pelo Senado e seja aprovado antes do recesso parlamentar, em 17 de dezembro — prazo que líderes do Congresso já veem como apertado, com chance de votação extraordinária em janeiro caso não seja cumprido.\n\nPara o empresário, o atraso reforça que o desenho final do ajuste fiscal de 2027 ainda está em aberto, o que deve manter juros futuros e câmbio sensíveis a cada notícia sobre a PEC nas próximas semanas. Negócios que dependem de emendas parlamentares, convênios ou repasses federais como fonte de receita ou de clientes indiretos fazem bem em acompanhar de perto o texto quando for enviado, já que um corte de até 30% nesse tipo de recurso pode afetar contratos e cronogramas de pagamento do setor público em 2027.",
-    "url": "https://metropoles.com/brasil/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-ate-2a-diz-randolfe",
-    "posicao": 2,
-    "batch_date": "2026-12-05"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "Focus eleva Selic esperada para 13,75% em 2026; Copom decide dia 9",
-    "fonte": "DGABC",
-    "data": "04 Dez",
-    "resumo": "Mercado já não espera corte de juros na última reunião do ano do Banco Central, marcada para 8 e 9 de dezembro.",
-    "conteudo": "O boletim Focus do Banco Central passou a projetar a Selic em 13,75% ao ano no fim de 2026, ante 13,50% na pesquisa anterior, sinalizando que os analistas de mercado não esperam mais nenhum corte de juros neste ano. A mediana das projeções para o fim de 2027 também subiu, de 12,50% para 12,75% ao ano. A decisão final sobre os juros básicos sai na última reunião do Copom em 2026, marcada para os dias 8 e 9 de dezembro, quando o comitê deve manter a Selic estável pela quarta vez seguida, segundo analistas consultados por veículos como o DGABC.\n\nJuros básicos mais altos por mais tempo significam crédito mais caro para o pequeno e médio negócio: linhas como o Pronampe, por exemplo, têm custo atrelado à Selic mais um adicional de 6% ao ano. Com o mercado descartando corte em dezembro e revisando para cima a expectativa também para 2027, vale repensar qualquer plano de expansão que dependa de financiamento bancário no curto prazo e priorizar a renegociação de dívidas caras antes que o custo do crédito suba ainda mais no início do próximo ano.",
-    "url": "https://www.dgabc.com.br/Noticia/4367682/projecao-para-selic-no-fim-de-2026-passa-de-13-50-para-13-75-no-relatorio-focus-do-bc",
-    "posicao": 3,
-    "batch_date": "2026-12-05"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Avra capta US$ 6 milhões para levar IA de crédito a mais PMEs no Brasil",
-    "fonte": "Startups.com.br",
-    "data": "26 Nov",
-    "resumo": "Rodada seed liderada pelo fundo argentino NXTP financia a expansão do modelo de inteligência artificial usado por bancos e fintechs para avaliar risco de pequenas empresas.",
-    "conteudo": "A Avra, startup brasileira que desenvolve um modelo de inteligência artificial relacional para avaliar crédito, fraude e potencial de clientes de pequenas e médias empresas, captou US$ 6 milhões (cerca de R$ 35 milhões) em uma rodada seed liderada pelo fundo argentino NXTP. O aporte vem depois de a empresa fechar seis novos clientes em 2026, entre eles Banco Inter, Getnet, PicPay, Vivo, Ambev e Stone, que usam o modelo da Avra para decidir a quem conceder crédito ou limite com base em dados de comportamento das PMEs. A rodada atual sucede um aporte inicial de US$ 2 milhões captado em 2024, liderado pela gestora MAYA Capital.\n\nO caso mostra que grandes bancos e fintechs já usam inteligência artificial para decidir, de forma mais rápida e granular, a quem oferecer crédito empresarial — o que tende a mudar a experiência do pequeno empresário na hora de pedir um empréstimo ou aumentar um limite. Para quem tem um negócio pequeno ou médio, isso significa que o histórico de dados da própria empresa (vendas, recebíveis, comportamento de pagamento) passa a pesar mais na aprovação de crédito do que apenas garantias tradicionais — vale organizar essas informações e manter um bom histórico financeiro digital, já que são elas que os modelos de IA dos bancos parceiros estão aprendendo a analisar.",
-    "url": "https://startups.com.br/negocios/rodada-de-investimento/com-mais-us-6m-no-caixa-avra-aposta-em-pd-para-crescer-dentro-da-base/",
-    "posicao": 4,
-    "batch_date": "2026-12-05"
   }
 ]
