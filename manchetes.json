@@ -1,6 +1,50 @@
 [
   {
     "tag": "Política",
+    "titulo": "Senado aprova PEC do ajuste fiscal e cria gatilho automático de corte",
+    "fonte": "TV Senado",
+    "data": "10 Dez",
+    "resumo": "Texto aprovado em dois turnos cria mecanismo que limita o crescimento de despesas públicas sempre que a dívida bruta subir, e agora vai à Câmara.",
+    "conteudo": "O Senado aprovou nesta quinta-feira (10) a PEC 26/2026, do ajuste fiscal, em dois turnos (68 votos a 7 no primeiro e 66 a 8 no segundo), enviando o texto à Câmara dos Deputados antes do recesso de fim de ano. A proposta cria um gatilho automático acionado sempre que a dívida bruta do governo cresce em proporção ao PIB: quando isso ocorre, o crescimento real das despesas públicas fica limitado a 1,8% ao ano (hoje o teto é de 2,5%), o custeio administrativo cai 30% e entram em vigor cortes adicionais de 30% no fundo eleitoral e 10% nas emendas parlamentares, com economia estimada em até R$ 78,4 bilhões por ano.\n\nPara quem empreende, o recado é que o ajuste das contas públicas passa a depender menos de decisões políticas pontuais e mais de um mecanismo automático, o que tende a dar mais previsibilidade sobre o rumo fiscal do país nos próximos anos — mas também significa que, em cenários de dívida alta, o governo terá menos espaço para bancar incentivos, subsídios e investimentos públicos que beneficiam cadeias de fornecedores. Vale acompanhar a tramitação na Câmara nos próximos dias, já que o texto final ainda pode trazer ajustes na forma de aplicação do gatilho.",
+    "url": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/senado-aprova-pec-do-ajuste-fiscal-que-aciona-corte-de-gastos-se-a-divida-publica-subir",
+    "posicao": 1,
+    "batch_date": "2026-12-11"
+  },
+  {
+    "tag": "Mercado",
+    "titulo": "Dólar fecha a R$ 5,78 e Ibovespa cai 1,5% com pacote fiscal e juros nos EUA",
+    "fonte": "Dourados News",
+    "data": "10 Dez",
+    "resumo": "Moeda americana sobe a maior nível em semanas e bolsa recua, em reação ao pacote de ajuste fiscal e à decisão de juros do Federal Reserve.",
+    "conteudo": "O dólar fechou esta quinta-feira (10) em alta de 1,69%, a R$ 5,782, maior nível em semanas, enquanto o Ibovespa recuou 1,51% e perdeu cerca de 2.545 pontos, encerrando o pregão perto dos 165.566 pontos. O movimento combinou a reação do mercado ao pacote de ajuste fiscal em tramitação no Congresso, visto por parte dos investidores como ainda insuficiente para conter o crescimento da dívida pública, com a aversão ao risco global após a decisão de juros do Federal Reserve nos Estados Unidos.\n\nPara negócios que dependem de insumos, equipamentos ou serviços importados, um dólar mais caro pressiona diretamente os custos e pode forçar reajustes de preços já no fim do ano. Quem fatura em reais mas tem contratos ou dívidas em dólar também sente o impacto de imediato — vale travar cotações com fornecedores sempre que possível e monitorar o câmbio de perto enquanto o mercado ainda digere o pacote fiscal e as sinalizações do Fed.",
+    "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/10/dolar-sobe-e-fecha-a-r-578-com-temor-do-pacote-fiscal-ibovespa-cai.html",
+    "posicao": 2,
+    "batch_date": "2026-12-11"
+  },
+  {
+    "tag": "Varejo",
+    "titulo": "CNC projeta Natal fraco, com alta real de apenas 0,4% no varejo",
+    "fonte": "Central do Varejo",
+    "data": "03 Dez",
+    "resumo": "Projeção da Confederação Nacional do Comércio aponta o menor fôlego de vendas natalinas em anos, pressionado por juros altos e famílias endividadas.",
+    "conteudo": "A Confederação Nacional do Comércio (CNC) estima que as vendas de Natal somem R$ 103,7 bilhões em 2026, uma alta real de apenas 0,4% em relação ao ano passado, considerada baixa para a data mais importante do varejo. A entidade também prevê a contratação de 103,3 mil trabalhadores temporários, número inferior aos 104,8 mil registrados no Natal de 2025, e aponta que os produtos mais procurados devem custar em média 7,1% mais caros que no ano anterior.\n\nPara o varejista e o pequeno comerciante, a mensagem é de cautela: juros ainda altos e famílias mais endividadas devem seguir travando o consumo a crédito nas compras de fim de ano, o que torna a gestão de estoque e a precificação ainda mais sensíveis nesta reta final de dezembro. Negócios que dependem de vendas sazonais podem reforçar promoções à vista e parcelamentos sem juros para tentar compensar a demanda mais fraca, já que o cenário de crédito caro deve persistir pelo menos até o início de 2027.",
+    "url": "https://centraldovarejo.com.br/natal-2026-e-as-projecoes-de-vendas-do-varejo-brasileiro/",
+    "posicao": 3,
+    "batch_date": "2026-12-11"
+  },
+  {
+    "tag": "Startups",
+    "titulo": "Mottu vira unicórnio avaliada em US$ 1,2 bi com aporte liderado pela Uber",
+    "fonte": "InfoMoney",
+    "data": "10 Dez",
+    "resumo": "Startup brasileira de aluguel de motos capta US$ 125 milhões e firma parceria comercial com a Uber para motoristas e entregadores.",
+    "conteudo": "A Mottu, startup brasileira de aluguel de motos para motociclistas e entregadores, fechou uma rodada de US$ 125 milhões liderada pela Uber, com participação dos fundos Valor Capital Group e Baillie Gifford, que elevou sua avaliação a US$ 1,2 bilhão e a tornou a mais nova unicórnio do país. Além do aporte, as empresas firmaram uma parceria comercial que vai dar a motoristas e entregadores parceiros da Uber acesso à frota de aluguel e à rede de manutenção da Mottu, que já levantou mais de US$ 250 milhões desde sua fundação em 2020 e afirma ter lucro líquido desde 2024.\n\nO caso mostra que, mesmo com juros altos e crédito caro no Brasil, fundos internacionais continuam dispostos a investir pesado em negócios locais com modelo comprovado de geração de caixa — sinal de que operação lucrativa pesa mais que crescimento a qualquer custo na hora de atrair capital. Para quem empreende, o acordo entre Mottu e Uber também ilustra um caminho a observar: parcerias comerciais com grandes plataformas podem abrir canais de distribuição e novos clientes sem depender de aporte externo, alternativa de crescimento para negócios sem acesso fácil a investidores.",
+    "url": "https://www.infomoney.com.br/business/mottu-vira-unicornio-com-aporte-de-us-125-milhoes-liderado-pela-uber/",
+    "posicao": 4,
+    "batch_date": "2026-12-11"
+  },
+  {
+    "tag": "Política",
     "titulo": "Câmara aprova pacote fiscal com CSLL de bancos a 25% e Cide Digital",
     "fonte": "Poder News",
     "data": "09 Dez",
