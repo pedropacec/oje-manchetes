@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Política",
+    "titulo": "STF retoma hoje julgamento que pode acabar com a escala 6x1",
+    "fonte": "O Liberal",
+    "data": "14 Dez",
+    "resumo": "Ministros votam em sessão virtual até terça-feira as regras de transição da jornada 5x2, com corte de 44 para 42 horas semanais já previsto para quarta-feira.",
+    "conteudo": "O Supremo Tribunal Federal retomou nesta segunda-feira (14) o julgamento das quatro ações diretas de inconstitucionalidade (ADIs 8041, 8042, 8051 e 8052) sobre a transição para o fim da escala 6x1, instituída pela Emenda Constitucional 141/2026. A sessão é virtual e vai até as 23h55 de terça-feira (15); o julgamento foi reiniciado, mas antes da pausa o placar estava em 4 a 0 pela manutenção da liminar do relator, ministro Flávio Dino, já acompanhado por Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia. Pelo calendário em vigor, a jornada semanal cai de 44 para 42 horas já nesta quarta-feira (16), com nova redução, para 40 horas, prevista para dezembro de 2027, e Dino fixou prazo de 90 dias a partir de quarta-feira para sindicatos e empresas renegociarem contrapartidas em acordos e convenções coletivas.\n\nPara quem emprega em regime de escala, sobretudo no comércio, nos serviços e na indústria que ainda usam a jornada de seis dias trabalhados por um de folga, a decisão desta semana define se as cláusulas que mantêm a 6x1 perdem validade de imediato ou se há um período de transição mais longo. Vale simular desde já o impacto da redução de 44 para 42 horas na escala de turnos e no custo de mão de obra, e procurar o sindicato patronal da categoria para participar da renegociação coletiva que se abre a partir de quarta-feira, já que o texto final ainda pode trazer ajustes até a conclusão da votação.",
+    "url": "https://www.oliberal.com/economia/stf-vai-retomar-julgamento-sobre-escala-5x2-na-segunda-feira-dia-14-1.1203462",
+    "posicao": 1,
+    "batch_date": "2026-12-14"
+  },
+  {
+    "tag": "Tributário",
+    "titulo": "Simples Nacional: empresas têm até 20/12 para sair do regime híbrido",
+    "fonte": "InvestNews",
+    "data": "02 Dez",
+    "resumo": "Resolução do Comitê Gestor do Simples Nacional dá nova chance a quem optou por recolher IBS e CBS fora do DAS: cancelar até domingo, dia 20, ou ficar no híbrido até junho de 2027.",
+    "conteudo": "A Resolução CGSN nº 194/2026 abriu uma segunda janela, entre 3 de novembro e 20 de dezembro de 2026, para que empresas do Simples Nacional cancelem a opção de recolher o IBS e a CBS pelo regime regular, fora da guia única do DAS — o chamado \"Simples híbrido\". Até 25 de novembro, a Receita Federal já havia recebido mais de 30 mil pedidos de cancelamento, dentro de um universo de mais de 1 milhão de empresas que haviam optado pelo modelo entre os 6,2 milhões de negócios enquadrados no Simples. Quem perder o prazo de domingo (20) fica automaticamente no regime híbrido até junho de 2027, já que o cancelamento é irretratável para esse período.\n\nPara o pequeno empresário, a escolha entre o Simples puro e o híbrido muda o jeito de calcular o IBS e a CBS sobre as vendas de 2027 e o direito de aproveitar créditos da cadeia — no híbrido, a empresa apura e recolhe os dois tributos por fora, o que pode compensar para quem vende principalmente a outras empresas que aproveitam o crédito, mas complica a rotina fiscal de quem fatura sobretudo para o consumidor final. Como o prazo cai num domingo e a Receita não esclareceu se aceita pedidos no fim de semana, vale pedir ao contador para revisar a opção e, se for o caso, protocolar o cancelamento até sexta-feira (18), sem deixar para a última hora.",
+    "url": "https://investnews.com.br/economia/simples-hibrido-cancelamento-ate-20-de-dez/",
+    "posicao": 2,
+    "batch_date": "2026-12-14"
+  },
+  {
+    "tag": "Indústria",
+    "titulo": "Confiança da indústria sobe em dezembro, mas fecha 2 anos no pessimismo",
+    "fonte": "Agência CNI",
+    "data": "11 Dez",
+    "resumo": "Índice de Confiança do Empresário Industrial avança 2 pontos e vai a 42,2, mas segue abaixo da linha dos 50 pontos pelo 24º mês seguido, diz a CNI.",
+    "conteudo": "O Índice de Confiança do Empresário Industrial (ICEI), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11), subiu 2 pontos em dezembro e chegou a 42,2 pontos, puxado por uma alta de 2,2 pontos no Índice de Expectativas, que foi a 48,1. Apesar da melhora no mês, o indicador segue abaixo da linha dos 50 pontos — que separa otimismo de pessimismo — e completa dois anos consecutivos nessa faixa: a última vez em que o empresário industrial se disse otimista foi em dezembro de 2024, quando o ICEI marcou 50,1 pontos, uma queda acumulada de 7,9 pontos desde então. Para a CNI, os juros altos por tempo prolongado e um cenário externo mais adverso explicam o pessimismo persistente.\n\nPara quem fornece para a indústria ou depende dela como cliente, o dado reforça que a cautela na hora de investir e contratar deve continuar no começo de 2027: mesmo com a leve melhora de dezembro, o empresário industrial ainda não vê motivo para acelerar produção ou expansão. Vale usar esse indicador como termômetro antes de fechar contratos de fornecimento de maior prazo com clientes industriais, e não esperar uma retomada firme da demanda enquanto a Selic permanecer no patamar atual.",
+    "url": "https://noticias.portaldaindustria.com.br/noticias/economia/industria-completa-2-anos-de-pessimismo-alerta-cni/",
+    "posicao": 3,
+    "batch_date": "2026-12-14"
+  },
+  {
+    "tag": "Mercado",
+    "titulo": "Atacado pressiona e IGP-M acelera para 0,90% na 1ª prévia de dezembro",
+    "fonte": "FGV",
+    "data": "09 Dez",
+    "resumo": "Índice usado em reajuste de aluguéis e contratos salta de 0,26% para 0,90%, puxado pela disparada do IPA-M, indicador de preços no atacado.",
+    "conteudo": "A primeira prévia do IGP-M de dezembro, divulgada pela Fundação Getulio Vargas (FGV) na quarta-feira (9), acelerou para alta de 0,90%, ante 0,26% na leitura anterior. O movimento foi puxado pelo IPA-M, índice de preços no atacado, que saltou de 0,25% para 1,14% e responde por 60% do peso do IGP-M, enquanto o IPC-M, que mede o varejo, subiu de 0,22% para 0,42% e o INCC-M, da construção civil, recuou de 0,36% para 0,20%.\n\nComo o IGP-M é usado para reajustar aluguéis comerciais, mensalidades e muitos contratos de fornecimento, a aceleração do índice é um alerta direto para quem vai renovar contrato nos próximos meses: o reajuste anual tende a ficar mais caro se o ritmo de dezembro se confirmar nas próximas prévias. Vale negociar com antecedência índices alternativos ou tetos de reajuste em contratos que vencem no início de 2027, e ficar atento à atualização do número com a 2ª prévia, que normalmente sai em meados do mês.",
+    "url": "https://bpmoney.com.br/economia/igpm-sobe-090-primeira-previa-dezembro-fgv/",
+    "posicao": 4,
+    "batch_date": "2026-12-14"
+  },
+  {
     "tag": "Tributário",
     "titulo": "Novo regulamento da reforma tributária fixa prazo até 31/12 para empresas",
     "fonte": "IOB",
@@ -130,49 +174,5 @@
     "url": "https://www.infomoney.com.br/business/mottu-vira-unicornio-com-aporte-de-us-125-milhoes-liderado-pela-uber/",
     "posicao": 4,
     "batch_date": "2026-12-11"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Câmara aprova pacote fiscal com CSLL de bancos a 25% e Cide Digital",
-    "fonte": "Poder News",
-    "data": "09 Dez",
-    "resumo": "Projeto que eleva a tributação de bancos e cria cobrança sobre big techs passa pela Câmara em regime de urgência e já vai a voto acelerado no Senado.",
-    "conteudo": "A Câmara dos Deputados aprovou, em regime de urgência, por 318 votos a 153, o PL 6155/2026, parte do pacote de ajuste fiscal do governo Lula, e avançou com a votação do mérito do texto na noite de quarta-feira (9). Relatado pelo deputado Claudio Cajado (PP-BA), o projeto eleva a CSLL cobrada dos bancos de 20% para 25% e cria uma espécie de Cide Digital incidindo sobre grandes empresas de tecnologia, com arrecadação estimada em cerca de R$ 18 bilhões para 2027. O texto agora segue para o Senado, que deve votar em ritmo acelerado ainda nesta quinta-feira (10), junto com a PEC que limita o crescimento das despesas públicas — o Planalto quer concluir a tramitação ainda em 2026, antes do recesso parlamentar de 23 de dezembro.\n\nPara quem empreende, o pacote tem dois pontos de atenção direta: uma CSLL mais alta para os bancos tende a ser repassada em spreads e tarifas de crédito, encarecendo ainda mais o financiamento de capital de giro; já a nova cobrança sobre big techs pode impactar o custo de serviços como anúncios digitais, computação em nuvem e plataformas usadas no dia a dia de negócios que vendem ou se promovem on-line. Como o texto ainda pode mudar no Senado nos próximos dias, vale acompanhar o desfecho antes de fechar contratos de crédito ou de mídia digital que dependam desses custos.",
-    "url": "https://podernews.com.br/2026/12/09/camara-e-senado-avancam-em-pacote-de-ajuste-fiscal-nesta-quarta-9/",
-    "posicao": 1,
-    "batch_date": "2026-12-10"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "Copom mantém Selic em 13,75% e fecha 2026 sem novo corte",
-    "fonte": "Suno Notícias",
-    "data": "09 Dez",
-    "resumo": "Decisão unânime da última reunião do ano confirma juros estáveis, mas o Banco Central eleva a projeção de inflação para acima do teto da meta.",
-    "conteudo": "O Copom manteve a Selic em 13,75% ao ano por decisão unânime na quarta-feira (9), na segunda reunião seguida sem alteração e na última de 2026, encerrando o ano no mesmo nível em que fechou novembro. O comunicado foi lido como neutro: manteve a avaliação de que a taxa atual é \"substancialmente contracionista\" e não deu pistas sobre quando o ciclo de cortes pode ser retomado. A projeção do próprio Banco Central para o IPCA de 2026 recuou de 5,6% para 5,5%, ainda acima do teto da meta de inflação, de 4,5%, enquanto a estimativa para o segundo trimestre de 2028 subiu de 3,5% para 3,6%.\n\nPara quem toma crédito para o negócio, a mensagem prática é que o custo do dinheiro deve seguir alto pelo menos até o início de 2027, já que o Banco Central não indicou data para voltar a cortar juros. Vale usar a pausa para renegociar prazos e taxas de financiamentos existentes antes de assumir novas dívidas, e acompanhar com atenção o cenário de inflação ainda fora da meta, que tende a manter pressão sobre insumos e sobre o câmbio nas próximas semanas.",
-    "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
-    "posicao": 2,
-    "batch_date": "2026-12-10"
-  },
-  {
-    "tag": "Empreendedorismo",
-    "titulo": "Novo teto do MEI sobe para R$ 110 mil a partir de janeiro de 2027",
-    "fonte": "IOB Notícias",
-    "data": "06 Dez",
-    "resumo": "Lei sancionada em outubro começa a valer no início do ano que vem e também permite ao MEI contratar até dois funcionários.",
-    "conteudo": "A Lei Complementar 238/2026, sancionada em 21 de outubro, eleva o limite de faturamento anual do Microempreendedor Individual de R$ 81 mil para R$ 110 mil a partir de 1º de janeiro de 2027, com novo salto para R$ 140 mil em 2028, este último condicionado ao desempenho das contas públicas. A norma também permite que o MEI contrate até dois funcionários, um a mais que o limite atual, desde que cada um receba pelo menos um salário mínimo ou o piso da categoria profissional, e prevê perdão de dívidas acumuladas do DAS para quem mantiver em dia as parcelas mensais nos seis primeiros meses de 2027.\n\nPara quem está perto do teto atual de R$ 81 mil, a folga de R$ 29 mil abre espaço para crescer em 2027 sem precisar migrar para o Simples Nacional, regime mais burocrático. Quem tem dívidas de DAS em aberto já pode começar a organizar o caixa para honrar os boletos a partir de janeiro e garantir o perdão, e quem planeja contratar deve simular o novo limite de dois funcionários na folha, lembrando que o piso salarial também deve subir em 2027.",
-    "url": "https://noticias.iob.com.br/novo-limite-mei/",
-    "posicao": 3,
-    "batch_date": "2026-12-10"
-  },
-  {
-    "tag": "Varejo",
-    "titulo": "Black Friday fica abaixo do esperado e varejo encara ritmo fraco rumo ao Natal",
-    "fonte": "Central do Varejo",
-    "data": "30 Nov",
-    "resumo": "E-commerce faturou R$ 11,66 bilhões nos quatro dias de novembro, alta de 4,4%, bem abaixo da alta de 20,7% que havia sido projetada.",
-    "conteudo": "O comércio eletrônico brasileiro faturou R$ 11,66 bilhões durante os quatro dias da Black Friday 2026 (26 a 29 de novembro), alta nominal de 4,4% sobre o ano anterior, com 63,4 milhões de produtos vendidos, segundo dados da Confi/Neotrust compilados pelo Central do Varejo. O resultado ficou 12,3% abaixo da alta de 20,7% projetada em outubro pela própria Neotrust. Só na sexta-feira (27), data mais forte do evento, o faturamento somou R$ 5,45 bilhões, alta de 3%: o número de pedidos cresceu 10,5%, mas o ticket médio caiu 5,5%, o que explica o avanço mais tímido em valor do que em volume de vendas.\n\nPara o pequeno e médio varejista, o ticket médio em queda é o dado mais relevante: mostra um consumidor mais sensível a preço, que compra mais itens de valor menor, um padrão que tende a se repetir nas compras de Natal. Vale revisar para baixo metas de faturamento montadas com base em projeções otimistas de outubro, reforçar parcelamento e frete grátis para sustentar o volume de pedidos, e calibrar o estoque de dezembro considerando que o cliente está comprando mais, mas gastando menos por compra.",
-    "url": "https://centraldovarejo.com.br/e-commerce-cresce-44-na-black-friday-2026-contra-207-projetados-em-outubro/",
-    "posicao": 4,
-    "batch_date": "2026-12-10"
   }
 ]
