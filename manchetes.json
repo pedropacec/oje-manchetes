@@ -1,11 +1,55 @@
 [
   {
+    "tag": "Juros",
+    "titulo": "Copom mantém Selic em 13,75% e fecha 2026 sem sinal de corte",
+    "fonte": "O Tempo",
+    "data": "09 Dez",
+    "resumo": "Decisão unânime na última reunião do ano mantém o crédito caro; mercado só espera volta dos cortes em agosto de 2027.",
+    "conteudo": "O Copom decidiu, por unanimidade, manter a Selic em 13,75% ao ano na reunião de 9 de dezembro, a última de 2026 e a segunda seguida sem alteração, encerrando um ciclo de cortes que havia trazido a taxa a partir de 15% ao longo do ano. O comitê citou a inflação acima do teto de 4,5% da meta e um cenário externo mais hostil, com o conflito no Oriente Médio pressionando o petróleo e juros ainda altos nas economias avançadas, como razões para a cautela, sem indicar data para retomar os cortes; a próxima reunião está marcada para 26 e 27 de janeiro de 2027, e o mercado, segundo o Focus, só projeta nova queda da Selic a partir de agosto.\n\nPara quem empreende, a sinalização é de que o crédito segue caro por mais tempo do que se esperava no início do ano: financiar capital de giro, equipamentos ou expansão continua custando caro em janeiro e fevereiro, já que o Copom não dá nenhum horizonte para a retomada dos cortes. Vale rever o planejamento financeiro de 2027 considerando juros nesse patamar até pelo menos o meio do ano, priorizar o uso de linhas com taxas menores, como as com garantia, e evitar depender de crédito rotativo ou cheque especial para fechar o caixa.",
+    "url": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75",
+    "posicao": 1,
+    "batch_date": "2026-12-15"
+  },
+  {
+    "tag": "Tributário",
+    "titulo": "Câmara aprova Cide-Digital de 5% para big techs e CSLL maior para bancos",
+    "fonte": "Exame",
+    "data": "11 Dez",
+    "resumo": "Projeto também cria IRRF de 5% sobre LCI, LCA, CRI e CRA e segue para sanção, com efeitos a partir de abril se publicado ainda em dezembro.",
+    "conteudo": "A Câmara dos Deputados concluiu, na madrugada de 11 de dezembro, a votação do PL 6.155/2026 ao rejeitar os destaques do Senado, e o texto seguiu para sanção presidencial, com prazo até 4 de janeiro de 2027. A proposta cria a Cide-Digital, contribuição de 5% sobre a receita bruta mensal obtida no Brasil por grandes grupos de tecnologia, eleva de 20% para 25% a alíquota da CSLL cobrada dos bancos e passa a tributar em 5% de IRRF os rendimentos de LCI, LCA, CRI, CRA e LIG, hoje isentos — papéis já emitidos até 31 de dezembro de 2026 mantêm a isenção. Pelas regras aprovadas, os efeitos começam no primeiro dia do quarto mês seguinte à publicação da lei, o que aponta para abril de 2027 caso a sanção saia ainda em dezembro.\n\nPara o pequeno e médio empresário, o efeito mais direto tende a vir pela CSLL mais alta dos bancos, que pressiona o custo de operação das instituições financeiras e pode se refletir em spreads e tarifas de crédito já no próximo ano, e pela nova tributação de LCI e LCA, hoje usados por muita empresa como reserva de caixa isenta. Vale reavaliar com o contador, antes de abril, onde estão aplicados os recursos de curto prazo do negócio e considerar antecipar aplicações em papéis que ainda serão emitidos até o fim de dezembro, enquanto a isenção atual pode ser garantida.",
+    "url": "https://exame.com/brasil/camara-aprova-taxacao-de-big-techs-bancos-e-investimentos-texto-vai-a-sancao/",
+    "posicao": 2,
+    "batch_date": "2026-12-15"
+  },
+  {
+    "tag": "MEI",
+    "titulo": "Teto do MEI sobe de R$ 81 mil para R$ 110 mil a partir de 2027",
+    "fonte": "IOB",
+    "data": "06 Dez",
+    "resumo": "Lei Complementar 238/2026 também libera contratação de até 2 funcionários; resolução do Simples Nacional já traz regras de transição para quem passou do limite em 2026.",
+    "conteudo": "A Lei Complementar 238/2026, publicada em 21 de outubro, eleva o teto de faturamento anual do MEI de R$ 81 mil para R$ 110 mil a partir de janeiro de 2027, com nova alta prevista para R$ 140 mil em 2028, e passa a permitir a contratação de até dois funcionários, ante apenas um hoje. A Resolução CGSN nº 198/2026, do Comitê Gestor do Simples Nacional, publicada em 26 de novembro, detalhou as regras de transição para quem abrir o MEI ao longo de 2027 — nesse caso o limite é proporcional aos meses de atividade, com referência mensal subindo de R$ 6.750 para cerca de R$ 9.166,67 — e deixou claro que quem ultrapassou o limite de R$ 81 mil em 2026 não tem perdão automático de tributos ou multas pelo excesso.\n\nPara quem já é MEI ou pensa em abrir um, o novo teto dá fôlego para crescer sem precisar migrar para o Simples Nacional como microempresa logo de cara, e a liberação para contratar dois funcionários pode viabilizar negócios que hoje esbarram no limite de um empregado. Vale usar o início de 2027 para reprogramar metas de faturamento com a margem maior, mas sem esquecer que o valor do DAS não muda com o novo teto — ele só sobe com o reajuste do salário mínimo —, e quem já ultrapassou R$ 81 mil em 2026 deve procurar o contador agora para regularizar a situação antes de aproveitar as novas regras.",
+    "url": "https://noticias.iob.com.br/novo-limite-mei/",
+    "posicao": 3,
+    "batch_date": "2026-12-15"
+  },
+  {
+    "tag": "Crédito",
+    "titulo": "Inadimplência das empresas bate novo recorde: 9,5 milhões de CNPJs negativados",
+    "fonte": "Brasil em Folhas",
+    "data": "11 Dez",
+    "resumo": "Levantamento da Serasa Experian mostra dívidas de R$ 254,2 bilhões em outubro, alta de 12% em 12 meses, e reforça o aperto de crédito e caixa enfrentado pelas empresas.",
+    "conteudo": "A Serasa Experian registrou 9,5 milhões de empresas (CNPJs) inadimplentes no Brasil em outubro, o maior número da série histórica, com dívidas negativadas somando R$ 254,2 bilhões — alta de 12% em relação a outubro de 2025. O indicador vem subindo mês a mês ao longo de 2026, puxado pelos juros altos que encarecem tanto o crédito para capital de giro quanto a renegociação de dívidas já atrasadas, e as micro e pequenas empresas concentram a maior parte dos CNPJs negativados.\n\nPara quem vende a prazo, o recorde é um alerta para apertar a análise de crédito antes de fechar negócio: checar restrições e histórico de pagamento do cliente, definir limites compatíveis com a capacidade real de faturamento de cada um e monitorar a carteira continuamente ajuda a evitar calote. Negócios mais expostos a vendas parceladas também podem considerar contratar seguro de crédito ou antecipar recebíveis para aliviar o caixa, mesmo com o custo financeiro dessas soluções, enquanto o cenário de crédito caro e inadimplência em alta não dá sinais de virar no curto prazo.",
+    "url": "https://brasilemfolhas.com.br/2026/12/brasil-atinge-recorde-de-9-5-milhoes-de-empresas-inadimplentes/",
+    "posicao": 4,
+    "batch_date": "2026-12-15"
+  },
+  {
     "tag": "Política",
     "titulo": "STF retoma hoje julgamento que pode acabar com a escala 6x1",
     "fonte": "O Liberal",
     "data": "14 Dez",
     "resumo": "Ministros votam em sessão virtual até terça-feira as regras de transição da jornada 5x2, com corte de 44 para 42 horas semanais já previsto para quarta-feira.",
-    "conteudo": "O Supremo Tribunal Federal retomou nesta segunda-feira (14) o julgamento das quatro ações diretas de inconstitucionalidade (ADIs 8041, 8042, 8051 e 8052) sobre a transição para o fim da escala 6x1, instituída pela Emenda Constitucional 141/2026. A sessão é virtual e vai até as 23h55 de terça-feira (15); o julgamento foi reiniciado, mas antes da pausa o placar estava em 4 a 0 pela manutenção da liminar do relator, ministro Flávio Dino, já acompanhado por Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia. Pelo calendário em vigor, a jornada semanal cai de 44 para 42 horas já nesta quarta-feira (16), com nova redução, para 40 horas, prevista para dezembro de 2027, e Dino fixou prazo de 90 dias a partir de quarta-feira para sindicatos e empresas renegociarem contrapartidas em acordos e convenções coletivas.\n\nPara quem emprega em regime de escala, sobretudo no comércio, nos serviços e na indústria que ainda usam a jornada de seis dias trabalhados por um de folga, a decisão desta semana define se as cláusulas que mantêm a 6x1 perdem validade de imediato ou se há um período de transição mais longo. Vale simular desde já o impacto da redução de 44 para 42 horas na escala de turnos e no custo de mão de obra, e procurar o sindicato patronal da categoria para participar da renegociação coletiva que se abre a partir de quarta-feira, já que o texto final ainda pode trazer ajustes até a conclusão da votação.",
+    "conteudo": "O Supremo Tribunal Federal (STF) retomou nesta segunda-feira (14) o julgamento das quatro ações diretas de inconstitucionalidade (ADIs 8041, 8042, 8051 e 8052) sobre a transição para o fim da escala 6x1, instituída pela Emenda Constitucional 141/2026. A sessão é virtual e vai até as 23h55 de terça-feira (15); o julgamento foi reiniciado, mas antes da pausa o placar estava em 4 a 0 pela manutenção da liminar do relator, ministro Flávio Dino, já acompanhado por Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia. Pelo calendário em vigor, a jornada semanal cai de 44 para 42 horas já nesta quarta-feira (16), com nova redução, para 40 horas, prevista para dezembro de 2027, e Dino fixou prazo de 90 dias a partir de quarta-feira para sindicatos e empresas renegociarem contrapartidas em acordos e convenções coletivas.\n\nPara quem emprega em regime de escala, sobretudo no comércio, nos serviços e na indústria que ainda usam a jornada de seis dias trabalhados por um de folga, a decisão desta semana define se as cláusulas que mantêm a 6x1 perdem validade de imediato ou se há um período de transição mais longo. Vale simular desde já o impacto da redução de 44 para 42 horas na escala de turnos e no custo de mão de obra, e procurar o sindicato patronal da categoria para participar da renegociação coletiva que se abre a partir de quarta-feira, já que o texto final ainda pode trazer ajustes até a conclusão da votação.",
     "url": "https://www.oliberal.com/economia/stf-vai-retomar-julgamento-sobre-escala-5x2-na-segunda-feira-dia-14-1.1203462",
     "posicao": 1,
     "batch_date": "2026-12-14"
@@ -130,49 +174,5 @@
     "url": "https://www.cut.org.br/noticias/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais-9b1d/",
     "posicao": 4,
     "batch_date": "2026-12-12"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Senado aprova PEC do ajuste fiscal e cria gatilho automático de corte",
-    "fonte": "TV Senado",
-    "data": "10 Dez",
-    "resumo": "Texto aprovado em dois turnos cria mecanismo que limita o crescimento de despesas públicas sempre que a dívida bruta subir, e agora vai à Câmara.",
-    "conteudo": "O Senado aprovou nesta quinta-feira (10) a PEC 26/2026, do ajuste fiscal, em dois turnos (68 votos a 7 no primeiro e 66 a 8 no segundo), enviando o texto à Câmara dos Deputados antes do recesso de fim de ano. A proposta cria um gatilho automático acionado sempre que a dívida bruta do governo cresce em proporção ao PIB: quando isso ocorre, o crescimento real das despesas públicas fica limitado a 1,8% ao ano (hoje o teto é de 2,5%), o custeio administrativo cai 30% e entram em vigor cortes adicionais de 30% no fundo eleitoral e 10% nas emendas parlamentares, com economia estimada em até R$ 78,4 bilhões por ano.\n\nPara quem empreende, o recado é que o ajuste das contas públicas passa a depender menos de decisões políticas pontuais e mais de um mecanismo automático, o que tende a dar mais previsibilidade sobre o rumo fiscal do país nos próximos anos — mas também significa que, em cenários de dívida alta, o governo terá menos espaço para bancar incentivos, subsídios e investimentos públicos que beneficiam cadeias de fornecedores. Vale acompanhar a tramitação na Câmara nos próximos dias, já que o texto final ainda pode trazer ajustes na forma de aplicação do gatilho.",
-    "url": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/senado-aprova-pec-do-ajuste-fiscal-que-aciona-corte-de-gastos-se-a-divida-publica-subir",
-    "posicao": 1,
-    "batch_date": "2026-12-11"
-  },
-  {
-    "tag": "Mercado",
-    "titulo": "Dólar fecha a R$ 5,78 e Ibovespa cai 1,5% com pacote fiscal e juros nos EUA",
-    "fonte": "Dourados News",
-    "data": "10 Dez",
-    "resumo": "Moeda americana sobe a maior nível em semanas e bolsa recua, em reação ao pacote de ajuste fiscal e à decisão de juros do Federal Reserve.",
-    "conteudo": "O dólar fechou esta quinta-feira (10) em alta de 1,69%, a R$ 5,782, maior nível em semanas, enquanto o Ibovespa recuou 1,51% e perdeu cerca de 2.545 pontos, encerrando o pregão perto dos 165.566 pontos. O movimento combinou a reação do mercado ao pacote de ajuste fiscal em tramitação no Congresso, visto por parte dos investidores como ainda insuficiente para conter o crescimento da dívida pública, com a aversão ao risco global após a decisão de juros do Federal Reserve nos Estados Unidos.\n\nPara negócios que dependem de insumos, equipamentos ou serviços importados, um dólar mais caro pressiona diretamente os custos e pode forçar reajustes de preços já no fim do ano. Quem fatura em reais mas tem contratos ou dívidas em dólar também sente o impacto de imediato — vale travar cotações com fornecedores sempre que possível e monitorar o câmbio de perto enquanto o mercado ainda digere o pacote fiscal e as sinalizações do Fed.",
-    "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/10/dolar-sobe-e-fecha-a-r-578-com-temor-do-pacote-fiscal-ibovespa-cai.html",
-    "posicao": 2,
-    "batch_date": "2026-12-11"
-  },
-  {
-    "tag": "Varejo",
-    "titulo": "CNC projeta Natal fraco, com alta real de apenas 0,4% no varejo",
-    "fonte": "Central do Varejo",
-    "data": "03 Dez",
-    "resumo": "Projeção da Confederação Nacional do Comércio aponta o menor fôlego de vendas natalinas em anos, pressionado por juros altos e famílias endividadas.",
-    "conteudo": "A Confederação Nacional do Comércio (CNC) estima que as vendas de Natal somem R$ 103,7 bilhões em 2026, uma alta real de apenas 0,4% em relação ao ano passado, considerada baixa para a data mais importante do varejo. A entidade também prevê a contratação de 103,3 mil trabalhadores temporários, número inferior aos 104,8 mil registrados no Natal de 2025, e aponta que os produtos mais procurados devem custar em média 7,1% mais caros que no ano anterior.\n\nPara o varejista e o pequeno comerciante, a mensagem é de cautela: juros ainda altos e famílias mais endividadas devem seguir travando o consumo a crédito nas compras de fim de ano, o que torna a gestão de estoque e a precificação ainda mais sensíveis nesta reta final de dezembro. Negócios que dependem de vendas sazonais podem reforçar promoções à vista e parcelamentos sem juros para tentar compensar a demanda mais fraca, já que o cenário de crédito caro deve persistir pelo menos até o início de 2027.",
-    "url": "https://centraldovarejo.com.br/natal-2026-e-as-projecoes-de-vendas-do-varejo-brasileiro/",
-    "posicao": 3,
-    "batch_date": "2026-12-11"
-  },
-  {
-    "tag": "Startups",
-    "titulo": "Mottu vira unicórnio avaliada em US$ 1,2 bi com aporte liderado pela Uber",
-    "fonte": "InfoMoney",
-    "data": "10 Dez",
-    "resumo": "Startup brasileira de aluguel de motos capta US$ 125 milhões e firma parceria comercial com a Uber para motoristas e entregadores.",
-    "conteudo": "A Mottu, startup brasileira de aluguel de motos para motociclistas e entregadores, fechou uma rodada de US$ 125 milhões liderada pela Uber, com participação dos fundos Valor Capital Group e Baillie Gifford, que elevou sua avaliação a US$ 1,2 bilhão e a tornou a mais nova unicórnio do país. Além do aporte, as empresas firmaram uma parceria comercial que vai dar a motoristas e entregadores parceiros da Uber acesso à frota de aluguel e à rede de manutenção da Mottu, que já levantou mais de US$ 250 milhões desde sua fundação em 2020 e afirma ter lucro líquido desde 2024.\n\nO caso mostra que, mesmo com juros altos e crédito caro no Brasil, fundos internacionais continuam dispostos a investir pesado em negócios locais com modelo comprovado de geração de caixa — sinal de que operação lucrativa pesa mais que crescimento a qualquer custo na hora de atrair capital. Para quem empreende, o acordo entre Mottu e Uber também ilustra um caminho a observar: parcerias comerciais com grandes plataformas podem abrir canais de distribuição e novos clientes sem depender de aporte externo, alternativa de crescimento para negócios sem acesso fácil a investidores.",
-    "url": "https://www.infomoney.com.br/business/mottu-vira-unicornio-com-aporte-de-us-125-milhoes-liderado-pela-uber/",
-    "posicao": 4,
-    "batch_date": "2026-12-11"
   }
 ]
