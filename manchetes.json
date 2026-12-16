@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Trabalhista",
+    "titulo": "Jornada de 42 horas semanais passa a valer hoje em todo o país",
+    "fonte": "TVT News",
+    "data": "16 Dez",
+    "resumo": "STF rejeitou pedido de adiamento e manteve o fim gradual da escala 6x1, com a primeira redução da carga horária entrando em vigor nesta quarta.",
+    "conteudo": "O STF concluiu na noite de terça-feira (15) o julgamento virtual das ações sobre a transição da escala 6x1 para a 5x2 e, por 7 votos a 3, rejeitou o pedido da PGR e de ministros divergentes para adiar o início da mudança. Com isso, a partir desta quarta-feira (16), a jornada máxima semanal cai de 44 para 42 horas, sem redução de salário, garantindo dois dias de descanso remunerado por semana a quem ainda trabalha na escala de seis dias por um; um decreto já fixou o novo divisor do valor da hora trabalhada em 210, e a próxima etapa, com redução para 40 horas, está marcada para dezembro de 2027.\n\nPara quem emprega em regime de escala — comércio, serviços e indústria concentram a maior parte dos casos —, a mudança já está em vigor e pede ação imediata: refazer a escala de turnos para caber nas 42 horas, recalcular o custo da hora extra com o novo divisor e reorganizar a cobertura caso a folga extra abra buracos na operação. O prazo para formalizar a mudança no eSocial, pelo evento S-2206, vai até 15 de janeiro de 2027, mas como a jornada já mudou na prática, vale regularizar o quanto antes para evitar autuação e aproveitar para renegociar, junto ao sindicato patronal, as contrapartidas previstas nessa transição.",
+    "url": "https://tvtnews.com.br/stf-plenario-maioria-manter-transicao-escala-5x2/",
+    "posicao": 1,
+    "batch_date": "2026-12-16"
+  },
+  {
+    "tag": "Juros",
+    "titulo": "Fed sobe juros para 4%-4,25% e reduz margem para corte da Selic",
+    "fonte": "InfoMoney",
+    "data": "09 Dez",
+    "resumo": "Segunda alta do ano nos EUA e sinalização de novo aperto em 2027 encolhem o diferencial de juros com o Brasil e pressionam o câmbio.",
+    "conteudo": "O Federal Reserve elevou, em 9 de dezembro, os juros básicos dos Estados Unidos para a faixa entre 4% e 4,25% ao ano, a segunda alta do ano depois do movimento de setembro, e o dot plot — gráfico que resume a projeção dos dirigentes do banco central americano — passou a apontar a taxa terminando 2027 entre 4,50% e 4,75%, sinalizando mais aperto à frente em vez do corte que parte do mercado esperava. Com a Selic em 13,75% ao ano, o diferencial entre os juros brasileiros e o teto da taxa americana encolheu de 9,75 para 9,5 pontos percentuais, reduzindo o colchão que o Brasil usa para atrair capital estrangeiro sem precisar manter o próprio juro tão alto.\n\nNa prática, juro americano mais alto por mais tempo tende a manter o dólar pressionado e a reforçar a resistência do Copom em cortar a Selic antes de agosto de 2027, como o próprio comitê já vinha sinalizando. Quem depende de insumo importado ou carrega dívida atrelada ao câmbio ganha um motivo a mais para travar preço com fornecedor e buscar proteção cambial agora, e quem tem dívida em reais a taxas pós-fixadas não deve contar com alívio no custo do crédito tão cedo — o cenário externo joga contra qualquer corte de juro no Brasil no curto prazo.",
+    "url": "https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/",
+    "posicao": 2,
+    "batch_date": "2026-12-16"
+  },
+  {
+    "tag": "Varejo",
+    "titulo": "CNC projeta Natal de R$ 103,7 bi, mas alta real é de só 0,4%",
+    "fonte": "Viva",
+    "data": "03 Dez",
+    "resumo": "Juros altos e famílias endividadas limitam o crescimento das vendas na data mais importante do varejo, segundo a Confederação Nacional do Comércio.",
+    "conteudo": "A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) estima que o comércio brasileiro deve faturar R$ 103,7 bilhões neste Natal, alta de apenas 0,4% sobre os R$ 103,3 bilhões movimentados em 2025. A entidade atribui o crescimento fraco à combinação de juros ainda altos com famílias mais endividadas, que seguem destinando parte maior da renda ao pagamento de dívidas em vez de consumo, mesmo com o mercado de trabalho relativamente aquecido nesta reta final do ano.\n\nPara quem vende no varejo, a projeção é um alerta para não replicar o planejamento de anos de crescimento mais forte: com a data avançando perto da inflação, o ganho real tende a vir mais de margem e mix de produtos do que de volume adicional, o que torna a gestão de estoque e a negociação com fornecedores ainda mais decisivas para fechar dezembro no azul. Vale também reforçar o controle de inadimplência nas vendas parceladas de fim de ano, já que o mesmo crédito caro que limita o consumo do cliente também encarece o capital de giro de quem precisa reforçar o caixa depois das festas.",
+    "url": "https://viva.com.br/dinheiro/comercio-deve-movimentar-r-1037-bilhoes-neste-natal-estima-cnc.html",
+    "posicao": 3,
+    "batch_date": "2026-12-16"
+  },
+  {
+    "tag": "Startups",
+    "titulo": "Khal capta R$ 10 milhões para automatizar atendimento com IA",
+    "fonte": "Brazil Journal",
+    "data": "03 Dez",
+    "resumo": "Rodada seed liderada pela gestora Big Bets teve a Vivo como investidora e cliente, e mira ampliar de 3 milhões para 40 milhões de atendimentos por mês até 2027.",
+    "conteudo": "A Khal, startup brasileira de tecnologia agêntica para atendimento, vendas e retenção de clientes, levantou R$ 10 milhões em uma rodada seed liderada pela gestora Big Bets, com participação da Vivo Ventures, da Norte Ventures e da Valutia. A Vivo entrou na rodada depois de já ser cliente da startup, que hoje atende grandes empresas como Hapvida e Cogna e realiza mais de 3 milhões de atendimentos por mês, com a meta de chegar a 40 milhões até o fim de 2027; o dinheiro vai para desenvolvimento de produto, expansão comercial e construção de um modelo de inteligência artificial próprio, com foco em segurança e soberania dos dados.\n\nO caso mostra a um dono de negócio menor onde o investidor está apostando dentro de IA aplicada a atendimento: não em chatbots genéricos, mas em agentes que tocam vendas e retenção de ponta a ponta, com clientes grandes validando o produto antes mesmo do aporte. Para quem avalia contratar ferramentas de atendimento automatizado, vale usar esse tipo de rodada como termômetro de maturidade do mercado e negociar contratos-piloto menores antes de migrar o atendimento inteiro para IA, especialmente em operações em que reter o cliente pesa tanto quanto vender.",
+    "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
+    "posicao": 4,
+    "batch_date": "2026-12-16"
+  },
+  {
     "tag": "Juros",
     "titulo": "Copom mantém Selic em 13,75% e fecha 2026 sem sinal de corte",
     "fonte": "O Tempo",
@@ -130,49 +174,5 @@
     "url": "https://istoe.com.br/vendas-caem-sete-oito-setores-comercio-ibge-outubro-2026",
     "posicao": 4,
     "batch_date": "2026-12-13"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "Inflação oficial acelera a 0,36% em novembro e passa do teto da meta",
-    "fonte": "Agência IBGE Notícias",
-    "data": "11 Dez",
-    "resumo": "IPCA surpreende com alta nos alimentos e leva a inflação em 12 meses a 4,82%, bem acima do limite perseguido pelo Banco Central.",
-    "conteudo": "O IBGE divulgou nesta sexta-feira (11) que o IPCA subiu 0,36% em novembro, acelerando frente aos 0,14% de outubro e puxado pelo grupo Alimentação e Bebidas, que avançou 1,70% e teve o maior impacto no índice (0,36 ponto percentual) — o tomate, sozinho, subiu 43,36% no mês e foi o item de maior peso individual. No acumulado do ano, a inflação chega a 4,47%, e em 12 meses soma 4,82%, bem acima do teto de 4,5% da meta perseguida pelo Banco Central.\n\nPara quem empreende, sobretudo em food service, mercados e qualquer negócio que compre alimentos como insumo, a pressão nos preços de novembro reforça um cenário já conhecido: com a inflação fugindo da meta, fica mais difícil o Banco Central sinalizar corte de juros no curto prazo, o que mantém o crédito caro para quem financia capital de giro ou investimento. Vale repassar com cautela os reajustes de insumos ao preço final e renegociar contratos de fornecimento antes que a alta dos alimentos pressione ainda mais a margem no fim de ano.",
-    "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro",
-    "posicao": 1,
-    "batch_date": "2026-12-12"
-  },
-  {
-    "tag": "Trabalhista",
-    "titulo": "Salário mínimo de 2027 pode subir para R$ 1.744, projeta governo",
-    "fonte": "IstoÉ Dinheiro",
-    "data": "07 Dez",
-    "resumo": "Simulação da Fazenda eleva a estimativa do piso nacional do ano que vem, com impacto direto na folha de pagamento de pequenos negócios.",
-    "conteudo": "Uma simulação divulgada em 7 de dezembro pelo Ministério da Fazenda aponta que o salário mínimo de 2027 pode chegar a R$ 1.744, R$ 3 acima da previsão de R$ 1.741 que constava do Orçamento enviado ao Congresso em agosto. O valor representaria um aumento de R$ 123 (7,6%) sobre o piso de R$ 1.621 vigente em 2026, resultado da soma entre a inflação acumulada (INPC de dezembro de 2025 a novembro de 2026, divulgado pelo IBGE nesta sexta-feira, 11) e um ganho real de 2,3% atrelado à regra que vincula o reajuste ao crescimento do PIB de dois anos antes. O número definitivo só fica fechado com o decreto presidencial, esperado para o fim de dezembro.\n\nPara quem tem funcionários registrados, cada real de aumento no piso nacional é sentido na folha inteira: além dos salários próximos do mínimo, sobem proporcionalmente o 13º, as férias e os encargos patronais de INSS e FGTS calculados sobre essa base. Vale começar já a simular esse custo extra no orçamento de 2027, principalmente para negócios com equipe maior ou que pagam o piso para a maioria dos cargos, para não ser pego de surpresa quando o decreto for publicado.",
-    "url": "https://istoedinheiro.com.br/salario-minimo-2027-1744-aumento-123-reais",
-    "posicao": 2,
-    "batch_date": "2026-12-12"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Senado fixa alíquota de referência da CBS em 10,5% para 2027",
-    "fonte": "Fenacon",
-    "data": "09 Dez",
-    "resumo": "Resolução aprovada no plenário define o teto do novo tributo que substitui PIS/Cofins, abaixo do calculado pelo TCU.",
-    "conteudo": "O Senado aprovou, em 9 de dezembro, o PRS 76/2026, que fixa em 10,5% a alíquota de referência da CBS (Contribuição sobre Bens e Serviços) para 2027 — 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União. Como a CBS será reduzida em 0,1 ponto para compensar o IBS, que terá alíquota de 0,1% em 2027 e 2028, a alíquota padrão efetiva que incidirá sobre as empresas no próximo ano fica em 10,4%. O texto, do relator Eduardo Braga (MDB-AM), segue agora para promulgação como resolução do Senado, sem precisar de sanção presidencial.\n\nPara quem precifica produtos e serviços, 10,4% é o número a usar nas primeiras simulações de preço para 2027, mesmo sabendo que a alíquota efetiva paga por cada negócio varia conforme os créditos recuperados ao longo da cadeia. Vale já começar, com o contador, a modelar o impacto da CBS somada ao IBS — ainda em definição — na margem do negócio, porque 2027 marca a entrada em vigor do novo sistema tributário em paralelo ao atual.",
-    "url": "https://fenacon.org.br/noticias/senado-aprova-aliquota-de-105-da-cbs-para-2027/",
-    "posicao": 3,
-    "batch_date": "2026-12-12"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Câmara aprova regras para big techs; Cade ganha poder sobre plataformas",
-    "fonte": "Agência Brasil",
-    "data": "03 Dez",
-    "resumo": "Projeto aprovado por 311 votos a 160 cria superintendência no Cade para fiscalizar concorrência em marketplaces, redes sociais e serviços de nuvem.",
-    "conteudo": "A Câmara dos Deputados aprovou, em 3 de dezembro, por 311 votos a 160, o PL 4.675/2025, que cria regras de concorrência para os chamados \"mercados digitais\" e agora segue para o Senado. O texto permite ao Cade (Conselho Administrativo de Defesa Econômica) classificar como \"agente de relevância sistêmica\" plataformas com faturamento anual acima de R$ 5 bilhões no Brasil ou R$ 50 bilhões no mundo — critério que hoje alcançaria empresas como Google, Meta, Amazon e Mercado Livre — e cria dentro do órgão uma superintendência dedicada a investigar e impor deveres de concorrência a essas plataformas.\n\nPara pequenos negócios que vendem em marketplaces, anunciam em redes sociais ou dependem de serviços de nuvem dessas big techs, a proposta pode significar, se também aprovada no Senado e sancionada, regras mais claras sobre acesso a dados, ranqueamento de produtos e critérios de cobrança hoje definidos unilateralmente pelas próprias plataformas. Como o projeto ainda depende do Senado e de sanção presidencial, não há mudança prática imediata: vale acompanhar a tramitação antes de rever contratos ou estratégias de venda que dependam dessas regras.",
-    "url": "https://www.cut.org.br/noticias/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais-9b1d/",
-    "posicao": 4,
-    "batch_date": "2026-12-12"
   }
 ]
