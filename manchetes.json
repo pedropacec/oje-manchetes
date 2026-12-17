@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Mercado",
+    "titulo": "Ibovespa cai à mínima do ano e acumula quase 9% de queda só em dezembro",
+    "fonte": "BP Money",
+    "data": "15 Dez",
+    "resumo": "Selic parada em 13,75%, juro em alta nos EUA e fiscal no radar levaram a bolsa brasileira ao pior nível desde janeiro.",
+    "conteudo": "O Ibovespa fechou a sessão de terça-feira (15/12) em queda de 0,66%, aos 162.465 pontos, o menor patamar desde 13 de janeiro, acumulando perda de quase 9% só desde o fim de novembro. A pressão veio da combinação entre a manutenção da Selic em 13,75% ao ano pelo Copom, a segunda alta de juros do Federal Reserve no ano e a piora de indicadores da China, fatores que juntos reduziram o apetite por risco nos mercados emergentes e elevaram os juros futuros no Brasil.\n\nBolsa em queda e juro futuro em alta encarecem o custo de captar dinheiro para quem depende de crédito bancário ou de rodada de investimento para financiar capital de giro ou expansão, por isso faz sentido adiar linhas longas até o cenário externo melhorar e priorizar negociação de prazo com fornecedor no lugar de empréstimo novo; já quem tem caixa sobrando pode achar nos ativos brasileiros mais baratos uma oportunidade de comprar máquina, imóvel ou participação societária com desconto.",
+    "url": "https://bpmoney.com.br/mercado/ibovespa-cai-066-fecha-minima-juros-fiscal/",
+    "posicao": 1,
+    "batch_date": "2026-12-17"
+  },
+  {
+    "tag": "Pagamentos",
+    "titulo": "Pix vai proibir propaganda no comprovante e ganhar alerta de fraude em 2027",
+    "fonte": "O Povo",
+    "data": "26 Nov",
+    "resumo": "Banco Central prepara pacote de regras que muda como negócios usam o comprovante do Pix e como recuperam dinheiro de golpe.",
+    "conteudo": "O Banco Central vai proibir, a partir de 1º de março de 2027, que bancos e instituições de pagamento incluam propaganda, link ou oferta comercial nos comprovantes de transação do Pix, e prepara ainda um indicador de risco de fraude que estima a chance de um pagamento ser golpe antes de ele ser concluído, além de facilitar a devolução de valores enviados por engano — regras que fazem parte do pacote batizado de Pix Evolução, discutido no Fórum Pix desde novembro.\n\nPara quem recebe pagamento por Pix no negócio, a proibição da propaganda no comprovante tira um canal de marketing gratuito que lojistas vinham usando para divulgar promoção ou redes sociais, então vale migrar esse investimento para QR Code impresso ou mensagem automática pós-venda; já o indicador de fraude e a devolução facilitada tendem a reduzir o prejuízo com golpe de pagamento falso, mas também podem travar transações legítimas por engano, por isso vale orientar a equipe de caixa sobre como contestar um bloqueio equivocado assim que a regra entrar em vigor.",
+    "url": "https://www.opovo.com.br/noticias/economia/2026/11/26/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027.html",
+    "posicao": 2,
+    "batch_date": "2026-12-17"
+  },
+  {
+    "tag": "Comércio",
+    "titulo": "Brasil cria grupo de trabalho para reagir a novo tarifaço dos EUA",
+    "fonte": "Times Brasil",
+    "data": "14 Dez",
+    "resumo": "Governo responde à ameaça de Trump de taxar aviões e açúcar brasileiros, enquanto sobretaxa de até 37,5% já corta comércio bilateral.",
+    "conteudo": "O Gecex-Camex criou, pela Resolução nº 999 de 14 de dezembro, um grupo de trabalho para definir a resposta brasileira a uma nova rodada de tarifas que o governo Trump estuda aplicar sobre aviões e açúcar do país, somando-se às sobretaxas de até 37,5% que os Estados Unidos já cobram desde julho sobre milhares de produtos brasileiros. O processo americano aceita manifestações escritas até 30 de dezembro e prevê audiência pública em 14 de janeiro de 2027, enquanto o comércio bilateral entre os dois países já caiu 12,8% no primeiro semestre de 2026 por causa do tarifaço anterior.\n\nQuem exporta para os Estados Unidos, direta ou indiretamente dentro da cadeia de fornecimento, tem até 30 de dezembro para se manifestar no processo americano por meio de entidade setorial e tentar reduzir o impacto específico do seu produto antes da audiência de janeiro; para quem não exporta para lá, o episódio reforça que apostar só no mercado americano para crescer ficou mais arriscado, e vale mapear desde já rota alternativa de venda externa antes que uma nova tarifa pegue o negócio de surpresa.",
+    "url": "https://timesbrasil.com.br/mundo/tarifas-trump/tarifaco-brasil-cria-grupo-de-trabalho-para-definir-resposta-as-sobretaxas-dos-eua-sobre-produtos-nacionais/",
+    "posicao": 3,
+    "batch_date": "2026-12-17"
+  },
+  {
+    "tag": "Empreendedorismo",
+    "titulo": "Brasil abre 4,87 milhões de pequenos negócios e quase bate recorde de 2026",
+    "fonte": "Agência Sebrae",
+    "data": "09 Dez",
+    "resumo": "Em dez meses, o país já abriu o equivalente a 98% de todo o recorde histórico batido em 2025, segundo levantamento do Sebrae com dados da Receita Federal.",
+    "conteudo": "O Brasil abriu mais de 4,866 milhões de MEI, micro e pequenas empresas entre janeiro e outubro de 2026, segundo levantamento do Sebrae com base nos CNPJs emitidos pela Receita Federal — o equivalente a 98,3% do recorde histórico de 4,950 milhões de aberturas fechado em todo o ano de 2025. Só em outubro, foram 469 mil pequenos negócios abertos em um total de 485,5 mil novos CNPJs no mês, ou seja, 96,7% de tudo que nasceu, puxados pelo setor de serviços, com 296,5 mil novas empresas.\n\nO ritmo recorde confirma o CNPJ como a porta de entrada mais usada por quem perdeu emprego formal ou busca renda extra, o que deve intensificar ainda mais a concorrência em nichos já maduros como alimentação, beleza e comércio digital; para quem já está estabelecido, o dado é um alerta para investir em diferenciação de atendimento e especialização de nicho, já que a concorrência de rua ou de marketplace só tende a crescer com a entrada de novos negócios no mês que vem.",
+    "url": "https://agenciasebrae.com.br/economia-e-politica/brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de-pequenos-negocios/",
+    "posicao": 4,
+    "batch_date": "2026-12-17"
+  },
+  {
     "tag": "Trabalhista",
     "titulo": "Jornada de 42 horas semanais passa a valer hoje em todo o país",
     "fonte": "TVT News",
@@ -130,49 +174,5 @@
     "url": "https://bpmoney.com.br/economia/igpm-sobe-090-primeira-previa-dezembro-fgv/",
     "posicao": 4,
     "batch_date": "2026-12-14"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Novo regulamento da reforma tributária fixa prazo até 31/12 para empresas",
-    "fonte": "IOB",
-    "data": "02 Dez",
-    "resumo": "Decreto e resolução que regulamentam a CBS e o IBS definem a data-base para o inventário de estoque e a alíquota teste que passa a aparecer nas notas fiscais a partir de janeiro.",
-    "conteudo": "O governo publicou, em 2 de dezembro, novas versões do regulamento da reforma tributária — o Decreto 13.194/2026, que trata da CBS, e a Resolução CGIBS nº 23/2026, que trata do IBS —, com a maior parte das mudanças já em vigor desde a data de publicação. O texto fixa 31 de dezembro de 2026 como data-base para as empresas levantarem o inventário do estoque de abertura e calcularem o crédito presumido da fase de transição, e confirma que, a partir de janeiro de 2027, as notas fiscais vão trazer destacada uma alíquota de teste de 0,9% de CBS e 0,1% de IBS, valores que serão abatidos dos demais tributos sobre o consumo.\n\nPara qualquer negócio que trabalhe com estoque, do varejo à indústria, isso deixa menos de três semanas para fazer esse levantamento e não perder parte do crédito a que a empresa terá direito na transição para o novo sistema. Vale também avisar desde já o setor financeiro e o contador sobre a nova informação que vai aparecer nas notas a partir de janeiro, porque escritórios de advocacia já apontam lacunas no regulamento sobre pontos como aproveitamento de crédito e tratamento de imóveis, que ainda pesam no caixa das empresas no início de 2027.",
-    "url": "https://noticias.iob.com.br/reforma-regulamentos-ibs-cbs/",
-    "posicao": 1,
-    "batch_date": "2026-12-13"
-  },
-  {
-    "tag": "Crédito",
-    "titulo": "BC vai obrigar banco a cortar limite de quem vive no rotativo do cartão",
-    "fonte": "O Povo",
-    "data": "26 Nov",
-    "resumo": "Nova regra do Conselho Monetário Nacional entra em vigor em julho de 2027 e atinge clientes que deixam de pagar a fatura integral por três meses ou mais.",
-    "conteudo": "O Conselho Monetário Nacional definiu que, a partir de 1º de julho de 2027, os bancos terão de reduzir gradualmente o limite do cartão de clientes que, nos seis meses anteriores, deixarem de pagar a fatura integralmente em três meses ou mais, recorrendo ao crédito rotativo. A medida, divulgada no fim de novembro, chega em um momento em que as contratações no rotativo do cartão somaram R$ 311 bilhões nos oito primeiros meses de 2026, recorde da série, com juros médios de 431,6% ao ano em novembro, segundo dados do Banco Central.\n\nPara quem usa o cartão empresarial ou pessoal para fechar as contas do negócio no fim do mês, a nova regra é um alerta: depender do rotativo por meses seguidos vai passar a custar também em limite disponível, não só em juros. Vale usar o início de 2027 para renegociar dívidas no rotativo e migrar para linhas mais baratas, como o parcelamento da própria fatura ou crédito com garantia, antes que a redução de limite comece a valer em julho.",
-    "url": "https://www.opovo.com.br/noticias/economia/2026/11/29/entenda-as-mudancas-no-rotativo-do-cartao-de-credito.html",
-    "posicao": 2,
-    "batch_date": "2026-12-13"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Câmara derruba restrições e libera volta das doações de empresas a campanhas",
-    "fonte": "O Liberal",
-    "data": "11 Dez",
-    "resumo": "Emenda aprovada por 212 a 174 votos permite doação empresarial de até 30% do fundo eleitoral de 2026, dentro do pacote que corta recursos públicos para campanhas.",
-    "conteudo": "A Câmara dos Deputados aprovou, em 11 de dezembro, por 212 votos a 174, uma emenda que derruba as restrições que o Senado havia imposto à volta do financiamento empresarial de campanhas eleitorais, fixando o teto de doação em até 30% do valor do fundo eleitoral de 2026, corrigido pela inflação. A mudança não estava na proposta original do governo e foi incluída durante a negociação sobre o corte de recursos públicos para campanhas — fundo eleitoral e emendas parlamentares —, e, por constar de uma emenda constitucional, segue direto para promulgação, sem depender de sanção presidencial.\n\nO financiamento empresarial de campanhas está proibido desde 2015, quando o STF o declarou inconstitucional, e sua eventual volta reabre para empresas de todos os portes a possibilidade — e também a exposição — de doar a candidatos. Para quem pensa em doar ou já é procurado por campanhas, vale esperar a promulgação do texto final e avaliar com cuidado os riscos reputacionais e de compliance de aparecer como financiador antes de tomar qualquer decisão.",
-    "url": "https://www.oliberal.com/politica/camara-libera-financiamento-empresarial-de-campanhas-eleitorais-e-derruba-teto-para-doacoes-1.1203490",
-    "posicao": 3,
-    "batch_date": "2026-12-13"
-  },
-  {
-    "tag": "Varejo",
-    "titulo": "Varejo fica estável em outubro, mas 7 de 8 setores do comércio recuam",
-    "fonte": "IstoÉ",
-    "data": "08 Dez",
-    "resumo": "IBGE mostra alta de apenas 0,1% nas vendas, sustentada pelos supermercados, enquanto veículos e material de construção despencam na comparação anual.",
-    "conteudo": "O IBGE divulgou, em 8 de dezembro, que o volume de vendas do varejo cresceu apenas 0,1% em outubro frente a setembro — no acumulado de 2026 a alta chega a 1,7% —, mas o resultado mensal esconde um quadro mais fraco: sete das oito atividades que compõem o comércio varejista registraram queda nas vendas no mês, e só o segmento de hiper, supermercados, produtos alimentícios, bebidas e fumo, com alta de 1,1%, evitou um recuo geral. No varejo ampliado, que inclui veículos, material de construção e atacado alimentício, a queda foi de 0,8% no mês e de 1,9% na comparação com outubro de 2025, com tombos anuais de 9,3% em veículos e de 10,4% em material de construção.\n\nPara quem vende veículos, peças ou materiais de construção, o dado confirma que a fraqueza nesses setores não é impressão: a demanda recuou de forma consistente ao longo do ano, provavelmente puxada pelos juros altos que encarecem o financiamento. Já para supermercados e alimentação, o resultado reforça que o consumo básico segue mais resistente. Vale usar esse raio-x por setor para calibrar estoque e campanhas de fim de ano conforme o segmento em que o negócio atua, em vez de tratar \"o varejo\" como um bloco único.",
-    "url": "https://istoe.com.br/vendas-caem-sete-oito-setores-comercio-ibge-outubro-2026",
-    "posicao": 4,
-    "batch_date": "2026-12-13"
   }
 ]
