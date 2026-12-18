@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Tributário",
+    "titulo": "STF mantém início da cobrança da CBS em 1º de janeiro de 2027",
+    "fonte": "Correio da Manhã",
+    "data": "16 Dez",
+    "resumo": "Toffoli nega liminar que pedia adiar a nova etapa da reforma tributária, e o novo imposto sobre consumo passa a valer como previsto.",
+    "conteudo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, negou em 16 de dezembro os pedidos de liminar das confederações CNA, CNC, CNT e CNS que tentavam adiar o início da cobrança da CBS, novo tributo que substitui PIS e Cofins e começa a valer em 1º de janeiro de 2027. Para Toffoli, a própria emenda da reforma tributária já afastou a regra da noventena para a alíquota de referência da CBS, que o Senado fixou ainda em 2026; a Receita Federal alegou ao STF que um adiamento de um ano tiraria R$ 65,46 bilhões da arrecadação da União. A decisão, individual, ainda vai a referendo do plenário virtual da Corte.\n\nNa prática, o calendário fica mantido e qualquer empresa que emite nota fiscal — do microempreendedor ao grande varejista — precisa ter o sistema de faturamento ajustado para calcular e destacar a CBS já a partir do primeiro dia útil de 2027, sem margem para esperar uma decisão judicial de última hora. O ponto de atenção levantado pelas próprias confederações é o fluxo de caixa: como o crédito da CBS só vale se o fornecedor realmente recolher o imposto, empresas de comércio e serviços podem ver parte do capital de giro travado enquanto a cadeia de fornecedores se adapta, o que torna prudente cobrar da contabilidade um raio-x de quem na cadeia de fornecimento já está pronto para a nova regra.",
+    "url": "https://www.correiodamanha.com.br/economia/2026/12/344018-toffoli-mantem-novos-tributos-para-2027-e-stf-julgara-decisao-nesta-quinta.html",
+    "posicao": 1,
+    "batch_date": "2026-12-18"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Governo prepara IOF sobre LCI e LCA, hoje isentas de Imposto de Renda",
+    "fonte": "InvestNews",
+    "data": "08 Dez",
+    "resumo": "Novo IOF deve equivaler a cobrar 5% de IR sobre aplicações futuras em papéis que empresas usam para guardar caixa com isenção.",
+    "conteudo": "O governo prepara um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em LCI, LCA, CRI, CRA e debêntures incentivadas, papéis hoje isentos de Imposto de Renda para pessoa física. A alíquota exata ainda não foi fechada, mas o efeito esperado equivale a cobrar como se houvesse 5% de Imposto de Renda sobre o rendimento; a regra valeria só para aplicações feitas depois da publicação do decreto, sem afetar quem já tem papel em carteira. A expectativa da equipe econômica é arrecadar cerca de R$ 4 bilhões por ano com a medida, que mexe num mercado de títulos de mais de R$ 1,6 trilhão.\n\nPara o dono de negócio que estaciona caixa da empresa em LCI ou LCA por causa da isenção de IR e da garantia do FGC, a mudança reduz o atrativo de qualquer aplicação nova feita depois do decreto, o que torna sensato negociar e travar papel à taxa e à regra atuais antes que a nova cobrança passe a valer. Quem ainda não tinha comparado LCI/LCA com CDB ou Tesouro Direto também ganha um motivo a mais para refazer essa conta: com o IOF novo reduzindo parte da vantagem tributária, a diferença de rentabilidade entre os produtos de renda fixa mais usados por empresas para guardar reserva de curto prazo pode encolher bastante em 2027.",
+    "url": "https://investnews.com.br/investimentos/governo-preve-arrecadar-r-4-bilhoes-ao-ano-com-iof-sobre-investimento-em-lci-e-lca/",
+    "posicao": 2,
+    "batch_date": "2026-12-18"
+  },
+  {
+    "tag": "Política",
+    "titulo": "Senado aprova lei que dá ao Cade poder de agir antes do abuso das big techs",
+    "fonte": "CNN Brasil",
+    "data": "16 Dez",
+    "resumo": "Projeto aprovado por 39 a 34 vai à sanção e cria superintendência para vigiar práticas das grandes plataformas digitais no Brasil.",
+    "conteudo": "O Senado aprovou em 16 de dezembro, por 39 votos a 34, o projeto que amplia os poderes do Cade para regular grandes plataformas digitais, em texto inspirado na Digital Markets Act da União Europeia. Depois de já ter passado pela Câmara por 311 a 160, o projeto segue agora para sanção presidencial e cria uma superintendência ligada ao Cade, com dirigente indicado pelo presidente e aprovado pelo Senado para mandato de dois anos renovável uma vez, com poder de atuar de forma preventiva contra práticas de big techs que possam fechar mercado para concorrentes. O texto trata só de regras de concorrência econômica, sem entrar em moderação de conteúdo nas redes.\n\nPara quem vende por marketplace, depende de loja de aplicativo ou paga por anúncio em plataforma de big tech, a mudança cria pela primeira vez uma instância que pode intervir antes que uma alteração unilateral de comissão, regra de busca ou algoritmo vire uma prática consolidada e difícil de reverter, então vale guardar prints e datas de qualquer mudança brusca dessas plataformas para uma eventual representação. Já quem compete de frente com um braço de big tech no próprio nicho — de delivery a meio de pagamento — ganha uma via oficial de reclamação mais rápida do que o processo administrativo tradicional do Cade, o que pode valer a pena acionar assim que a lei for sancionada.",
+    "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-cria-regras-para-big-techs/",
+    "posicao": 3,
+    "batch_date": "2026-12-18"
+  },
+  {
+    "tag": "Startups",
+    "titulo": "Ex-CTO do Mercado Bitcoin capta US$ 2,6 mi para dar controle de IA às empresas",
+    "fonte": "Brazil Journal",
+    "data": "15 Dez",
+    "resumo": "Jumpad roda a IA na nuvem do próprio cliente e ataca a falta de governança nas empresas que já usam inteligência artificial sem controle.",
+    "conteudo": "A Jumpad, startup de governança de inteligência artificial para empresas fundada em 2025 por Maurício Chamati e Danilo Barsotti — ambos ex-CTOs do Mercado Bitcoin —, captou uma rodada seed de US$ 2,6 milhões, cerca de R$ 15 milhões, liderada pelo fundo Citrino, ligado à Totvs, com participação da Headline Ventures. É o segundo aporte da empresa, que já havia levantado US$ 1 milhão antes e mira chegar a 30 clientes até o fim de 2027, com receita mensal entre US$ 500 mil e US$ 1 milhão. A plataforma roda dentro da própria nuvem do cliente, para que o dado da empresa não saia de casa.\n\nA tese da startup é que boa parte das empresas já usa ferramenta de IA no dia a dia sem nenhuma política de governança, expondo dado de cliente e segredo de negócio sem perceber, e o aporte mostra que investidor já está disposto a pagar para resolver esse problema. Para o dono de pequeno ou médio negócio que liberou ChatGPT, Copilot ou outra IA para a equipe sem regra clara de uso, o caso é um lembrete de que vale a pena mapear que dado sensível pode estar sendo digitado nessas ferramentas antes que um vazamento force essa conversa de forma mais cara.",
+    "url": "https://braziljournal.com/jumpad-do-fundador-do-mercado-bitcoin-aposta-em-ai-com-soberania-dos-dados",
+    "posicao": 4,
+    "batch_date": "2026-12-18"
+  },
+  {
     "tag": "Mercado",
     "titulo": "Ibovespa cai à mínima do ano e acumula quase 9% de queda só em dezembro",
     "fonte": "BP Money",
@@ -130,49 +174,5 @@
     "url": "https://brasilemfolhas.com.br/2026/12/brasil-atinge-recorde-de-9-5-milhoes-de-empresas-inadimplentes/",
     "posicao": 4,
     "batch_date": "2026-12-15"
-  },
-  {
-    "tag": "Política",
-    "titulo": "STF retoma hoje julgamento que pode acabar com a escala 6x1",
-    "fonte": "O Liberal",
-    "data": "14 Dez",
-    "resumo": "Ministros votam em sessão virtual até terça-feira as regras de transição da jornada 5x2, com corte de 44 para 42 horas semanais já previsto para quarta-feira.",
-    "conteudo": "O Supremo Tribunal Federal (STF) retomou nesta segunda-feira (14) o julgamento das quatro ações diretas de inconstitucionalidade (ADIs 8041, 8042, 8051 e 8052) sobre a transição para o fim da escala 6x1, instituída pela Emenda Constitucional 141/2026. A sessão é virtual e vai até as 23h55 de terça-feira (15); o julgamento foi reiniciado, mas antes da pausa o placar estava em 4 a 0 pela manutenção da liminar do relator, ministro Flávio Dino, já acompanhado por Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia. Pelo calendário em vigor, a jornada semanal cai de 44 para 42 horas já nesta quarta-feira (16), com nova redução, para 40 horas, prevista para dezembro de 2027, e Dino fixou prazo de 90 dias a partir de quarta-feira para sindicatos e empresas renegociarem contrapartidas em acordos e convenções coletivas.\n\nPara quem emprega em regime de escala, sobretudo no comércio, nos serviços e na indústria que ainda usam a jornada de seis dias trabalhados por um de folga, a decisão desta semana define se as cláusulas que mantêm a 6x1 perdem validade de imediato ou se há um período de transição mais longo. Vale simular desde já o impacto da redução de 44 para 42 horas na escala de turnos e no custo de mão de obra, e procurar o sindicato patronal da categoria para participar da renegociação coletiva que se abre a partir de quarta-feira, já que o texto final ainda pode trazer ajustes até a conclusão da votação.",
-    "url": "https://www.oliberal.com/economia/stf-vai-retomar-julgamento-sobre-escala-5x2-na-segunda-feira-dia-14-1.1203462",
-    "posicao": 1,
-    "batch_date": "2026-12-14"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Simples Nacional: empresas têm até 20/12 para sair do regime híbrido",
-    "fonte": "InvestNews",
-    "data": "02 Dez",
-    "resumo": "Resolução do Comitê Gestor do Simples Nacional dá nova chance a quem optou por recolher IBS e CBS fora do DAS: cancelar até domingo, dia 20, ou ficar no híbrido até junho de 2027.",
-    "conteudo": "A Resolução CGSN nº 194/2026 abriu uma segunda janela, entre 3 de novembro e 20 de dezembro de 2026, para que empresas do Simples Nacional cancelem a opção de recolher o IBS e a CBS pelo regime regular, fora da guia única do DAS — o chamado \"Simples híbrido\". Até 25 de novembro, a Receita Federal já havia recebido mais de 30 mil pedidos de cancelamento, dentro de um universo de mais de 1 milhão de empresas que haviam optado pelo modelo entre os 6,2 milhões de negócios enquadrados no Simples. Quem perder o prazo de domingo (20) fica automaticamente no regime híbrido até junho de 2027, já que o cancelamento é irretratável para esse período.\n\nPara o pequeno empresário, a escolha entre o Simples puro e o híbrido muda o jeito de calcular o IBS e a CBS sobre as vendas de 2027 e o direito de aproveitar créditos da cadeia — no híbrido, a empresa apura e recolhe os dois tributos por fora, o que pode compensar para quem vende principalmente a outras empresas que aproveitam o crédito, mas complica a rotina fiscal de quem fatura sobretudo para o consumidor final. Como o prazo cai num domingo e a Receita não esclareceu se aceita pedidos no fim de semana, vale pedir ao contador para revisar a opção e, se for o caso, protocolar o cancelamento até sexta-feira (18), sem deixar para a última hora.",
-    "url": "https://investnews.com.br/economia/simples-hibrido-cancelamento-ate-20-de-dez/",
-    "posicao": 2,
-    "batch_date": "2026-12-14"
-  },
-  {
-    "tag": "Indústria",
-    "titulo": "Confiança da indústria sobe em dezembro, mas fecha 2 anos no pessimismo",
-    "fonte": "Agência CNI",
-    "data": "11 Dez",
-    "resumo": "Índice de Confiança do Empresário Industrial avança 2 pontos e vai a 42,2, mas segue abaixo da linha dos 50 pontos pelo 24º mês seguido, diz a CNI.",
-    "conteudo": "O Índice de Confiança do Empresário Industrial (ICEI), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11), subiu 2 pontos em dezembro e chegou a 42,2 pontos, puxado por uma alta de 2,2 pontos no Índice de Expectativas, que foi a 48,1. Apesar da melhora no mês, o indicador segue abaixo da linha dos 50 pontos — que separa otimismo de pessimismo — e completa dois anos consecutivos nessa faixa: a última vez em que o empresário industrial se disse otimista foi em dezembro de 2024, quando o ICEI marcou 50,1 pontos, uma queda acumulada de 7,9 pontos desde então. Para a CNI, os juros altos por tempo prolongado e um cenário externo mais adverso explicam o pessimismo persistente.\n\nPara quem fornece para a indústria ou depende dela como cliente, o dado reforça que a cautela na hora de investir e contratar deve continuar no começo de 2027: mesmo com a leve melhora de dezembro, o empresário industrial ainda não vê motivo para acelerar produção ou expansão. Vale usar esse indicador como termômetro antes de fechar contratos de fornecimento de maior prazo com clientes industriais, e não esperar uma retomada firme da demanda enquanto a Selic permanecer no patamar atual.",
-    "url": "https://noticias.portaldaindustria.com.br/noticias/economia/industria-completa-2-anos-de-pessimismo-alerta-cni/",
-    "posicao": 3,
-    "batch_date": "2026-12-14"
-  },
-  {
-    "tag": "Mercado",
-    "titulo": "Atacado pressiona e IGP-M acelera para 0,90% na 1ª prévia de dezembro",
-    "fonte": "FGV",
-    "data": "09 Dez",
-    "resumo": "Índice usado em reajuste de aluguéis e contratos salta de 0,26% para 0,90%, puxado pela disparada do IPA-M, indicador de preços no atacado.",
-    "conteudo": "A primeira prévia do IGP-M de dezembro, divulgada pela Fundação Getulio Vargas (FGV) na quarta-feira (9), acelerou para alta de 0,90%, ante 0,26% na leitura anterior. O movimento foi puxado pelo IPA-M, índice de preços no atacado, que saltou de 0,25% para 1,14% e responde por 60% do peso do IGP-M, enquanto o IPC-M, que mede o varejo, subiu de 0,22% para 0,42% e o INCC-M, da construção civil, recuou de 0,36% para 0,20%.\n\nComo o IGP-M é usado para reajustar aluguéis comerciais, mensalidades e muitos contratos de fornecimento, a aceleração do índice é um alerta direto para quem vai renovar contrato nos próximos meses: o reajuste anual tende a ficar mais caro se o ritmo de dezembro se confirmar nas próximas prévias. Vale negociar com antecedência índices alternativos ou tetos de reajuste em contratos que vencem no início de 2027, e ficar atento à atualização do número com a 2ª prévia, que normalmente sai em meados do mês.",
-    "url": "https://bpmoney.com.br/economia/igpm-sobe-090-primeira-previa-dezembro-fgv/",
-    "posicao": 4,
-    "batch_date": "2026-12-14"
   }
 ]
