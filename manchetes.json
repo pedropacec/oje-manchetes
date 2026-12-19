@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Juros",
+    "titulo": "Ata do Copom eleva projeção de inflação de 2027 para 5,1% ao ano",
+    "fonte": "Acionista",
+    "data": "19 Dez",
+    "resumo": "Documento reforça que o Banco Central não indica corte da Selic antes da reunião de janeiro.",
+    "conteudo": "O Banco Central divulgou em 16 de dezembro a ata da reunião de 8 e 9 de dezembro, quando o Copom manteve a Selic em 13,75% ao ano pela segunda vez seguida. No documento, o comitê elevou a projeção de inflação para 2027 de 4,7% para 5,1%, acima do teto de 4,5% da meta, e citou o câmbio e o mercado de trabalho aquecido como riscos que ainda pressionam os preços; a próxima decisão só sai em 26 e 27 de janeiro, sem qualquer sinalização de quando os cortes podem voltar.\n\nPara quem empreende, a mensagem é que o custo do crédito para capital de giro, máquinas ou estoque segue travado pelo menos até o fim do verão, e qualquer planejamento financeiro para o início de 2027 deve assumir juro parado nesse patamar. Vale aproveitar esse período para renegociar prazos com fornecedores e evitar contrair dívida nova pós-fixada, já que o próprio Banco Central não dá data para o início de um novo ciclo de queda.",
+    "url": "https://acionista.com.br/ata-copom-dezembro-2026/",
+    "posicao": 1,
+    "batch_date": "2026-12-19"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "MEI tem até 31/12 para regularizar cadastro e garantir perdão de dívida do INSS",
+    "fonte": "Agência Sebrae",
+    "data": "19 Dez",
+    "resumo": "Lei Complementar 238/2026 zera boletos do DAS-MEI vencidos até outubro, mas exige situação cadastral em dia.",
+    "conteudo": "A Lei Complementar nº 238/2026 perdoa 100% da contribuição previdenciária presente nos boletos do DAS-MEI vencidos até 13 de outubro de 2026, mas o benefício só vale para quem estiver com o cadastro regularizado até 31 de dezembro. O cancelamento das dívidas elegíveis acontece de forma automática a partir de 1º de janeiro de 2027, desde que estejam registradas na Receita Federal ou na Dívida Ativa da União — ICMS (R$ 1 no comércio e na indústria) e ISS (R$ 5 nos serviços) continuam sendo cobrados normalmente dentro do próprio boleto.\n\nQuem deixar pendência cadastral para a última semana do ano corre o risco de ficar de fora do perdão por um detalhe burocrático, não pela dívida em si — por isso vale checar a situação do CNPJ no Portal do Empreendedor com antecedência, evitando o período de maior movimento no site, entre o Natal e o réveillon. Para o MEI que vinha adiando a regularização por falta de caixa, a anistia é uma chance concreta de voltar a emitir nota fiscal e participar de licitações sem o peso de uma dívida previdenciária acumulada.",
+    "url": "https://agenciasebrae.com.br/economia-e-politica/perdao-de-dividas-do-mei-saiba-como-funciona-o-beneficio-e-tire-todas-as-duvidas/",
+    "posicao": 2,
+    "batch_date": "2026-12-19"
+  },
+  {
+    "tag": "Tributário",
+    "titulo": "Senado adia cobrança de IBS e CBS para produtos do agronegócio",
+    "fonte": "Canal Rural",
+    "data": "19 Dez",
+    "resumo": "Projeto aprovado por 48 a 8 ainda depende da Câmara, mas já preocupa o governo pelo tamanho do benefício concedido.",
+    "conteudo": "O Senado aprovou nesta quarta-feira, 16 de dezembro, por 48 votos a 8, o PLP 342/2026, que permite à empresa fornecedora adiar o pagamento de IBS e CBS em operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas, bastando registrar a opção no próprio documento fiscal eletrônico de cada venda. O texto, que também trata da transferência de créditos tributários para cooperativas, segue agora para análise da Câmara dos Deputados, em meio a críticas do governo de que as mudanças feitas no Senado pioraram a proposta original.\n\nA alíquota e a base de cálculo dos dois tributos não mudam — o que se altera é o momento do pagamento, transferido para uma etapa posterior da cadeia produtiva, o que alivia o caixa de quem compra insumo agropecuário para revender ou industrializar. Donos de negócio ligados ao agro, à indústria de alimentos ou ao varejo rural devem acompanhar de perto a tramitação na Câmara, já que o texto final pode ser alterado antes de virar lei.",
+    "url": "https://www.canalrural.com.br/politica/projeto-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/",
+    "posicao": 3,
+    "batch_date": "2026-12-19"
+  },
+  {
+    "tag": "Pagamentos",
+    "titulo": "Pix MEI: edital do repasse de até R$ 5 mil deve sair até o fim do mês",
+    "fonte": "Ministério do Empreendedorismo",
+    "data": "19 Dez",
+    "resumo": "Governo promete publicar as regras ainda em dezembro, mas inscrições e pagamentos só começam ao longo de 2027.",
+    "conteudo": "O Ministério do Empreendedorismo prevê publicar até o fim de dezembro o edital do Pix MEI, programa que vai repassar até R$ 5 mil, sem juros e sem necessidade de devolução, a microempreendedores individuais — a estimativa oficial é de R$ 5 bilhões em recursos para atender cerca de 1 milhão de MEIs, com prioridade para mulheres empreendedoras com faturamento anual de até R$ 40,5 mil. Os pagamentos só começam ao longo de 2027, e até hoje não existe nenhuma inscrição aberta nem data confirmada para o início dos repasses.\n\nEnquanto o edital não sai, qualquer cobrança de taxa de cadastro ou pedido de depósito antecipado é golpe — o próprio Ministério reforça que o benefício não exige pagamento prévio de espécie alguma para liberar o valor. O MEI que já pensa em usar o dinheiro para comprar equipamento ou reforçar o estoque deve esperar a publicação oficial no site gov.br/memp antes de clicar em qualquer link que prometa \"garantir vaga\" no programa.",
+    "url": "https://www.gov.br/memp/pt-br/prospera-mei/pixmei",
+    "posicao": 4,
+    "batch_date": "2026-12-19"
+  },
+  {
     "tag": "Tributário",
     "titulo": "STF mantém início da cobrança da CBS em 1º de janeiro de 2027",
     "fonte": "Correio da Manhã",
@@ -108,71 +152,5 @@
     "url": "https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/",
     "posicao": 2,
     "batch_date": "2026-12-16"
-  },
-  {
-    "tag": "Varejo",
-    "titulo": "CNC projeta Natal de R$ 103,7 bi, mas alta real é de só 0,4%",
-    "fonte": "Viva",
-    "data": "03 Dez",
-    "resumo": "Juros altos e famílias endividadas limitam o crescimento das vendas na data mais importante do varejo, segundo a Confederação Nacional do Comércio.",
-    "conteudo": "A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) estima que o comércio brasileiro deve faturar R$ 103,7 bilhões neste Natal, alta de apenas 0,4% sobre os R$ 103,3 bilhões movimentados em 2025. A entidade atribui o crescimento fraco à combinação de juros ainda altos com famílias mais endividadas, que seguem destinando parte maior da renda ao pagamento de dívidas em vez de consumo, mesmo com o mercado de trabalho relativamente aquecido nesta reta final do ano.\n\nPara quem vende no varejo, a projeção é um alerta para não replicar o planejamento de anos de crescimento mais forte: com a data avançando perto da inflação, o ganho real tende a vir mais de margem e mix de produtos do que de volume adicional, o que torna a gestão de estoque e a negociação com fornecedores ainda mais decisivas para fechar dezembro no azul. Vale também reforçar o controle de inadimplência nas vendas parceladas de fim de ano, já que o mesmo crédito caro que limita o consumo do cliente também encarece o capital de giro de quem precisa reforçar o caixa depois das festas.",
-    "url": "https://viva.com.br/dinheiro/comercio-deve-movimentar-r-1037-bilhoes-neste-natal-estima-cnc.html",
-    "posicao": 3,
-    "batch_date": "2026-12-16"
-  },
-  {
-    "tag": "Startups",
-    "titulo": "Khal capta R$ 10 milhões para automatizar atendimento com IA",
-    "fonte": "Brazil Journal",
-    "data": "03 Dez",
-    "resumo": "Rodada seed liderada pela gestora Big Bets teve a Vivo como investidora e cliente, e mira ampliar de 3 milhões para 40 milhões de atendimentos por mês até 2027.",
-    "conteudo": "A Khal, startup brasileira de tecnologia agêntica para atendimento, vendas e retenção de clientes, levantou R$ 10 milhões em uma rodada seed liderada pela gestora Big Bets, com participação da Vivo Ventures, da Norte Ventures e da Valutia. A Vivo entrou na rodada depois de já ser cliente da startup, que hoje atende grandes empresas como Hapvida e Cogna e realiza mais de 3 milhões de atendimentos por mês, com a meta de chegar a 40 milhões até o fim de 2027; o dinheiro vai para desenvolvimento de produto, expansão comercial e construção de um modelo de inteligência artificial próprio, com foco em segurança e soberania dos dados.\n\nO caso mostra a um dono de negócio menor onde o investidor está apostando dentro de IA aplicada a atendimento: não em chatbots genéricos, mas em agentes que tocam vendas e retenção de ponta a ponta, com clientes grandes validando o produto antes mesmo do aporte. Para quem avalia contratar ferramentas de atendimento automatizado, vale usar esse tipo de rodada como termômetro de maturidade do mercado e negociar contratos-piloto menores antes de migrar o atendimento inteiro para IA, especialmente em operações em que reter o cliente pesa tanto quanto vender.",
-    "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
-    "posicao": 4,
-    "batch_date": "2026-12-16"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "Copom mantém Selic em 13,75% e fecha 2026 sem sinal de corte",
-    "fonte": "O Tempo",
-    "data": "09 Dez",
-    "resumo": "Decisão unânime na última reunião do ano mantém o crédito caro; mercado só espera volta dos cortes em agosto de 2027.",
-    "conteudo": "O Copom decidiu, por unanimidade, manter a Selic em 13,75% ao ano na reunião de 9 de dezembro, a última de 2026 e a segunda seguida sem alteração, encerrando um ciclo de cortes que havia trazido a taxa a partir de 15% ao longo do ano. O comitê citou a inflação acima do teto de 4,5% da meta e um cenário externo mais hostil, com o conflito no Oriente Médio pressionando o petróleo e juros ainda altos nas economias avançadas, como razões para a cautela, sem indicar data para retomar os cortes; a próxima reunião está marcada para 26 e 27 de janeiro de 2027, e o mercado, segundo o Focus, só projeta nova queda da Selic a partir de agosto.\n\nPara quem empreende, a sinalização é de que o crédito segue caro por mais tempo do que se esperava no início do ano: financiar capital de giro, equipamentos ou expansão continua custando caro em janeiro e fevereiro, já que o Copom não dá nenhum horizonte para a retomada dos cortes. Vale rever o planejamento financeiro de 2027 considerando juros nesse patamar até pelo menos o meio do ano, priorizar o uso de linhas com taxas menores, como as com garantia, e evitar depender de crédito rotativo ou cheque especial para fechar o caixa.",
-    "url": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75",
-    "posicao": 1,
-    "batch_date": "2026-12-15"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Câmara aprova Cide-Digital de 5% para big techs e CSLL maior para bancos",
-    "fonte": "Exame",
-    "data": "11 Dez",
-    "resumo": "Projeto também cria IRRF de 5% sobre LCI, LCA, CRI e CRA e segue para sanção, com efeitos a partir de abril se publicado ainda em dezembro.",
-    "conteudo": "A Câmara dos Deputados concluiu, na madrugada de 11 de dezembro, a votação do PL 6.155/2026 ao rejeitar os destaques do Senado, e o texto seguiu para sanção presidencial, com prazo até 4 de janeiro de 2027. A proposta cria a Cide-Digital, contribuição de 5% sobre a receita bruta mensal obtida no Brasil por grandes grupos de tecnologia, eleva de 20% para 25% a alíquota da CSLL cobrada dos bancos e passa a tributar em 5% de IRRF os rendimentos de LCI, LCA, CRI, CRA e LIG, hoje isentos — papéis já emitidos até 31 de dezembro de 2026 mantêm a isenção. Pelas regras aprovadas, os efeitos começam no primeiro dia do quarto mês seguinte à publicação da lei, o que aponta para abril de 2027 caso a sanção saia ainda em dezembro.\n\nPara o pequeno e médio empresário, o efeito mais direto tende a vir pela CSLL mais alta dos bancos, que pressiona o custo de operação das instituições financeiras e pode se refletir em spreads e tarifas de crédito já no próximo ano, e pela nova tributação de LCI e LCA, hoje usados por muita empresa como reserva de caixa isenta. Vale reavaliar com o contador, antes de abril, onde estão aplicados os recursos de curto prazo do negócio e considerar antecipar aplicações em papéis que ainda serão emitidos até o fim de dezembro, enquanto a isenção atual pode ser garantida.",
-    "url": "https://exame.com/brasil/camara-aprova-taxacao-de-big-techs-bancos-e-investimentos-texto-vai-a-sancao/",
-    "posicao": 2,
-    "batch_date": "2026-12-15"
-  },
-  {
-    "tag": "MEI",
-    "titulo": "Teto do MEI sobe de R$ 81 mil para R$ 110 mil a partir de 2027",
-    "fonte": "IOB",
-    "data": "06 Dez",
-    "resumo": "Lei Complementar 238/2026 também libera contratação de até 2 funcionários; resolução do Simples Nacional já traz regras de transição para quem passou do limite em 2026.",
-    "conteudo": "A Lei Complementar 238/2026, publicada em 21 de outubro, eleva o teto de faturamento anual do MEI de R$ 81 mil para R$ 110 mil a partir de janeiro de 2027, com nova alta prevista para R$ 140 mil em 2028, e passa a permitir a contratação de até dois funcionários, ante apenas um hoje. A Resolução CGSN nº 198/2026, do Comitê Gestor do Simples Nacional, publicada em 26 de novembro, detalhou as regras de transição para quem abrir o MEI ao longo de 2027 — nesse caso o limite é proporcional aos meses de atividade, com referência mensal subindo de R$ 6.750 para cerca de R$ 9.166,67 — e deixou claro que quem ultrapassou o limite de R$ 81 mil em 2026 não tem perdão automático de tributos ou multas pelo excesso.\n\nPara quem já é MEI ou pensa em abrir um, o novo teto dá fôlego para crescer sem precisar migrar para o Simples Nacional como microempresa logo de cara, e a liberação para contratar dois funcionários pode viabilizar negócios que hoje esbarram no limite de um empregado. Vale usar o início de 2027 para reprogramar metas de faturamento com a margem maior, mas sem esquecer que o valor do DAS não muda com o novo teto — ele só sobe com o reajuste do salário mínimo —, e quem já ultrapassou R$ 81 mil em 2026 deve procurar o contador agora para regularizar a situação antes de aproveitar as novas regras.",
-    "url": "https://noticias.iob.com.br/novo-limite-mei/",
-    "posicao": 3,
-    "batch_date": "2026-12-15"
-  },
-  {
-    "tag": "Crédito",
-    "titulo": "Inadimplência das empresas bate novo recorde: 9,5 milhões de CNPJs negativados",
-    "fonte": "Brasil em Folhas",
-    "data": "11 Dez",
-    "resumo": "Levantamento da Serasa Experian mostra dívidas de R$ 254,2 bilhões em outubro, alta de 12% em 12 meses, e reforça o aperto de crédito e caixa enfrentado pelas empresas.",
-    "conteudo": "A Serasa Experian registrou 9,5 milhões de empresas (CNPJs) inadimplentes no Brasil em outubro, o maior número da série histórica, com dívidas negativadas somando R$ 254,2 bilhões — alta de 12% em relação a outubro de 2025. O indicador vem subindo mês a mês ao longo de 2026, puxado pelos juros altos que encarecem tanto o crédito para capital de giro quanto a renegociação de dívidas já atrasadas, e as micro e pequenas empresas concentram a maior parte dos CNPJs negativados.\n\nPara quem vende a prazo, o recorde é um alerta para apertar a análise de crédito antes de fechar negócio: checar restrições e histórico de pagamento do cliente, definir limites compatíveis com a capacidade real de faturamento de cada um e monitorar a carteira continuamente ajuda a evitar calote. Negócios mais expostos a vendas parceladas também podem considerar contratar seguro de crédito ou antecipar recebíveis para aliviar o caixa, mesmo com o custo financeiro dessas soluções, enquanto o cenário de crédito caro e inadimplência em alta não dá sinais de virar no curto prazo.",
-    "url": "https://brasilemfolhas.com.br/2026/12/brasil-atinge-recorde-de-9-5-milhoes-de-empresas-inadimplentes/",
-    "posicao": 4,
-    "batch_date": "2026-12-15"
   }
 ]
