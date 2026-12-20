@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Trabalhista",
+    "titulo": "Prazo da 2ª parcela do 13º salário venceu; atraso já gera multa ao empregador",
+    "fonte": "Band",
+    "data": "18 Dez",
+    "resumo": "Como 20 de dezembro caiu num domingo, o pagamento foi antecipado para sexta-feira (18), e quem não depositou já está em atraso.",
+    "conteudo": "O prazo legal para o pagamento da segunda parcela do 13º salário é 20 de dezembro, conforme a Lei nº 4.749/1965, mas como essa data cai num domingo em 2026, sem expediente bancário, o depósito teve de ser antecipado para a sexta-feira anterior, dia 18. Isso significa que, neste domingo, qualquer empresa com empregado CLT que ainda não tenha feito o pagamento já está formalmente em atraso, sujeita a multa administrativa por empregado prejudicado, valor que dobra em caso de reincidência, conforme a Lei nº 7.855/1989.\n\nPara o dono de negócio que esqueceu o prazo ou não fechou o caixa a tempo, a orientação prática é regularizar o depósito o quanto antes — o atraso de poucos dias tende a pesar menos numa eventual fiscalização do que deixar a pendência se arrastar até janeiro, quando a Superintendência Regional do Trabalho pode ser acionada por reclamação de empregado. Vale também checar a convenção coletiva da categoria, já que alguns acordos preveem prazos ou adicionais próprios além da regra geral da CLT, e esse detalhe pode mudar o cálculo da própria multa.",
+    "url": "https://www.band.com.br/economia/empresas-depositam-2a-parcela-do-13-nesta-sexta-atraso-pode-gerar-multa",
+    "posicao": 1,
+    "batch_date": "2026-12-20"
+  },
+  {
+    "tag": "Política",
+    "titulo": "Nova regra fiscal pode cortar 20% dos benefícios tributários a partir de 2027",
+    "fonte": "O Povo",
+    "data": "11 Dez",
+    "resumo": "Emenda Constitucional 143, promulgada pelo Congresso, cria gatilho automático que reduz incentivos fiscais e emendas se a dívida pública continuar subindo.",
+    "conteudo": "O Congresso Nacional promulgou em 11 de dezembro a Emenda Constitucional 143, que cria um gatilho fiscal automático: sempre que for constatado aumento da dívida bruta do governo geral em proporção do PIB, o crescimento real das despesas primárias federais fica limitado a menos de 1,8% ao ano, acionando um corte de 30% em emendas parlamentares, custeio administrativo e fundos partidário e eleitoral, além de uma redução de 20% nos benefícios tributários federais. A regra já vale para a elaboração do Orçamento de 2027, e o ministro da Fazenda, Dario Durigan, afirma que o mecanismo deve render até R$ 1 trilhão em dez anos e estabilizar a dívida pública a partir de 2030 — embora a própria projeção do governo mostre a dívida ainda subindo até lá.\n\nDonos de negócio que operam com algum regime especial ou incentivo fiscal federal — de setores como eventos, cultura, tecnologia ou zonas de livre comércio — devem monitorar de perto o indicador de dívida pública nos próximos relatórios do Tesouro, já que um novo gatilho pode reduzir benefícios dos quais a empresa já depende no planejamento tributário. Quem presta serviço para prefeituras ou projetos sociais financiados por emenda parlamentar também sente o efeito indireto, porque o corte de 30% nesses recursos pode atrasar ou reduzir contratos que dependem desse tipo de verba.",
+    "url": "https://mais.opovo.com.br/jornal/economia/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-render-rs-1-trilhao-em-10-anos.html",
+    "posicao": 2,
+    "batch_date": "2026-12-20"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Imposto sobre CRA empurra captação do agro para a CPR, hoje isenta",
+    "fonte": "NeoFeed",
+    "data": "16 Dez",
+    "resumo": "Com novas emissões de CRA pagando 5% de IR a partir de 2027, CPRs já somam R$ 13,1 bilhões no ano e ultrapassam os certificados de recebíveis do agro.",
+    "conteudo": "Levantamento do NeoFeed com dados da CVM mostra que as Cédulas de Produto Rural (CPR) somaram R$ 13,1 bilhões em ofertas públicas no acumulado de 2026 até 14 de dezembro, superando os R$ 12,4 bilhões captados em Certificados de Recebíveis do Agronegócio (CRA) no mesmo período — uma inversão puxada pela nova tributação que passa a cobrar 5% de Imposto de Renda sobre o rendimento de CRAs, LCAs e LCIs emitidos a partir de 1º de janeiro de 2027, enquanto a CPR segue isenta por uma regra que não muda desde 2006.\n\nA isenção da CPR, porém, só vale para o papel emitido diretamente por produtor rural, cooperativa ou associação; cédulas emitidas por agroindústria, trading ou empresa de insumos não têm o benefício e continuam pagando IOF, então vale checar com o jurídico se o negócio se enquadra antes de trocar de instrumento. Donos de negócio do agro que planejavam captar via CRA, LCA ou LCI em 2027 ganham um motivo concreto para comparar o custo líquido com uma CPR antes de fechar a operação, lembrando que papéis emitidos e integralizados até 31 de dezembro de 2026 ainda mantêm a isenção atual.",
+    "url": "https://neofeed.com.br/negocios/uma-nova-safra-de-titulos-do-agronegocio-mais-simples-e-isentos-de-imposto/",
+    "posicao": 3,
+    "batch_date": "2026-12-20"
+  },
+  {
+    "tag": "Empreendedorismo",
+    "titulo": "PME que pegou crédito para o Natal espera vender mais que a que não pegou",
+    "fonte": "O Hoje",
+    "data": "12 Dez",
+    "resumo": "Pesquisa da Serasa Experian mostra que o otimismo de fim de ano varia conforme a forma como o pequeno negócio se preparou financeiramente para a data.",
+    "conteudo": "Pesquisa da Serasa Experian com 801 pequenas e médias empresas, feita em novembro, mostra que 58,7% das que buscaram crédito para se preparar para o Natal esperam vender mais do que no ano passado, contra apenas 37,4% entre as que usaram só recursos próprios — na base geral dos entrevistados, só 31,3% projetam alta nas vendas, 14,7% esperam estabilidade, 10,7% preveem queda e 43,2% ainda não sabem avaliar o resultado. A CNC, à parte, projeta R$ 103,7 bilhões em vendas de Natal no varejo brasileiro neste ano, alta real de apenas 0,4% sobre 2025.\n\nO dado reforça que buscar uma linha de crédito específica para a data — e não só torcer pela demanda — está associado a uma expectativa mais otimista entre pequenos negócios, mas exige planejamento: analistas apontam que o teste real do fôlego financeiro só vem em janeiro, quando as parcelas desse crédito começam a vencer e dependem do resultado efetivo das vendas de dezembro. Quem ainda não decidiu se recorre a crédito para o caixa final do ano tem até esta semana para fechar a conta, avaliando a capacidade de pagamento antes de qualquer gasto extra com estoque ou equipe temporária.",
+    "url": "https://ohoje.com/2026/12/12/pmes-que-buscaram-credito-estao-mais-otimistas-para-o-natal/",
+    "posicao": 4,
+    "batch_date": "2026-12-20"
+  },
+  {
     "tag": "Juros",
     "titulo": "Ata do Copom eleva projeção de inflação de 2027 para 5,1% ao ano",
     "fonte": "Acionista",
@@ -130,27 +174,5 @@
     "url": "https://agenciasebrae.com.br/economia-e-politica/brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de-pequenos-negocios/",
     "posicao": 4,
     "batch_date": "2026-12-17"
-  },
-  {
-    "tag": "Trabalhista",
-    "titulo": "Jornada de 42 horas semanais passa a valer hoje em todo o país",
-    "fonte": "TVT News",
-    "data": "16 Dez",
-    "resumo": "STF rejeitou pedido de adiamento e manteve o fim gradual da escala 6x1, com a primeira redução da carga horária entrando em vigor nesta quarta.",
-    "conteudo": "O STF concluiu na noite de terça-feira (15) o julgamento virtual das ações sobre a transição da escala 6x1 para a 5x2 e, por 7 votos a 3, rejeitou o pedido da PGR e de ministros divergentes para adiar o início da mudança. Com isso, a partir desta quarta-feira (16), a jornada máxima semanal cai de 44 para 42 horas, sem redução de salário, garantindo dois dias de descanso remunerado por semana a quem ainda trabalha na escala de seis dias por um; um decreto já fixou o novo divisor do valor da hora trabalhada em 210, e a próxima etapa, com redução para 40 horas, está marcada para dezembro de 2027.\n\nPara quem emprega em regime de escala — comércio, serviços e indústria concentram a maior parte dos casos —, a mudança já está em vigor e pede ação imediata: refazer a escala de turnos para caber nas 42 horas, recalcular o custo da hora extra com o novo divisor e reorganizar a cobertura caso a folga extra abra buracos na operação. O prazo para formalizar a mudança no eSocial, pelo evento S-2206, vai até 15 de janeiro de 2027, mas como a jornada já mudou na prática, vale regularizar o quanto antes para evitar autuação e aproveitar para renegociar, junto ao sindicato patronal, as contrapartidas previstas nessa transição.",
-    "url": "https://tvtnews.com.br/stf-plenario-maioria-manter-transicao-escala-5x2/",
-    "posicao": 1,
-    "batch_date": "2026-12-16"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "Fed sobe juros para 4%-4,25% e reduz margem para corte da Selic",
-    "fonte": "InfoMoney",
-    "data": "09 Dez",
-    "resumo": "Segunda alta do ano nos EUA e sinalização de novo aperto em 2027 encolhem o diferencial de juros com o Brasil e pressionam o câmbio.",
-    "conteudo": "O Federal Reserve elevou, em 9 de dezembro, os juros básicos dos Estados Unidos para a faixa entre 4% e 4,25% ao ano, a segunda alta do ano depois do movimento de setembro, e o dot plot — gráfico que resume a projeção dos dirigentes do banco central americano — passou a apontar a taxa terminando 2027 entre 4,50% e 4,75%, sinalizando mais aperto à frente em vez do corte que parte do mercado esperava. Com a Selic em 13,75% ao ano, o diferencial entre os juros brasileiros e o teto da taxa americana encolheu de 9,75 para 9,5 pontos percentuais, reduzindo o colchão que o Brasil usa para atrair capital estrangeiro sem precisar manter o próprio juro tão alto.\n\nNa prática, juro americano mais alto por mais tempo tende a manter o dólar pressionado e a reforçar a resistência do Copom em cortar a Selic antes de agosto de 2027, como o próprio comitê já vinha sinalizando. Quem depende de insumo importado ou carrega dívida atrelada ao câmbio ganha um motivo a mais para travar preço com fornecedor e buscar proteção cambial agora, e quem tem dívida em reais a taxas pós-fixadas não deve contar com alívio no custo do crédito tão cedo — o cenário externo joga contra qualquer corte de juro no Brasil no curto prazo.",
-    "url": "https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/",
-    "posicao": 2,
-    "batch_date": "2026-12-16"
   }
 ]
