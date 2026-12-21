@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Tributário",
+    "titulo": "Fazenda propõe adiar início da cobrança do novo imposto (CBS/IBS) por 60 dias",
+    "fonte": "Brasil de Fato",
+    "data": "20 Dez",
+    "resumo": "Um dia depois de o STF confirmar 1º de janeiro como início da reforma tributária, a Fazenda recuou e pediu mais dois meses de adaptação para as empresas.",
+    "conteudo": "O Supremo Tribunal Federal confirmou, em 19 de dezembro, por 7 votos a 3, que a cobrança dos novos tributos da reforma tributária — a CBS federal e o IBS subnacional — começa oficialmente em 1º de janeiro de 2027. No dia seguinte, porém, o Ministério da Fazenda propôs ao próprio STF adiar em 60 dias o cronograma de implementação, depois de pressão de entidades do setor produtivo. Pela proposta, janeiro e fevereiro virariam um período extra de testes, e a cobrança efetiva dos novos tributos só começaria em 1º de março de 2027, com PIS, Cofins, ICMS, ISS e IPI valendo até lá.\n\nPara quem empreende, a mudança de calendário significa, na prática, dois meses a mais para ajustar sistema de emissão de nota fiscal, precificação e apuração de créditos tributários antes de operar sob as novas regras — tempo que contabilistas e associações empresariais vinham pedindo havia meses. A proposta, porém, ainda depende de homologação pelo próprio STF, e tributaristas já apontam risco jurídico em esticar por acordo um prazo fixado em lei complementar. Por isso, o mais prudente é seguir se preparando para janeiro e tratar o adiamento como alívio possível, não como certeza.",
+    "url": "https://brasildefato.com.br/2026/12/20/governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economicos",
+    "posicao": 1,
+    "batch_date": "2026-12-21"
+  },
+  {
+    "tag": "Trabalhista",
+    "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027, alta de 7,5%",
+    "fonte": "Brasil de Fato",
+    "data": "18 Dez",
+    "resumo": "Ministério do Planejamento anunciou o novo piso nacional, que vale desde janeiro e deve ser oficializado por decreto antes do Natal.",
+    "conteudo": "O Ministério do Planejamento e Orçamento confirmou nesta sexta-feira, 18 de dezembro, que o salário mínimo de 2027 será de R$ 1.743, aumento de R$ 122 (7,52%) sobre o valor atual de R$ 1.621. O número ficou R$ 2 acima da estimativa de R$ 1.741 que o próprio governo havia enviado ao Congresso em agosto, no projeto de orçamento, por causa da revisão do crescimento do PIB de 2025 — de 2,3% para 2,5% — feita pelo IBGE no início de dezembro. O valor só passa a valer oficialmente com a publicação de um decreto presidencial, que o governo pretende assinar antes do Natal, repetindo o calendário do ano passado, quando o decreto saiu em 23 de dezembro.\n\nPara quem emprega em CLT, o novo piso de R$ 1.743 a partir de janeiro é a referência mínima da folha de pagamento, mas também pesa indiretamente sobre encargos atrelados ao mínimo, como o piso do INSS e de benefícios assistenciais, o que encarece a folha mesmo para quem já paga salários acima do piso. Donos de negócio que estão fechando o orçamento de 2027 agora, em dezembro, já podem usar o R$ 1.743 como base de cálculo — mesmo sem o decreto publicado, dificilmente o valor anunciado pelo Planejamento muda antes de virar norma.",
+    "url": "https://www.brasildefato.com.br/2026/12/18/salario-minimo-sera-de-r-1743-em-2027-com-ganho-real-de-25/",
+    "posicao": 2,
+    "batch_date": "2026-12-21"
+  },
+  {
+    "tag": "MEI",
+    "titulo": "Novo teto do MEI sobe para R$ 110 mil em 2027 e permite 2 funcionários",
+    "fonte": "Fenacon",
+    "data": "21 Out",
+    "resumo": "Lei Complementar 238/2026 já em vigor eleva o limite de faturamento do microempreendedor individual e dobra o número de empregados permitidos.",
+    "conteudo": "A Lei Complementar 238/2026, sancionada em 21 de outubro e já em vigor, eleva o teto de faturamento anual do microempreendedor individual (MEI) de R$ 81 mil para R$ 110 mil a partir do ano-calendário de 2027 — um novo salto, para R$ 140 mil, está previsto só para 2028, condicionado ao orçamento da União. A mesma lei também amplia de 1 para até 2 o número de empregados que o MEI pode contratar com carteira assinada, dobrando a capacidade de contratação formal dentro da categoria.\n\nNa prática, quem está perto do limite atual ganha fôlego para faturar mais sem ser obrigado a migrar para microempresa (ME) logo em janeiro — mudança de regime que traz contabilidade mais complexa e tributação diferente. Já quem precisa de uma segunda pessoa na operação, hoje limitado a um único empregado MEI, pode formalizar essa contratação a partir de 2027 sem trocar de enquadramento, o que também vale para quem hoje emprega informalmente por não poder registrar um segundo funcionário dentro das regras atuais.",
+    "url": "https://fenacon.org.br/noticias/sancionada-lei-que-amplia-limite-de-faturamento-do-mei/",
+    "posicao": 3,
+    "batch_date": "2026-12-21"
+  },
+  {
+    "tag": "Startups",
+    "titulo": "Startups brasileiras de IA batem recorde e captam R$ 3,27 bi em 2026",
+    "fonte": "Startups.com.br",
+    "data": "15 Dez",
+    "resumo": "Mapa IA Brasil, da MSW Capital, mostra captação maior que a soma de 2024 e 2025 e já identifica 282 startups com IA no centro do produto.",
+    "conteudo": "O Mapa IA Brasil, levantamento da gestora MSW Capital atualizado mensalmente, mostra que as startups brasileiras com inteligência artificial no centro do produto captaram R$ 3,27 bilhões em 2026 até 15 de dezembro — mais do que a soma de 2024 e 2025 juntos, quando o setor levantou R$ 1,42 bilhão e R$ 1,43 bilhão, respectivamente. O mapeamento também cresceu: eram 162 startups identificadas na primeira edição, lançada em outubro, 232 na edição de novembro e 282 na mais recente, sinal de que o número de negócios nascendo com IA como produto central — e não só como ferramenta interna — segue aumentando mês a mês.\n\nPara quem empreende fora do eixo de tecnologia, o dado funciona como termômetro de onde o capital de risco brasileiro está concentrando aposta agora, e também como alerta: investidor e cliente corporativo estão cada vez mais dispostos a pagar por solução com IA embarcada, o que eleva a régua de concorrência mesmo para negócios tradicionais que vendem para empresas. Quem pensa em buscar investimento ou crédito em 2027 ganha aí um argumento concreto — mostrar como a IA resolve um problema real do cliente foi justamente o critério que mais atraiu capital dentro do mapeamento da MSW.",
+    "url": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
+    "posicao": 4,
+    "batch_date": "2026-12-21"
+  },
+  {
     "tag": "Trabalhista",
     "titulo": "Prazo da 2ª parcela do 13º salário venceu; atraso já gera multa ao empregador",
     "fonte": "Band",
@@ -130,49 +174,5 @@
     "url": "https://braziljournal.com/jumpad-do-fundador-do-mercado-bitcoin-aposta-em-ai-com-soberania-dos-dados",
     "posicao": 4,
     "batch_date": "2026-12-18"
-  },
-  {
-    "tag": "Mercado",
-    "titulo": "Ibovespa cai à mínima do ano e acumula quase 9% de queda só em dezembro",
-    "fonte": "BP Money",
-    "data": "15 Dez",
-    "resumo": "Selic parada em 13,75%, juro em alta nos EUA e fiscal no radar levaram a bolsa brasileira ao pior nível desde janeiro.",
-    "conteudo": "O Ibovespa fechou a sessão de terça-feira (15/12) em queda de 0,66%, aos 162.465 pontos, o menor patamar desde 13 de janeiro, acumulando perda de quase 9% só desde o fim de novembro. A pressão veio da combinação entre a manutenção da Selic em 13,75% ao ano pelo Copom, a segunda alta de juros do Federal Reserve no ano e a piora de indicadores da China, fatores que juntos reduziram o apetite por risco nos mercados emergentes e elevaram os juros futuros no Brasil.\n\nBolsa em queda e juro futuro em alta encarecem o custo de captar dinheiro para quem depende de crédito bancário ou de rodada de investimento para financiar capital de giro ou expansão, por isso faz sentido adiar linhas longas até o cenário externo melhorar e priorizar negociação de prazo com fornecedor no lugar de empréstimo novo; já quem tem caixa sobrando pode achar nos ativos brasileiros mais baratos uma oportunidade de comprar máquina, imóvel ou participação societária com desconto.",
-    "url": "https://bpmoney.com.br/mercado/ibovespa-cai-066-fecha-minima-juros-fiscal/",
-    "posicao": 1,
-    "batch_date": "2026-12-17"
-  },
-  {
-    "tag": "Pagamentos",
-    "titulo": "Pix vai proibir propaganda no comprovante e ganhar alerta de fraude em 2027",
-    "fonte": "O Povo",
-    "data": "26 Nov",
-    "resumo": "Banco Central prepara pacote de regras que muda como negócios usam o comprovante do Pix e como recuperam dinheiro de golpe.",
-    "conteudo": "O Banco Central vai proibir, a partir de 1º de março de 2027, que bancos e instituições de pagamento incluam propaganda, link ou oferta comercial nos comprovantes de transação do Pix, e prepara ainda um indicador de risco de fraude que estima a chance de um pagamento ser golpe antes de ele ser concluído, além de facilitar a devolução de valores enviados por engano — regras que fazem parte do pacote batizado de Pix Evolução, discutido no Fórum Pix desde novembro.\n\nPara quem recebe pagamento por Pix no negócio, a proibição da propaganda no comprovante tira um canal de marketing gratuito que lojistas vinham usando para divulgar promoção ou redes sociais, então vale migrar esse investimento para QR Code impresso ou mensagem automática pós-venda; já o indicador de fraude e a devolução facilitada tendem a reduzir o prejuízo com golpe de pagamento falso, mas também podem travar transações legítimas por engano, por isso vale orientar a equipe de caixa sobre como contestar um bloqueio equivocado assim que a regra entrar em vigor.",
-    "url": "https://www.opovo.com.br/noticias/economia/2026/11/26/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027.html",
-    "posicao": 2,
-    "batch_date": "2026-12-17"
-  },
-  {
-    "tag": "Comércio",
-    "titulo": "Brasil cria grupo de trabalho para reagir a novo tarifaço dos EUA",
-    "fonte": "Times Brasil",
-    "data": "14 Dez",
-    "resumo": "Governo responde à ameaça de Trump de taxar aviões e açúcar brasileiros, enquanto sobretaxa de até 37,5% já corta comércio bilateral.",
-    "conteudo": "O Gecex-Camex criou, pela Resolução nº 999 de 14 de dezembro, um grupo de trabalho para definir a resposta brasileira a uma nova rodada de tarifas que o governo Trump estuda aplicar sobre aviões e açúcar do país, somando-se às sobretaxas de até 37,5% que os Estados Unidos já cobram desde julho sobre milhares de produtos brasileiros. O processo americano aceita manifestações escritas até 30 de dezembro e prevê audiência pública em 14 de janeiro de 2027, enquanto o comércio bilateral entre os dois países já caiu 12,8% no primeiro semestre de 2026 por causa do tarifaço anterior.\n\nQuem exporta para os Estados Unidos, direta ou indiretamente dentro da cadeia de fornecimento, tem até 30 de dezembro para se manifestar no processo americano por meio de entidade setorial e tentar reduzir o impacto específico do seu produto antes da audiência de janeiro; para quem não exporta para lá, o episódio reforça que apostar só no mercado americano para crescer ficou mais arriscado, e vale mapear desde já rota alternativa de venda externa antes que uma nova tarifa pegue o negócio de surpresa.",
-    "url": "https://timesbrasil.com.br/mundo/tarifas-trump/tarifaco-brasil-cria-grupo-de-trabalho-para-definir-resposta-as-sobretaxas-dos-eua-sobre-produtos-nacionais/",
-    "posicao": 3,
-    "batch_date": "2026-12-17"
-  },
-  {
-    "tag": "Empreendedorismo",
-    "titulo": "Brasil abre 4,87 milhões de pequenos negócios e quase bate recorde de 2026",
-    "fonte": "Agência Sebrae",
-    "data": "09 Dez",
-    "resumo": "Em dez meses, o país já abriu o equivalente a 98% de todo o recorde histórico batido em 2025, segundo levantamento do Sebrae com dados da Receita Federal.",
-    "conteudo": "O Brasil abriu mais de 4,866 milhões de MEI, micro e pequenas empresas entre janeiro e outubro de 2026, segundo levantamento do Sebrae com base nos CNPJs emitidos pela Receita Federal — o equivalente a 98,3% do recorde histórico de 4,950 milhões de aberturas fechado em todo o ano de 2025. Só em outubro, foram 469 mil pequenos negócios abertos em um total de 485,5 mil novos CNPJs no mês, ou seja, 96,7% de tudo que nasceu, puxados pelo setor de serviços, com 296,5 mil novas empresas.\n\nO ritmo recorde confirma o CNPJ como a porta de entrada mais usada por quem perdeu emprego formal ou busca renda extra, o que deve intensificar ainda mais a concorrência em nichos já maduros como alimentação, beleza e comércio digital; para quem já está estabelecido, o dado é um alerta para investir em diferenciação de atendimento e especialização de nicho, já que a concorrência de rua ou de marketplace só tende a crescer com a entrada de novos negócios no mês que vem.",
-    "url": "https://agenciasebrae.com.br/economia-e-politica/brasil-esta-a-um-passo-de-bater-o-recorde-de-abertura-de-pequenos-negocios/",
-    "posicao": 4,
-    "batch_date": "2026-12-17"
   }
 ]
