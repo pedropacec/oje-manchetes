@@ -1,6 +1,50 @@
 [
   {
     "tag": "Tributário",
+    "titulo": "STF referenda hoje adiamento da reforma tributária para 1º de março",
+    "fonte": "InfoMoney",
+    "data": "22 Dez",
+    "resumo": "Toffoli homologou o acordo que empurra a cobrança da CBS e do IBS para 1º de março, mas a decisão só vira definitiva se o plenário virtual do STF a referendar até hoje à noite.",
+    "conteudo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou na segunda-feira, 21 de dezembro, o acordo entre o governo e as confederações empresariais CNA, CNC, CNT e CNS que adia por 60 dias o início da cobrança da CBS e do IBS, de 1º de janeiro para 1º de março de 2027 — poucos dias depois de o próprio STF ter negado, por 7 votos a 3, os pedidos de liminar dessas mesmas entidades. Por ser uma decisão individual, ela precisa ser referendada pelo plenário virtual, convocado pelo presidente do STF, Edson Fachin, para votar entre as 18h de segunda e as 18h desta terça-feira, 22; até a noite de segunda, o placar estava em 2 votos a 0 pela manutenção do adiamento. Segundo cálculos do próprio governo, os dois meses extras podem custar até R$ 11,3 bilhões em arrecadação.\n\nNa prática, se o plenário confirmar a decisão ainda hoje, janeiro e fevereiro viram um período extra de teste — com PIS, Cofins, ICMS, ISS e IPI valendo normalmente até fevereiro —, e a cobrança efetiva dos novos tributos só começa em 1º de março. O próprio despacho de Toffoli classifica o prazo como \"excepcional, único e improrrogável\", então quem usar esses dois meses a mais para ajustar sistema de nota fiscal, precificação e apuração de créditos não deve contar com uma nova prorrogação depois de março.",
+    "url": "https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/",
+    "posicao": 1,
+    "batch_date": "2026-12-22"
+  },
+  {
+    "tag": "Dívidas",
+    "titulo": "Receita prorroga para 30/12 adesão a transação tributária com desconto de até 70%",
+    "fonte": "Fenacon",
+    "data": "17 Dez",
+    "resumo": "Editais da Receita Federal com desconto de até 70% sobre dívidas tributárias em discussão administrativa tiveram o prazo de adesão prorrogado para a próxima quarta-feira.",
+    "conteudo": "A Receita Federal prorrogou para 30 de dezembro o prazo de adesão aos Editais RFB nº 9 e nº 10 de 2026, que permitem negociar, por transação tributária, débitos que ainda estão em discussão administrativa dentro do próprio órgão. O Edital nº 9 cobre processos de até R$ 50 milhões, com desconto que pode chegar a 65% ou 70% conforme a situação, enquanto o Edital nº 10 trata de débitos de menor valor, até R$ 97.260 por processo. A adesão é feita pelo Portal de Serviços da Receita Federal, dentro da aba \"Meus Processos\", e implica desistir de qualquer contestação administrativa ligada à dívida negociada.\n\nPara o dono de negócio que discute um auto de infração ou outro débito tributário na própria Receita — e não na dívida ativa da União, que segue outro rito pela PGFN —, esses editais costumam sair mais baratos do que levar a disputa até o fim, já que o desconto incide sobre multa e juros mesmo em casos qualificados. Quem está com algum processo administrativo tributário em aberto tem até quarta-feira para decidir se entra, e a decisão exige antes conversar com o contador ou o advogado tributarista sobre o valor real da economia e o que será perdido em direito de recurso.",
+    "url": "https://fenacon.org.br/noticias/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro/",
+    "posicao": 2,
+    "batch_date": "2026-12-22"
+  },
+  {
+    "tag": "Política",
+    "titulo": "Congresso conclui Cide-Digital de 5% sobre big techs e eleva CSLL dos bancos",
+    "fonte": "Correio da Manhã",
+    "data": "11 Dez",
+    "resumo": "Projeto que cria a Cide-Digital e sobe a CSLL dos bancos para 25% foi concluído no Congresso e seguiu para sanção de Lula, com entidades de tecnologia alertando para efeito colateral sobre empresas brasileiras.",
+    "conteudo": "O Congresso concluiu, na madrugada de sexta-feira, 11 de dezembro, a tramitação do PL 6.155/2026: depois de o Senado aprovar o texto por 47 votos a 25, a Câmara analisou as mudanças feitas pelos senadores e enviou o projeto à sanção do presidente Lula. A proposta cria a Cide-Digital, contribuição de 5% sobre a receita bruta de serviços digitais cobrada de empresas com faturamento global acima de 750 milhões de euros e receita de ao menos R$ 100 milhões no Brasil, e eleva de 20% para 25% a CSLL paga pelos bancos — as duas cobranças devem entrar em vigor em abril de 2027, se a lei for publicada ainda em dezembro.\n\nAinda que o alvo declarado sejam as big techs estrangeiras, entidades do setor de tecnologia, como a ABES, já alertam que o texto aprovado pode atingir também empresas brasileiras de software, hospedagem e publicidade digital que ultrapassem o piso de faturamento no Brasil, então vale acompanhar a regulamentação antes de descartar o impacto no próprio negócio. Já o aumento da CSLL dos bancos tende a pressionar, ainda que de forma indireta, o custo do crédito empresarial ao longo de 2027, o que reforça a lógica de negociar e travar linhas e taxas com o banco antes da nova alíquota valer.",
+    "url": "https://www.correiodamanha.com.br/economia/2026/12/342836-camara-conclui-votacao-de-projeto-que-taxa-big-techs-e-eleva-imposto-sobre-bancos.html",
+    "posicao": 3,
+    "batch_date": "2026-12-22"
+  },
+  {
+    "tag": "Crédito",
+    "titulo": "BC vai reduzir limite do cartão de quem usa rotativo com frequência",
+    "fonte": "O Povo",
+    "data": "26 Nov",
+    "resumo": "Nova regra do CMN e do Banco Central obriga bancos a cortar aos poucos o limite do cartão de quem recorre ao rotativo com frequência, a partir de julho de 2027.",
+    "conteudo": "O Conselho Monetário Nacional e o Banco Central aprovaram, em 25 de novembro, uma regra que obriga bancos e emissores de cartão a reduzir gradualmente o limite de quem deixar de pagar integralmente três ou mais faturas, em meses diferentes, dentro de um intervalo de seis meses, e recorrer ao crédito rotativo nesse período. A medida só passa a valer a partir de 1º de julho de 2027, os critérios de corte precisam estar previstos em contrato e o cliente tem de ser avisado antes da redução — quem voltar a pagar a fatura integral por seis meses seguidos, ou quitar toda a dívida do rotativo, deixa de estar sujeito à restrição.\n\nPara o dono de negócio que usa cartão de crédito — pessoal ou empresarial — como extensão do capital de giro em meses de aperto, a regra é um alerta para não deixar a dívida rolar no rotativo de forma repetida a partir de 2027, já que o próprio limite que hoje serve de colchão para emergências pode encolher bem na hora em que mais for precisar dele. Vale usar o primeiro semestre de 2027 para renegociar qualquer saldo já parado no rotativo ou trocar por uma linha de crédito mais barata, antes que o corte de limite pegue o caixa da empresa de surpresa.",
+    "url": "https://www.opovo.com.br/noticias/economia/2026/11/26/rotativo-do-cartao-banco-podera-reduzir-limite-em-2027.html",
+    "posicao": 4,
+    "batch_date": "2026-12-22"
+  },
+  {
+    "tag": "Tributário",
     "titulo": "Fazenda propõe adiar início da cobrança do novo imposto (CBS/IBS) por 60 dias",
     "fonte": "Brasil de Fato",
     "data": "20 Dez",
@@ -130,49 +174,5 @@
     "url": "https://www.gov.br/memp/pt-br/prospera-mei/pixmei",
     "posicao": 4,
     "batch_date": "2026-12-19"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "STF mantém início da cobrança da CBS em 1º de janeiro de 2027",
-    "fonte": "Correio da Manhã",
-    "data": "16 Dez",
-    "resumo": "Toffoli nega liminar que pedia adiar a nova etapa da reforma tributária, e o novo imposto sobre consumo passa a valer como previsto.",
-    "conteudo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, negou em 16 de dezembro os pedidos de liminar das confederações CNA, CNC, CNT e CNS que tentavam adiar o início da cobrança da CBS, novo tributo que substitui PIS e Cofins e começa a valer em 1º de janeiro de 2027. Para Toffoli, a própria emenda da reforma tributária já afastou a regra da noventena para a alíquota de referência da CBS, que o Senado fixou ainda em 2026; a Receita Federal alegou ao STF que um adiamento de um ano tiraria R$ 65,46 bilhões da arrecadação da União. A decisão, individual, ainda vai a referendo do plenário virtual da Corte.\n\nNa prática, o calendário fica mantido e qualquer empresa que emite nota fiscal — do microempreendedor ao grande varejista — precisa ter o sistema de faturamento ajustado para calcular e destacar a CBS já a partir do primeiro dia útil de 2027, sem margem para esperar uma decisão judicial de última hora. O ponto de atenção levantado pelas próprias confederações é o fluxo de caixa: como o crédito da CBS só vale se o fornecedor realmente recolher o imposto, empresas de comércio e serviços podem ver parte do capital de giro travado enquanto a cadeia de fornecedores se adapta, o que torna prudente cobrar da contabilidade um raio-x de quem na cadeia de fornecimento já está pronto para a nova regra.",
-    "url": "https://www.correiodamanha.com.br/economia/2026/12/344018-toffoli-mantem-novos-tributos-para-2027-e-stf-julgara-decisao-nesta-quinta.html",
-    "posicao": 1,
-    "batch_date": "2026-12-18"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Governo prepara IOF sobre LCI e LCA, hoje isentas de Imposto de Renda",
-    "fonte": "InvestNews",
-    "data": "08 Dez",
-    "resumo": "Novo IOF deve equivaler a cobrar 5% de IR sobre aplicações futuras em papéis que empresas usam para guardar caixa com isenção.",
-    "conteudo": "O governo prepara um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em LCI, LCA, CRI, CRA e debêntures incentivadas, papéis hoje isentos de Imposto de Renda para pessoa física. A alíquota exata ainda não foi fechada, mas o efeito esperado equivale a cobrar como se houvesse 5% de Imposto de Renda sobre o rendimento; a regra valeria só para aplicações feitas depois da publicação do decreto, sem afetar quem já tem papel em carteira. A expectativa da equipe econômica é arrecadar cerca de R$ 4 bilhões por ano com a medida, que mexe num mercado de títulos de mais de R$ 1,6 trilhão.\n\nPara o dono de negócio que estaciona caixa da empresa em LCI ou LCA por causa da isenção de IR e da garantia do FGC, a mudança reduz o atrativo de qualquer aplicação nova feita depois do decreto, o que torna sensato negociar e travar papel à taxa e à regra atuais antes que a nova cobrança passe a valer. Quem ainda não tinha comparado LCI/LCA com CDB ou Tesouro Direto também ganha um motivo a mais para refazer essa conta: com o IOF novo reduzindo parte da vantagem tributária, a diferença de rentabilidade entre os produtos de renda fixa mais usados por empresas para guardar reserva de curto prazo pode encolher bastante em 2027.",
-    "url": "https://investnews.com.br/investimentos/governo-preve-arrecadar-r-4-bilhoes-ao-ano-com-iof-sobre-investimento-em-lci-e-lca/",
-    "posicao": 2,
-    "batch_date": "2026-12-18"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Senado aprova lei que dá ao Cade poder de agir antes do abuso das big techs",
-    "fonte": "CNN Brasil",
-    "data": "16 Dez",
-    "resumo": "Projeto aprovado por 39 a 34 vai à sanção e cria superintendência para vigiar práticas das grandes plataformas digitais no Brasil.",
-    "conteudo": "O Senado aprovou em 16 de dezembro, por 39 votos a 34, o projeto que amplia os poderes do Cade para regular grandes plataformas digitais, em texto inspirado na Digital Markets Act da União Europeia. Depois de já ter passado pela Câmara por 311 a 160, o projeto segue agora para sanção presidencial e cria uma superintendência ligada ao Cade, com dirigente indicado pelo presidente e aprovado pelo Senado para mandato de dois anos renovável uma vez, com poder de atuar de forma preventiva contra práticas de big techs que possam fechar mercado para concorrentes. O texto trata só de regras de concorrência econômica, sem entrar em moderação de conteúdo nas redes.\n\nPara quem vende por marketplace, depende de loja de aplicativo ou paga por anúncio em plataforma de big tech, a mudança cria pela primeira vez uma instância que pode intervir antes que uma alteração unilateral de comissão, regra de busca ou algoritmo vire uma prática consolidada e difícil de reverter, então vale guardar prints e datas de qualquer mudança brusca dessas plataformas para uma eventual representação. Já quem compete de frente com um braço de big tech no próprio nicho — de delivery a meio de pagamento — ganha uma via oficial de reclamação mais rápida do que o processo administrativo tradicional do Cade, o que pode valer a pena acionar assim que a lei for sancionada.",
-    "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-cria-regras-para-big-techs/",
-    "posicao": 3,
-    "batch_date": "2026-12-18"
-  },
-  {
-    "tag": "Startups",
-    "titulo": "Ex-CTO do Mercado Bitcoin capta US$ 2,6 mi para dar controle de IA às empresas",
-    "fonte": "Brazil Journal",
-    "data": "15 Dez",
-    "resumo": "Jumpad roda a IA na nuvem do próprio cliente e ataca a falta de governança nas empresas que já usam inteligência artificial sem controle.",
-    "conteudo": "A Jumpad, startup de governança de inteligência artificial para empresas fundada em 2025 por Maurício Chamati e Danilo Barsotti — ambos ex-CTOs do Mercado Bitcoin —, captou uma rodada seed de US$ 2,6 milhões, cerca de R$ 15 milhões, liderada pelo fundo Citrino, ligado à Totvs, com participação da Headline Ventures. É o segundo aporte da empresa, que já havia levantado US$ 1 milhão antes e mira chegar a 30 clientes até o fim de 2027, com receita mensal entre US$ 500 mil e US$ 1 milhão. A plataforma roda dentro da própria nuvem do cliente, para que o dado da empresa não saia de casa.\n\nA tese da startup é que boa parte das empresas já usa ferramenta de IA no dia a dia sem nenhuma política de governança, expondo dado de cliente e segredo de negócio sem perceber, e o aporte mostra que investidor já está disposto a pagar para resolver esse problema. Para o dono de pequeno ou médio negócio que liberou ChatGPT, Copilot ou outra IA para a equipe sem regra clara de uso, o caso é um lembrete de que vale a pena mapear que dado sensível pode estar sendo digitado nessas ferramentas antes que um vazamento force essa conversa de forma mais cara.",
-    "url": "https://braziljournal.com/jumpad-do-fundador-do-mercado-bitcoin-aposta-em-ai-com-soberania-dos-dados",
-    "posicao": 4,
-    "batch_date": "2026-12-18"
   }
 ]
