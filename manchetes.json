@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Política",
+    "titulo": "Trabuco define nomes da equipe econômica e juros futuros já recuam no mercado",
+    "fonte": "Money Times",
+    "data": "23 Dez",
+    "resumo": "Indicações de Felipe Salto, Samuel Pessôa e George Santoro para a Fazenda do 4º mandato de Lula animaram o mercado antes mesmo do aval final do presidente.",
+    "conteudo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, fechou a lista de nomes que pretende levar para o comando da equipe econômica do quarto mandato de Lula, que começa em 5 de janeiro de 2027: Felipe Salto assumiria o Tesouro Nacional, George Santoro — atual ministro dos Transportes — a Secretaria-Executiva da Fazenda, e o economista Samuel Pessôa a Secretaria de Política Econômica. As indicações, reveladas em reportagens entre 22 e 23 de dezembro, ainda dependem do aval final do presidente Lula, mas já provocaram reação imediata do mercado: a perspectiva de uma equipe mais ortodoxa derrubou os juros futuros na B3 na mesma semana.\n\nPara quem empreende, a composição da equipe econômica importa porque sinaliza se o ajuste fiscal e o controle da inflação vão continuar no centro da política de 2027 — o que afeta diretamente a trajetória da Selic e, por tabela, o custo do crédito empresarial no ano que vem. Donos de negócio que estão fechando contratos de financiamento ou renegociando dívidas no início de 2027 devem acompanhar a confirmação oficial dos nomes logo após a posse, em 5 de janeiro: uma equipe vista como mais crível pelo mercado tende a ajudar a segurar os juros futuros, enquanto qualquer recuo nas indicações pode reverter o otimismo recente e pressionar de volta o custo de capital.",
+    "url": "https://moneytimes.com.br/trabuco-monta-o-seu-time-dos-sonhos-com-salto-e-pessoa-mas-ainda-precisa-do-aval-de-lula-mercado-ja-reage",
+    "posicao": 1,
+    "batch_date": "2026-12-24"
+  },
+  {
+    "tag": "Mercado",
+    "titulo": "Ibovespa fecha véspera de Natal perto de 167 mil pontos; dólar cai a R$ 5,65",
+    "fonte": "InfoMoney",
+    "data": "23 Dez",
+    "resumo": "Último pregão antes do feriado teve alta de 0,63% na bolsa e dólar em queda, embalados pelo otimismo com a nova equipe econômica de Lula.",
+    "conteudo": "O Ibovespa fechou o último pregão antes do Natal, nesta quarta-feira (23), com alta de 0,63%, aos 166.987 pontos, acumulando valorização de 1,17% na semana. O dólar comercial encerrou o dia em queda, cotado perto de R$ 5,65, segundo diferentes casas de análise. Bancos e a Vale puxaram o movimento positivo da bolsa, em sessão de liquidez mais baixa por causa do feriado, com operadores citando como principal gatilho a confirmação de nomes para a futura equipe econômica do governo Lula.\n\nEsse tipo de pregão de véspera de feriado, com volume mais fino, tende a exagerar movimentos de preço — por isso, o dono de negócio que acompanha o câmbio para importar insumo ou fechar contrato em dólar não deve tratar a cotação de hoje como referência estável para o primeiro pregão útil de 2027, em 2 de janeiro. Quem trabalha com importação ou tem dívida atrelada ao dólar ganha, de qualquer forma, uma folga de curto prazo com a moeda abaixo de R$ 5,70, e pode aproveitar a semana de baixa liquidez para travar operações de câmbio a um custo mais previsível antes da volta do mercado em força no ano novo.",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+    "posicao": 2,
+    "batch_date": "2026-12-24"
+  },
+  {
+    "tag": "Tributário",
+    "titulo": "Câmara adia atualização das faixas do Simples Nacional para depois do recesso",
+    "fonte": "Fenacon",
+    "data": "17 Dez",
+    "resumo": "Relator apresentou parecer em 17/12, mas a Fazenda se posicionou contra a votação agora, e empresas do Simples seguem na tabela atual em 2027.",
+    "conteudo": "O deputado Jorge Goetten apresentou, em 17 de dezembro, o parecer de plenário do PLP 108/2021, que atualiza as faixas de faturamento e as alíquotas do Simples Nacional, defasadas pela inflação acumulada desde a última correção. Apesar do parecer pronto, a Câmara adiou a votação em plenário para depois do recesso parlamentar, depois de o ministro da Fazenda, Dario Durigan, se posicionar contra aprovar o texto ainda este ano; como o projeto já passou pelo Senado e tem mudanças feitas na Câmara, precisaria voltar aos senadores antes de seguir para sanção presidencial.\n\nNa prática, quem está no Simples Nacional entra em 2027 com a mesma tabela de faturamento e alíquotas de hoje, sem o alívio que a atualização traria para empresas empurradas para faixas mais altas só por causa da inflação — e não porque faturaram mais de verdade. Donos de negócio perto do teto da própria faixa ou do limite de R$ 4,8 milhões do Simples devem manter o planejamento tributário de 2027 pela tabela atual, sem contar com uma mudança de curto prazo, e podem usar o início do ano para reavaliar com o contador se vale a pena antecipar algum reenquadramento antes que o Congresso retome a votação.",
+    "url": "https://fenacon.org.br/noticias/camara-adia-votacao-do-novo-teto-do-mei-para-depois-do-recesso-parlamentar/",
+    "posicao": 3,
+    "batch_date": "2026-12-24"
+  },
+  {
+    "tag": "Startups",
+    "titulo": "Startup de ex-Mercado Bitcoin capta US$ 2,6 milhões para levar IA a grandes empresas",
+    "fonte": "Startups.com.br",
+    "data": "16 Dez",
+    "resumo": "Jumpad permite que empresas usem modelos de IA sem expor dados sensíveis fora da própria nuvem, e já mira clientes na África e no Oriente Médio.",
+    "conteudo": "A Jumpad, startup brasileira fundada pelos ex-executivos do Mercado Bitcoin Maurício Chamati e Danilo Barsotti, captou US$ 2,6 milhões em rodada seed anunciada em 16 de dezembro, liderada pela gestora Citrino — cujo principal acionista é a Totvs —, com participação da Headline Ventures e da Link Ventures. É a segunda rodada da empresa, que já havia levantado cerca de US$ 1 milhão antes, e tem como proposta permitir que empresas usem modelos de inteligência artificial mantendo os dados sensíveis dentro da própria nuvem, concorrendo diretamente com a americana Glean.\n\nPara pequenos e médios negócios que hoje evitam adotar IA por medo de expor dados de cliente ou de operação a fornecedores externos, esse tipo de solução indica o caminho que grandes empresas estão validando: tecnologia de IA com governança de dados mais rígida tende a virar exigência também em contratos menores, à medida que clientes corporativos passam a cobrar esse cuidado de quem fornece para eles. A Jumpad já habilitou canais de distribuição na África e em Dubai e busca um parceiro nos Estados Unidos, sinal de que a demanda por IA corporativa com dado protegido não é só discurso de marketing — é um requisito que tende a aparecer cada vez mais em editais e contratos B2B ao longo de 2027.",
+    "url": "https://startups.com.br/negocios/rodada-de-investimento/jumpad-de-cofundador-do-mercado-bitcoin-capta-us-26m",
+    "posicao": 4,
+    "batch_date": "2026-12-24"
+  },
+  {
     "tag": "Exportação",
     "titulo": "Lula toma posse do 4º mandato com tarifaço dos EUA ainda sem acordo",
     "fonte": "TV SIM Brasil",
@@ -130,49 +174,5 @@
     "url": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
     "posicao": 4,
     "batch_date": "2026-12-21"
-  },
-  {
-    "tag": "Trabalhista",
-    "titulo": "Prazo da 2ª parcela do 13º salário venceu; atraso já gera multa ao empregador",
-    "fonte": "Band",
-    "data": "18 Dez",
-    "resumo": "Como 20 de dezembro caiu num domingo, o pagamento foi antecipado para sexta-feira (18), e quem não depositou já está em atraso.",
-    "conteudo": "O prazo legal para o pagamento da segunda parcela do 13º salário é 20 de dezembro, conforme a Lei nº 4.749/1965, mas como essa data cai num domingo em 2026, sem expediente bancário, o depósito teve de ser antecipado para a sexta-feira anterior, dia 18. Isso significa que, neste domingo, qualquer empresa com empregado CLT que ainda não tenha feito o pagamento já está formalmente em atraso, sujeita a multa administrativa por empregado prejudicado, valor que dobra em caso de reincidência, conforme a Lei nº 7.855/1989.\n\nPara o dono de negócio que esqueceu o prazo ou não fechou o caixa a tempo, a orientação prática é regularizar o depósito o quanto antes — o atraso de poucos dias tende a pesar menos numa eventual fiscalização do que deixar a pendência se arrastar até janeiro, quando a Superintendência Regional do Trabalho pode ser acionada por reclamação de empregado. Vale também checar a convenção coletiva da categoria, já que alguns acordos preveem prazos ou adicionais próprios além da regra geral da CLT, e esse detalhe pode mudar o cálculo da própria multa.",
-    "url": "https://www.band.com.br/economia/empresas-depositam-2a-parcela-do-13-nesta-sexta-atraso-pode-gerar-multa",
-    "posicao": 1,
-    "batch_date": "2026-12-20"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Nova regra fiscal pode cortar 20% dos benefícios tributários a partir de 2027",
-    "fonte": "O Povo",
-    "data": "11 Dez",
-    "resumo": "Emenda Constitucional 143, promulgada pelo Congresso, cria gatilho automático que reduz incentivos fiscais e emendas se a dívida pública continuar subindo.",
-    "conteudo": "O Congresso Nacional promulgou em 11 de dezembro a Emenda Constitucional 143, que cria um gatilho fiscal automático: sempre que for constatado aumento da dívida bruta do governo geral em proporção do PIB, o crescimento real das despesas primárias federais fica limitado a menos de 1,8% ao ano, acionando um corte de 30% em emendas parlamentares, custeio administrativo e fundos partidário e eleitoral, além de uma redução de 20% nos benefícios tributários federais. A regra já vale para a elaboração do Orçamento de 2027, e o ministro da Fazenda, Dario Durigan, afirma que o mecanismo deve render até R$ 1 trilhão em dez anos e estabilizar a dívida pública a partir de 2030 — embora a própria projeção do governo mostre a dívida ainda subindo até lá.\n\nDonos de negócio que operam com algum regime especial ou incentivo fiscal federal — de setores como eventos, cultura, tecnologia ou zonas de livre comércio — devem monitorar de perto o indicador de dívida pública nos próximos relatórios do Tesouro, já que um novo gatilho pode reduzir benefícios dos quais a empresa já depende no planejamento tributário. Quem presta serviço para prefeituras ou projetos sociais financiados por emenda parlamentar também sente o efeito indireto, porque o corte de 30% nesses recursos pode atrasar ou reduzir contratos que dependem desse tipo de verba.",
-    "url": "https://mais.opovo.com.br/jornal/economia/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-render-rs-1-trilhao-em-10-anos.html",
-    "posicao": 2,
-    "batch_date": "2026-12-20"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Imposto sobre CRA empurra captação do agro para a CPR, hoje isenta",
-    "fonte": "NeoFeed",
-    "data": "16 Dez",
-    "resumo": "Com novas emissões de CRA pagando 5% de IR a partir de 2027, CPRs já somam R$ 13,1 bilhões no ano e ultrapassam os certificados de recebíveis do agro.",
-    "conteudo": "Levantamento do NeoFeed com dados da CVM mostra que as Cédulas de Produto Rural (CPR) somaram R$ 13,1 bilhões em ofertas públicas no acumulado de 2026 até 14 de dezembro, superando os R$ 12,4 bilhões captados em Certificados de Recebíveis do Agronegócio (CRA) no mesmo período — uma inversão puxada pela nova tributação que passa a cobrar 5% de Imposto de Renda sobre o rendimento de CRAs, LCAs e LCIs emitidos a partir de 1º de janeiro de 2027, enquanto a CPR segue isenta por uma regra que não muda desde 2006.\n\nA isenção da CPR, porém, só vale para o papel emitido diretamente por produtor rural, cooperativa ou associação; cédulas emitidas por agroindústria, trading ou empresa de insumos não têm o benefício e continuam pagando IOF, então vale checar com o jurídico se o negócio se enquadra antes de trocar de instrumento. Donos de negócio do agro que planejavam captar via CRA, LCA ou LCI em 2027 ganham um motivo concreto para comparar o custo líquido com uma CPR antes de fechar a operação, lembrando que papéis emitidos e integralizados até 31 de dezembro de 2026 ainda mantêm a isenção atual.",
-    "url": "https://neofeed.com.br/negocios/uma-nova-safra-de-titulos-do-agronegocio-mais-simples-e-isentos-de-imposto/",
-    "posicao": 3,
-    "batch_date": "2026-12-20"
-  },
-  {
-    "tag": "Empreendedorismo",
-    "titulo": "PME que pegou crédito para o Natal espera vender mais que a que não pegou",
-    "fonte": "O Hoje",
-    "data": "12 Dez",
-    "resumo": "Pesquisa da Serasa Experian mostra que o otimismo de fim de ano varia conforme a forma como o pequeno negócio se preparou financeiramente para a data.",
-    "conteudo": "Pesquisa da Serasa Experian com 801 pequenas e médias empresas, feita em novembro, mostra que 58,7% das que buscaram crédito para se preparar para o Natal esperam vender mais do que no ano passado, contra apenas 37,4% entre as que usaram só recursos próprios — na base geral dos entrevistados, só 31,3% projetam alta nas vendas, 14,7% esperam estabilidade, 10,7% preveem queda e 43,2% ainda não sabem avaliar o resultado. A CNC, à parte, projeta R$ 103,7 bilhões em vendas de Natal no varejo brasileiro neste ano, alta real de apenas 0,4% sobre 2025.\n\nO dado reforça que buscar uma linha de crédito específica para a data — e não só torcer pela demanda — está associado a uma expectativa mais otimista entre pequenos negócios, mas exige planejamento: analistas apontam que o teste real do fôlego financeiro só vem em janeiro, quando as parcelas desse crédito começam a vencer e dependem do resultado efetivo das vendas de dezembro. Quem ainda não decidiu se recorre a crédito para o caixa final do ano tem até esta semana para fechar a conta, avaliando a capacidade de pagamento antes de qualquer gasto extra com estoque ou equipe temporária.",
-    "url": "https://ohoje.com/2026/12/12/pmes-que-buscaram-credito-estao-mais-otimistas-para-o-natal/",
-    "posicao": 4,
-    "batch_date": "2026-12-20"
   }
 ]
