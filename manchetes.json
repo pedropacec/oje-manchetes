@@ -1,6 +1,50 @@
 [
   {
     "tag": "Política",
+    "titulo": "Lula aprova equipe de Trabuco na Fazenda; posse marcada para 5 de janeiro",
+    "fonte": "CNN Brasil",
+    "data": "23 Dez",
+    "resumo": "Depois de reunião no Palácio da Alvorada, o presidente deu aval final à lista de nomes que o futuro ministro da Fazenda vai levar para o quarto mandato.",
+    "conteudo": "Depois de se reunir com Lula no Palácio da Alvorada nesta quarta-feira (23), o futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, teve aval do presidente para fechar a equipe econômica que assume em 5 de janeiro de 2027, início do quarto mandato petista: Felipe Salto vai para o comando do Tesouro Nacional, Samuel Pessôa assume a Secretaria de Política Econômica, Laura Carvalho fica com a nova Secretaria de Reformas Econômicas e George Santoro — hoje ministro dos Transportes — vai para a Secretaria-Executiva da pasta. Bráulio Borges entra como subsecretário de política econômica, enquanto Robinson Barreirinhas segue na Receita Federal e Anelize Almeida na Procuradoria-Geral da Fazenda Nacional (PGFN).\n\nCom o time fechado e endossado por Lula, cai a principal incerteza que pairava sobre a condução da política fiscal e monetária no próximo ano, o que tende a sustentar o otimismo do mercado com juros e câmbio já visto nos pregões da semana. Para quem empreende, o sinal prático é que o discurso de ajuste fiscal e meta de inflação deve continuar no centro da agenda a partir de janeiro — vale acompanhar os primeiros pronunciamentos da equipe após a posse para calibrar expectativas de Selic e custo de crédito ao fechar contratos e orçamentos de 2027.",
+    "url": "https://cnnbrasil.com.br/economia/money/macroeconomia/trabuco-confirma-samuel-pessoa-george-santoro-e-laura-carvalho-na-fazenda/",
+    "posicao": 1,
+    "batch_date": "2026-12-25"
+  },
+  {
+    "tag": "Juros",
+    "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
+    "fonte": "CNN Brasil",
+    "data": "23 Dez",
+    "resumo": "Prévia da inflação acelerou no mês e levou o indicador a fechar o ano em 5,08%, puxado por alimentos, passagens aéreas e moradia.",
+    "conteudo": "O IBGE divulgou nesta quarta-feira (23) o IPCA-15 de dezembro, com alta de 0,67% no mês — bem acima dos 0,22% registrados em novembro —, levando o acumulado de 2026 a 5,08%, acima do teto de 4,5% da meta de inflação. Alimentação e bebidas, transportes e habitação responderam por cerca de 82% do resultado do mês, com destaque para o salto de 12,47% nas passagens aéreas e de 16,52% no preço do tomate; artigos de residência foi o único dos nove grupos pesquisados a registrar queda, de 0,35%. O IPCA cheio de dezembro, que fecha oficialmente o ano, sai em 12 de janeiro de 2027.\n\nEstourar o teto da meta reduz o espaço para o Banco Central acelerar cortes de juros logo no início de 2027, o que mantém o crédito empresarial caro por mais tempo do que o mercado vinha apostando até a véspera do dado. Donos de negócio que compram insumos ligados a alimentos ou transporte devem revisar os reajustes de preços de janeiro considerando essa pressão, e quem está negociando financiamento ou renovação de linha de crédito ganha um motivo a mais para travar condições antes de uma eventual reprecificação do mercado com a Selic ainda elevada.",
+    "url": "https://cnnbrasil.com.br/economia/money/macroeconomia/ipca-15-previa-da-inflacao-dezembro-2026",
+    "posicao": 2,
+    "batch_date": "2026-12-25"
+  },
+  {
+    "tag": "Crédito",
+    "titulo": "Inadimplência de empresas bate recorde de 9,5 milhões de CNPJs em outubro",
+    "fonte": "Jornal do Comércio",
+    "data": "19 Dez",
+    "resumo": "Levantamento da Serasa mostra alta de 9,5% em 12 meses nas dívidas vencidas, concentradas sobretudo em micro e pequenas empresas de serviços.",
+    "conteudo": "Reportagem publicada em 19 de dezembro mostra que o indicador de inadimplência da Serasa Experian atingiu 9,47 milhões de CNPJs negativados em outubro, alta de 9,5% frente aos 8,65 milhões de outubro de 2025 e de cerca de 1% sobre o mês anterior. As dívidas vencidas somaram R$ 254,2 bilhões, ante R$ 247,8 bilhões em setembro. Micro e pequenas empresas respondem por cerca de 95% do total de negativados, e o setor de serviços lidera entre elas, com 5,14 milhões de CNPJs inadimplentes, seguido pelo comércio, com 2,96 milhões.\n\nPara quem toca um pequeno negócio, o dado serve de termômetro de um ambiente de crédito ainda apertado — e de alerta para o fechamento de caixa de dezembro, mês tradicionalmente pressionado pelo pagamento do 13º salário e por despesas de fim de ano. Vale reforçar a cobrança de clientes atrasados antes da virada do ano, negociar prazos com fornecedores com antecedência e evitar renovar dívida cara justamente no período em que o caixa da própria empresa também fica mais apertado.",
+    "url": "https://www.jornaldocomercio.com/economia/2026/12/1274664-inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-diz-serasa-experian.html",
+    "posicao": 3,
+    "batch_date": "2026-12-25"
+  },
+  {
+    "tag": "Startups",
+    "titulo": "Khal capta R$ 10 milhões para agentes de IA que automatizam atendimento",
+    "fonte": "Brazil Journal",
+    "data": "01 Dez",
+    "resumo": "Rodada seed liderada pela Big Bets financia startup que já processa mais de 3 milhões de interações por mês para clientes como Vivo e Hapvida.",
+    "conteudo": "A Khal, startup brasileira que desenvolve agentes de inteligência artificial para atendimento, vendas e retenção de clientes, captou R$ 10 milhões em rodada seed anunciada em 1º de dezembro, liderada pela gestora Big Bets e com participação da Vivo Ventures, Norte Ventures e Valutia. É a primeira rodada da empresa, que hoje atende seis grandes clientes — entre eles Vivo, Hapvida e Cogna — processando mais de 3 milhões de interações por mês, com a meta de chegar a 40 milhões até o fim de 2027. O dinheiro vai para expansão comercial e para o desenvolvimento de um modelo de IA proprietário.\n\nO caso ilustra um movimento que qualquer dono de negócio já sente na prática: atendimento automatizado por IA deixou de ser diferencial de grande empresa e virou ferramenta disputada por fornecedores que miram também o varejo e os serviços de médio porte. Antes de contratar uma solução do tipo, vale comparar não só o preço mas a integração com os canais que o cliente já usa (WhatsApp, site, call center) e exigir métricas claras de resolução no primeiro contato, para não trocar custo de atendente por retrabalho de cliente insatisfeito.",
+    "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
+    "posicao": 4,
+    "batch_date": "2026-12-25"
+  },
+  {
+    "tag": "Política",
     "titulo": "Trabuco define nomes da equipe econômica e juros futuros já recuam no mercado",
     "fonte": "Money Times",
     "data": "23 Dez",
@@ -130,49 +174,5 @@
     "url": "https://www.opovo.com.br/noticias/economia/2026/11/26/rotativo-do-cartao-banco-podera-reduzir-limite-em-2027.html",
     "posicao": 4,
     "batch_date": "2026-12-22"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Fazenda propõe adiar início da cobrança do novo imposto (CBS/IBS) por 60 dias",
-    "fonte": "Brasil de Fato",
-    "data": "20 Dez",
-    "resumo": "Um dia depois de o STF confirmar 1º de janeiro como início da reforma tributária, a Fazenda recuou e pediu mais dois meses de adaptação para as empresas.",
-    "conteudo": "O Supremo Tribunal Federal confirmou, em 19 de dezembro, por 7 votos a 3, que a cobrança dos novos tributos da reforma tributária — a CBS federal e o IBS subnacional — começa oficialmente em 1º de janeiro de 2027. No dia seguinte, porém, o Ministério da Fazenda propôs ao próprio STF adiar em 60 dias o cronograma de implementação, depois de pressão de entidades do setor produtivo. Pela proposta, janeiro e fevereiro virariam um período extra de testes, e a cobrança efetiva dos novos tributos só começaria em 1º de março de 2027, com PIS, Cofins, ICMS, ISS e IPI valendo até lá.\n\nPara quem empreende, a mudança de calendário significa, na prática, dois meses a mais para ajustar sistema de emissão de nota fiscal, precificação e apuração de créditos tributários antes de operar sob as novas regras — tempo que contabilistas e associações empresariais vinham pedindo havia meses. A proposta, porém, ainda depende de homologação pelo próprio STF, e tributaristas já apontam risco jurídico em esticar por acordo um prazo fixado em lei complementar. Por isso, o mais prudente é seguir se preparando para janeiro e tratar o adiamento como alívio possível, não como certeza.",
-    "url": "https://brasildefato.com.br/2026/12/20/governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economicos",
-    "posicao": 1,
-    "batch_date": "2026-12-21"
-  },
-  {
-    "tag": "Trabalhista",
-    "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027, alta de 7,5%",
-    "fonte": "Brasil de Fato",
-    "data": "18 Dez",
-    "resumo": "Ministério do Planejamento anunciou o novo piso nacional, que vale desde janeiro e deve ser oficializado por decreto antes do Natal.",
-    "conteudo": "O Ministério do Planejamento e Orçamento confirmou nesta sexta-feira, 18 de dezembro, que o salário mínimo de 2027 será de R$ 1.743, aumento de R$ 122 (7,52%) sobre o valor atual de R$ 1.621. O número ficou R$ 2 acima da estimativa de R$ 1.741 que o próprio governo havia enviado ao Congresso em agosto, no projeto de orçamento, por causa da revisão do crescimento do PIB de 2025 — de 2,3% para 2,5% — feita pelo IBGE no início de dezembro. O valor só passa a valer oficialmente com a publicação de um decreto presidencial, que o governo pretende assinar antes do Natal, repetindo o calendário do ano passado, quando o decreto saiu em 23 de dezembro.\n\nPara quem emprega em CLT, o novo piso de R$ 1.743 a partir de janeiro é a referência mínima da folha de pagamento, mas também pesa indiretamente sobre encargos atrelados ao mínimo, como o piso do INSS e de benefícios assistenciais, o que encarece a folha mesmo para quem já paga salários acima do piso. Donos de negócio que estão fechando o orçamento de 2027 agora, em dezembro, já podem usar o R$ 1.743 como base de cálculo — mesmo sem o decreto publicado, dificilmente o valor anunciado pelo Planejamento muda antes de virar norma.",
-    "url": "https://www.brasildefato.com.br/2026/12/18/salario-minimo-sera-de-r-1743-em-2027-com-ganho-real-de-25/",
-    "posicao": 2,
-    "batch_date": "2026-12-21"
-  },
-  {
-    "tag": "MEI",
-    "titulo": "Novo teto do MEI sobe para R$ 110 mil em 2027 e permite 2 funcionários",
-    "fonte": "Fenacon",
-    "data": "21 Out",
-    "resumo": "Lei Complementar 238/2026 já em vigor eleva o limite de faturamento do microempreendedor individual e dobra o número de empregados permitidos.",
-    "conteudo": "A Lei Complementar 238/2026, sancionada em 21 de outubro e já em vigor, eleva o teto de faturamento anual do microempreendedor individual (MEI) de R$ 81 mil para R$ 110 mil a partir do ano-calendário de 2027 — um novo salto, para R$ 140 mil, está previsto só para 2028, condicionado ao orçamento da União. A mesma lei também amplia de 1 para até 2 o número de empregados que o MEI pode contratar com carteira assinada, dobrando a capacidade de contratação formal dentro da categoria.\n\nNa prática, quem está perto do limite atual ganha fôlego para faturar mais sem ser obrigado a migrar para microempresa (ME) logo em janeiro — mudança de regime que traz contabilidade mais complexa e tributação diferente. Já quem precisa de uma segunda pessoa na operação, hoje limitado a um único empregado MEI, pode formalizar essa contratação a partir de 2027 sem trocar de enquadramento, o que também vale para quem hoje emprega informalmente por não poder registrar um segundo funcionário dentro das regras atuais.",
-    "url": "https://fenacon.org.br/noticias/sancionada-lei-que-amplia-limite-de-faturamento-do-mei/",
-    "posicao": 3,
-    "batch_date": "2026-12-21"
-  },
-  {
-    "tag": "Startups",
-    "titulo": "Startups brasileiras de IA batem recorde e captam R$ 3,27 bi em 2026",
-    "fonte": "Startups.com.br",
-    "data": "15 Dez",
-    "resumo": "Mapa IA Brasil, da MSW Capital, mostra captação maior que a soma de 2024 e 2025 e já identifica 282 startups com IA no centro do produto.",
-    "conteudo": "O Mapa IA Brasil, levantamento da gestora MSW Capital atualizado mensalmente, mostra que as startups brasileiras com inteligência artificial no centro do produto captaram R$ 3,27 bilhões em 2026 até 15 de dezembro — mais do que a soma de 2024 e 2025 juntos, quando o setor levantou R$ 1,42 bilhão e R$ 1,43 bilhão, respectivamente. O mapeamento também cresceu: eram 162 startups identificadas na primeira edição, lançada em outubro, 232 na edição de novembro e 282 na mais recente, sinal de que o número de negócios nascendo com IA como produto central — e não só como ferramenta interna — segue aumentando mês a mês.\n\nPara quem empreende fora do eixo de tecnologia, o dado funciona como termômetro de onde o capital de risco brasileiro está concentrando aposta agora, e também como alerta: investidor e cliente corporativo estão cada vez mais dispostos a pagar por solução com IA embarcada, o que eleva a régua de concorrência mesmo para negócios tradicionais que vendem para empresas. Quem pensa em buscar investimento ou crédito em 2027 ganha aí um argumento concreto — mostrar como a IA resolve um problema real do cliente foi justamente o critério que mais atraiu capital dentro do mapeamento da MSW.",
-    "url": "https://startups.com.br/negocios/inteligencia-artificial/startups-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
-    "posicao": 4,
-    "batch_date": "2026-12-21"
   }
 ]
