@@ -1,5 +1,49 @@
 [
   {
+    "tag": "MEI",
+    "titulo": "MEI poderá faturar até R$ 110 mil e ter 2 funcionários a partir de 2027",
+    "fonte": "Jornal Contábil",
+    "data": "27 Dez",
+    "resumo": "Novo teto de faturamento e permissão para contratar até dois funcionários valem a partir de janeiro, com prazo especial de reenquadramento para quem foi excluído da categoria em 2026.",
+    "conteudo": "A partir de 1º de janeiro de 2027, o teto de faturamento anual do MEI sobe de R$ 81 mil para R$ 110 mil, conforme a Lei Complementar 238/2026 e a Resolução CGSN nº 198/2026, que atualizou as regras do Simples Nacional para a categoria. A mesma mudança permite que o microempreendedor individual contrate até dois funcionários — hoje o limite é de apenas um —, cada um recebendo até um salário mínimo ou o piso da categoria. Quem foi desenquadrado do MEI em 2026 por faturar até R$ 97.200 volta automaticamente ao regime em 1º de janeiro, sem precisar pedir nada; já quem faturou entre R$ 97.200,01 e R$ 110 mil tem de solicitar o reenquadramento no Portal do Simples Nacional entre 4 e 29 de janeiro de 2027.\n\nNa prática, o novo teto dá fôlego para quem vinha represado pelo limite antigo sem precisar migrar para microempresa, com toda a burocracia e carga tributária que isso envolve, e a liberação do segundo funcionário permite dividir tarefas sem abrir mão das vantagens do MEI. Quem foi excluído da categoria neste ano e quer voltar deve ficar atento ao calendário de janeiro: perder o prazo do pedido de reenquadramento significa esperar mais tempo para tentar de novo, então vale já separar os documentos e o extrato de faturamento de 2026 para não cair na malha fina do pedido.",
+    "url": "https://jornalcontabil.com.br/noticia/mei-podera-faturar-r-110-mil-em-2027-e-contratar-mais-funcionarios/",
+    "posicao": 1,
+    "batch_date": "2026-12-27"
+  },
+  {
+    "tag": "Tributário",
+    "titulo": "Governo prorroga por 60 dias o imposto de 12% sobre exportação de petróleo",
+    "fonte": "CNN Brasil",
+    "data": "24 Dez",
+    "resumo": "Decisão do Gecex mantém a cobrança sobre petróleo bruto exportado até o fim de fevereiro, para garantir o abastecimento de diesel no início do próximo ano.",
+    "conteudo": "O governo publicou no Diário Oficial da União, em 24 de dezembro, a prorrogação por mais 60 dias da cobrança de 12% sobre a exportação de petróleo bruto, decisão tomada pelo Gecex, comitê executivo da Camex. A medida, criada por medida provisória em março e já renovada diversas vezes ao longo do ano, foi justificada pelo Ministério da Fazenda como forma de manter o abastecimento interno de derivados, sobretudo o diesel, diante de incertezas geopolíticas que ainda afetam a oferta mundial de petróleo. Até novembro, a arrecadação do tributo somava R$ 19,4 bilhões, mesmo após decisão da Justiça Federal que suspendeu a cobrança para parte das empresas do setor em agosto.\n\nPara quem depende de diesel no dia a dia — frotas de entrega, transportadoras, produtores rurais e qualquer negócio com logística própria —, a notícia reduz o risco de um choque de desabastecimento logo no início de 2027, já que o governo optou por manter essa trava em vez de deixar o mercado interno mais exposto às exportações. Por outro lado, a prorrogação sucessiva de um tributo criado como medida emergencial é sinal de que o cenário de petróleo e câmbio segue instável, então vale rever contratos de frete e cotações de combustível com mais frequência do que o habitual nos primeiros meses do ano.",
+    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-imposto-de-exportacao-de-petroleo-por-dois-meses/",
+    "posicao": 2,
+    "batch_date": "2026-12-27"
+  },
+  {
+    "tag": "Crédito",
+    "titulo": "Febraban prevê crédito mais caro e inadimplência maior para empresas em 2027",
+    "fonte": "Istoé Dinheiro",
+    "data": "25 Dez",
+    "resumo": "Pesquisa bancária projeta juros ainda altos e mais calote no crédito para empresas no próximo ano, com taxa média de 25,1% ao ano no crédito livre.",
+    "conteudo": "A Pesquisa Febraban de Economia Bancária, atualizada no fim de dezembro, reduziu a projeção de crescimento do crédito total para 2027 de 7,4% para 7,1%, com corte mais forte no crédito livre, que caiu de 6,4% para 5,7%. Os bancos também elevaram a previsão de inadimplência no crédito livre de 5,9% para 6,3% ao longo do próximo ano, e a mediana das instituições projeta a Selic estável em 13,75% ao ano durante todo o primeiro semestre de 2027, sem alívio rápido nos juros. Em outubro, segundo dado do Banco Central, a taxa média do crédito livre para empresas já estava em 25,1% ao ano.\n\nEsse cenário pesa mais sobre pequenas e médias empresas, que costumam ter menos garantias para oferecer e menos alternativas de financiamento do que companhias grandes, ficando mais expostas a taxas de dois dígitos altos mesmo em linhas básicas de capital de giro. Quem planeja pedir crédito para começar 2027 — seja para repor estoque, seja para investir em equipamento — ganha ao negociar prazos mais longos e buscar linhas direcionadas a micro e pequenas empresas, que tendem a ter custo menor do que o crédito livre, em vez de recorrer ao cheque especial ou ao cartão da empresa como primeira opção.",
+    "url": "https://istoedinheiro.com.br/empresas-2027-credito-caro-consumo-margens",
+    "posicao": 3,
+    "batch_date": "2026-12-27"
+  },
+  {
+    "tag": "Consumo",
+    "titulo": "Confiança do consumidor cai 5,1 pontos em 2026 e acende alerta para 2027",
+    "fonte": "CNN Brasil",
+    "data": "22 Dez",
+    "resumo": "Índice da FGV melhora em dezembro, mas fecha o ano em queda, sinal de consumidor mais cauteloso para o varejo nos primeiros meses de 2027.",
+    "conteudo": "O Índice de Confiança do Consumidor da FGV subiu 0,5 ponto em dezembro ante novembro, fechando em 84 pontos, mas o resultado do mês não apaga a queda de 5,1 pontos acumulada ao longo de 2026 em relação a dezembro de 2025, segundo dados divulgados em 22 de dezembro. O componente que mede a situação atual das famílias recuou 0,8 ponto, para 79,1 pontos, o menor nível desde fevereiro de 2024, enquanto a expectativa sobre a situação financeira futura melhorou 3 pontos. Para a FGV, o ano termina com mais motivos de cautela do que de comemoração, já que parte da renda das famílias segue comprometida com o pagamento de dívidas.\n\nPara quem vende direto ao consumidor final — varejo, serviços, alimentação —, o dado ajuda a calibrar a expectativa de vendas do início de 2027: a melhora de dezembro é um respiro pontual de fim de ano, mas a tendência de fundo é de consumidor mais cauteloso e endividado, não de recuperação sustentada. Vale usar esse cenário para planejar estoque e fluxo de caixa de janeiro e fevereiro com uma margem de segurança maior, em vez de replicar automaticamente o ritmo de vendas de dezembro para os primeiros meses do ano, historicamente mais fracos no varejo.",
+    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/confianca-do-consumidor-cai-51-pontos-no-ano-e-expoe-desafios-para-2027-diz-fgv/",
+    "posicao": 4,
+    "batch_date": "2026-12-27"
+  },
+  {
     "tag": "Trabalhista",
     "titulo": "Salário mínimo de 2027 fica em R$ 1.743 após decreto do governo",
     "fonte": "CNN Brasil",
@@ -130,49 +174,5 @@
     "url": "https://startups.com.br/negocios/rodada-de-investimento/jumpad-de-cofundador-do-mercado-bitcoin-capta-us-26m",
     "posicao": 4,
     "batch_date": "2026-12-24"
-  },
-  {
-    "tag": "Exportação",
-    "titulo": "Lula toma posse do 4º mandato com tarifaço dos EUA ainda sem acordo",
-    "fonte": "TV SIM Brasil",
-    "data": "23 Dez",
-    "resumo": "Sem acordo com Trump, parte das exportações brasileiras segue taxada em até 37,5%, e os EUA já sinalizam sobretaxa extra sobre aviões e açúcar.",
-    "conteudo": "Lula assume o quarto mandato presidencial em 5 de janeiro de 2027 sem ter fechado acordo comercial com os Estados Unidos: a sobretaxa de até 37,5% imposta por Trump neste ano segue incidindo sobre cerca de US$ 6,6 bilhões em exportações brasileiras. O governo americano descumpriu o prazo que havia prometido para apresentar uma proposta de negociação, e o Brasil já pediu à Organização Mundial do Comércio a abertura de um painel contra o tarifaço. Para piorar o cenário, o Representante Comercial dos EUA (USTR) sinalizou sobretaxas extras sobre aviões prontos — o que atinge diretamente a Embraer — e sobre o açúcar, possivelmente já a partir de janeiro.\n\nPara quem exporta para os Estados Unidos, isso significa fechar 2026 sem data para o fim da tarifa extra e sem sinal de trégua no início de 2027, o que pede repasse de custo no contrato ou busca ativa por mercados alternativos — movimento que o próprio governo já reforça ao aproximar Brasil, México e Canadá em acordos de cooperação comercial. Donos de negócio que dependem de insumos ou peças importadas dos EUA também devem acompanhar de perto a resposta americana, já que uma nova escalada tarifária tende a pressionar ainda mais o câmbio e o custo de reposição de estoque logo no primeiro trimestre de 2027.",
-    "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/22/lula-assume-4-mandato-tarifa-37-5-dos-eua-sem-reuniao-trump",
-    "posicao": 1,
-    "batch_date": "2026-12-23"
-  },
-  {
-    "tag": "Indústria",
-    "titulo": "Confiança da indústria sobe a 42,2 pontos, mas segue pessimista há 2 anos",
-    "fonte": "Agência Brasil",
-    "data": "23 Dez",
-    "resumo": "Índice da CNI melhora em dezembro, mas fica abaixo da linha de confiança pelo 24º mês seguido.",
-    "conteudo": "O Índice de Confiança do Empresário Industrial (ICEI), calculado pela CNI, subiu de 40,2 para 42,2 pontos em dezembro, segundo pesquisa feita entre 1º e 8 de dezembro com 1.121 indústrias de todo o país. Apesar da melhora mensal, o indicador segue abaixo dos 50 pontos — linha que separa otimismo de pessimismo — pelo 24º mês consecutivo, e os empresários se declaram pessimistas em 27 dos 29 setores pesquisados. Juros altos, custo de produção elevado e incerteza econômica aparecem como as principais razões citadas pelos próprios industriais.\n\nNa prática, o dado mostra que, mesmo com a leve melhora, o empresário industrial não está disposto a investir pesado nem a contratar em massa no início de 2027 — o que vale tanto para quem fornece para grandes indústrias quanto para quem compete com elas por mão de obra e crédito. Donos de negócio que dependem de encomendas industriais podem usar esse pessimismo como argumento concreto para negociar prazos de pagamento mais realistas com clientes maiores, em vez de comprometer capital de giro apostando numa retomada rápida da demanda.",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-    "posicao": 2,
-    "batch_date": "2026-12-23"
-  },
-  {
-    "tag": "Empreendedorismo",
-    "titulo": "Sebrae projeta recorde de 5,4 milhões de novas empresas abertas em 2026",
-    "fonte": "Brasil 247",
-    "data": "23 Dez",
-    "resumo": "Presidente do Sebrae credita o avanço a programas de crédito com aval que já somam R$ 18 bilhões em 4 anos.",
-    "conteudo": "O presidente do Sebrae, Décio Lima, afirmou nesta semana que o Brasil deve fechar 2026 com 5,4 milhões de novos empreendimentos formalizados, novo recorde da série histórica acompanhada pela entidade. Segundo ele, pequenos negócios já receberam mais de R$ 18 bilhões em crédito com aval do Sebrae nos últimos quatro anos, viabilizados por fundos garantidores como o Fampe, em parceria com bancos e cooperativas de crédito.\n\nPara quem está formalizando um negócio ou esbarra na falta de garantia ao pedir empréstimo num banco, o recado prático é buscar as linhas com aval do Fampe antes de desistir do crédito: o fundo cobre parte do risco da operação e tende a destravar propostas que seriam recusadas sem ele. O recorde de aberturas também funciona como alerta de concorrência — quem já opera em setores como alimentação, beleza e serviços deve se preparar para disputar cliente de forma mais acirrada em 2027.",
-    "url": "https://www.brasil247.com/empreender/decio-lima-preve-avanco-dos-pequenos-negocios-em-2027-com-novo-teto-do-mei/",
-    "posicao": 3,
-    "batch_date": "2026-12-23"
-  },
-  {
-    "tag": "Varejo",
-    "titulo": "Natal 2026 deve movimentar R$ 103,7 bi, mas contratação temporária cai",
-    "fonte": "E-Commerce Brasil",
-    "data": "23 Dez",
-    "resumo": "CNC projeta alta real de só 0,4% nas vendas e a menor taxa de efetivação de temporários em 7 anos.",
-    "conteudo": "A Confederação Nacional do Comércio (CNC) projeta R$ 103,7 bilhões em vendas no varejo neste Natal, alta real de apenas 0,4% sobre 2025. O vestuário deve puxar o resultado, com R$ 36,3 bilhões (35% do total), mas a entidade estima só 103,3 mil vagas temporárias abertas para a data — ante 104,8 mil no ano passado — e projeta taxa de efetivação de 3,2%, a menor em sete anos. A cesta de produtos mais procurados no período também ficou cerca de 7,1% mais cara que em 2025.\n\nNa prática, o varejo volta a crescer, mas no ritmo mais fraco dos últimos anos e com menos disposição das grandes redes de reter mão de obra temporária — o que libera, logo em janeiro, gente já treinada em vendas e atendimento para pequenos negócios que normalmente têm dificuldade de contratar nessa época. Lojistas que dependem do crédito do consumidor para fechar vendas de fim de ano também devem calibrar o estoque com cautela, já que o crescimento do setor segue limitado pelos juros altos e pelo endividamento das famílias.",
-    "url": "https://www.ecommercebrasil.com.br/noticias/vendas-natal-2026-varejo-cnc",
-    "posicao": 4,
-    "batch_date": "2026-12-23"
   }
 ]
