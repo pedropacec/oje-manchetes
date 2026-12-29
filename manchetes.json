@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Tributário",
+    "titulo": "Lei sancionada cria Cide-Digital de 5% e eleva CSLL dos bancos para 25%",
+    "fonte": "Teletime",
+    "data": "16 Dez",
+    "resumo": "Sem vetos, nova lei taxa grandes plataformas digitais e aumenta o imposto sobre o lucro dos bancos, com cobranças começando em 2027.",
+    "conteudo": "O governo sancionou, em 16 de dezembro, a Lei 15.588/2026, resultado do PL 6.155/2026 aprovado pelo Congresso dentro do pacote de ajuste fiscal. A sanção, feita sem vetos pelo vice-presidente Geraldo Alckmin na condição de presidente em exercício, criou a Cide-Digital, contribuição de 5% sobre a receita de grandes plataformas digitais com publicidade, intermediação e exploração de dados, que passa a valer a partir de abril de 2027. A mesma lei eleva de 20% para 25% a alíquota da CSLL cobrada dos bancos.\n\nPara quem empreende, o efeito prático tende a chegar por dois caminhos: empresas que anunciam em redes como Google e Meta podem sentir repasse do novo tributo no custo da publicidade paga a partir do ano que vem, e tomadores de crédito bancário podem ver esse aumento de imposto embutido em spreads e tarifas, já que os bancos costumam repassar custo tributário extra ao cliente final. Vale revisar com antecedência o orçamento de marketing digital e comparar linhas de crédito de bancos tradicionais com cooperativas e fintechs, que não entram na nova alíquota de CSLL.",
+    "url": "https://teletime.com.br/16/12/2026/governo-sanciona-cide-digital/",
+    "posicao": 1,
+    "batch_date": "2026-12-29"
+  },
+  {
+    "tag": "Juros",
+    "titulo": "Focus reduz PIB de 2027 pela 10ª semana seguida e eleva projeção de inflação",
+    "fonte": "Correio Braziliense",
+    "data": "21 Dez",
+    "resumo": "Boletim do Banco Central mostra mercado mais pessimista com o crescimento e mais cauteloso com os juros para o próximo ano.",
+    "conteudo": "O Boletim Focus divulgado em 21 de dezembro pelo Banco Central, com dados coletados até 18/12, reduziu pela décima semana seguida a projeção de crescimento do PIB em 2027, de 0,70% para 0,60%. No mesmo levantamento, a mediana das projeções de inflação para 2027 subiu de 5,32% para 5,38%, acima do teto da meta, enquanto a estimativa da Selic para o fim do próximo ano recuou de 13% para 12,75% e a do dólar médio subiu de R$ 5,50 para R$ 5,55. O próximo encontro do Copom está marcado para 26 e 27 de janeiro de 2027.\n\nNa prática, o mercado financeiro está projetando um 2027 com economia crescendo pouco, inflação mais alta e juros caindo bem devagar — uma combinação que mantém o crédito caro e a demanda fraca batendo na porta de quem vende bens e serviços. Quem depende de insumo importado ganha um motivo a mais para travar câmbio ou renegociar contratos em reais diante da alta na projeção do dólar, e vale montar o orçamento de vendas de 2027 com um cenário mais conservador do que o fechamento de 2026.",
+    "url": "https://www.correiobraziliense.com.br/economia/2026/12/amp/7557626-mercado-eleva-projecao-da-inflacao-de-2027-e-reduz-pib-pela-10-semana-seguida.html",
+    "posicao": 2,
+    "batch_date": "2026-12-29"
+  },
+  {
+    "tag": "Pagamentos",
+    "titulo": "Novas regras de crédito no Pix dão ao lojista opção de receber à vista",
+    "fonte": "Letsmoney",
+    "data": "26 Out",
+    "resumo": "Resoluções do Banco Central passam a permitir que o comerciante repasse o crédito concedido ao cliente a uma instituição financeira e receba o valor na hora.",
+    "conteudo": "O Banco Central publicou em 26 de outubro as Resoluções BCB 601, 602 e 603, que regulamentam o crédito oferecido dentro do Pix. Para o comerciante que hoje financia o cliente por conta própria — o chamado fiado via Pix —, a mudança central é poder optar por repassar esse crédito a uma instituição financeira parceira e receber o valor da venda à vista, em vez de assumir sozinho o risco de inadimplência. Já as proteções voltadas ao consumidor, como simulação obrigatória do impacto da parcela no orçamento mensal e alerta quando a dívida atingir 40% da capacidade de pagamento, só entram em vigor a partir de julho de 2027.\n\nPara quem vende a prazo informalmente — do pequeno varejo a prestadores de serviço —, a regra abre uma alternativa de fluxo de caixa: trocar o risco de levar calote pelo recebimento imediato, mediante uma taxa cobrada pela instituição que assume o crédito. Vale já simular, junto ao banco ou à fintech que oferece esse repasse, se o custo da operação compensa frente à margem do produto ou serviço vendido, e organizar os sistemas de cobrança antes de a regulação completa valer para o consumidor em julho do ano que vem.",
+    "url": "https://www.letsmoney.com.br/noticias/bc-credito-pix-autorizacao-previa-2027/",
+    "posicao": 3,
+    "batch_date": "2026-12-29"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "Sellera.AI capta R$ 18 milhões para expandir vendas com IA a médias empresas",
+    "fonte": "Startupi",
+    "data": "24 Dez",
+    "resumo": "Aporte de family office vai acelerar plataforma de inteligência artificial voltada a empresas com faturamento de até R$ 500 milhões.",
+    "conteudo": "A Sellera.AI, plataforma de inteligência artificial voltada a vendas, anunciou em 24 de dezembro um aporte de R$ 18 milhões feito por um family office, destinado a acelerar a operação comercial e o desenvolvimento da tecnologia. A empresa mira empresas com faturamento anual de até R$ 500 milhões e promete cuidar de todo o funil de vendas, da geração de leads à conversão, usando IA para personalizar abordagem e estratégia. O CEO José Paulo Emsenhuber projeta cerca de R$ 7 milhões de receita no primeiro ano após o aporte, com potencial de superar essa marca.\n\nO caso confirma uma tendência que já aparece em outras rodadas do fim de 2026: fornecedores de IA para vendas estão mirando cada vez mais empresas de porte médio, não só gigantes, com promessa de automatizar prospecção e negociação. Antes de contratar esse tipo de ferramenta, vale pedir ao fornecedor números concretos de conversão e taxa de acerto em clientes do mesmo setor e porte, e negociar um piloto de poucos meses antes de assinar contrato anual — já que parte dessas startups ainda está testando o modelo com os primeiros clientes.",
+    "url": "https://startupi.com.br/sellera-ai-aporta-18-milhoes/",
+    "posicao": 4,
+    "batch_date": "2026-12-29"
+  },
+  {
     "tag": "Orçamento",
     "titulo": "Congresso aprova Orçamento de 2027 com R$ 7,5 tri em despesas e recorde de emendas",
     "fonte": "Brasil61",
@@ -130,49 +174,5 @@
     "url": "https://www.baguete.com.br/noticias/startups-de-ia-captam-r-3-27-bilhoes-em-2026",
     "posicao": 4,
     "batch_date": "2026-12-26"
-  },
-  {
-    "tag": "Política",
-    "titulo": "Lula aprova equipe de Trabuco na Fazenda; posse marcada para 5 de janeiro",
-    "fonte": "CNN Brasil",
-    "data": "23 Dez",
-    "resumo": "Depois de reunião no Palácio da Alvorada, o presidente deu aval final à lista de nomes que o futuro ministro da Fazenda vai levar para o quarto mandato.",
-    "conteudo": "Depois de se reunir com Lula no Palácio da Alvorada nesta quarta-feira (23), o futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, teve aval do presidente para fechar a equipe econômica que assume em 5 de janeiro de 2027, início do quarto mandato petista: Felipe Salto vai para o comando do Tesouro Nacional, Samuel Pessôa assume a Secretaria de Política Econômica, Laura Carvalho fica com a nova Secretaria de Reformas Econômicas e George Santoro — hoje ministro dos Transportes — vai para a Secretaria-Executiva da pasta. Bráulio Borges entra como subsecretário de política econômica, enquanto Robinson Barreirinhas segue na Receita Federal e Anelize Almeida na Procuradoria-Geral da Fazenda Nacional (PGFN).\n\nCom o time fechado e endossado por Lula, cai a principal incerteza que pairava sobre a condução da política fiscal e monetária no próximo ano, o que tende a sustentar o otimismo do mercado com juros e câmbio já visto nos pregões da semana. Para quem empreende, o sinal prático é que o discurso de ajuste fiscal e meta de inflação deve continuar no centro da agenda a partir de janeiro — vale acompanhar os primeiros pronunciamentos da equipe após a posse para calibrar expectativas de Selic e custo de crédito ao fechar contratos e orçamentos de 2027.",
-    "url": "https://cnnbrasil.com.br/economia/money/macroeconomia/trabuco-confirma-samuel-pessoa-george-santoro-e-laura-carvalho-na-fazenda/",
-    "posicao": 1,
-    "batch_date": "2026-12-25"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
-    "fonte": "CNN Brasil",
-    "data": "23 Dez",
-    "resumo": "Prévia da inflação acelerou no mês e levou o indicador a fechar o ano em 5,08%, puxado por alimentos, passagens aéreas e moradia.",
-    "conteudo": "O IBGE divulgou nesta quarta-feira (23) o IPCA-15 de dezembro, com alta de 0,67% no mês — bem acima dos 0,22% registrados em novembro —, levando o acumulado de 2026 a 5,08%, acima do teto de 4,5% da meta de inflação. Alimentação e bebidas, transportes e habitação responderam por cerca de 82% do resultado do mês, com destaque para o salto de 12,47% nas passagens aéreas e de 16,52% no preço do tomate; artigos de residência foi o único dos nove grupos pesquisados a registrar queda, de 0,35%. O IPCA cheio de dezembro, que fecha oficialmente o ano, sai em 12 de janeiro de 2027.\n\nEstourar o teto da meta reduz o espaço para o Banco Central acelerar cortes de juros logo no início de 2027, o que mantém o crédito empresarial caro por mais tempo do que o mercado vinha apostando até a véspera do dado. Donos de negócio que compram insumos ligados a alimentos ou transporte devem revisar os reajustes de preços de janeiro considerando essa pressão, e quem está negociando financiamento ou renovação de linha de crédito ganha um motivo a mais para travar condições antes de uma eventual reprecificação do mercado com a Selic ainda elevada.",
-    "url": "https://cnnbrasil.com.br/economia/money/macroeconomia/ipca-15-previa-da-inflacao-dezembro-2026",
-    "posicao": 2,
-    "batch_date": "2026-12-25"
-  },
-  {
-    "tag": "Crédito",
-    "titulo": "Inadimplência de empresas bate recorde de 9,5 milhões de CNPJs em outubro",
-    "fonte": "Jornal do Comércio",
-    "data": "19 Dez",
-    "resumo": "Levantamento da Serasa mostra alta de 9,5% em 12 meses nas dívidas vencidas, concentradas sobretudo em micro e pequenas empresas de serviços.",
-    "conteudo": "Reportagem publicada em 19 de dezembro mostra que o indicador de inadimplência da Serasa Experian atingiu 9,47 milhões de CNPJs negativados em outubro, alta de 9,5% frente aos 8,65 milhões de outubro de 2025 e de cerca de 1% sobre o mês anterior. As dívidas vencidas somaram R$ 254,2 bilhões, ante R$ 247,8 bilhões em setembro. Micro e pequenas empresas respondem por cerca de 95% do total de negativados, e o setor de serviços lidera entre elas, com 5,14 milhões de CNPJs inadimplentes, seguido pelo comércio, com 2,96 milhões.\n\nPara quem toca um pequeno negócio, o dado serve de termômetro de um ambiente de crédito ainda apertado — e de alerta para o fechamento de caixa de dezembro, mês tradicionalmente pressionado pelo pagamento do 13º salário e por despesas de fim de ano. Vale reforçar a cobrança de clientes atrasados antes da virada do ano, negociar prazos com fornecedores com antecedência e evitar renovar dívida cara justamente no período em que o caixa da própria empresa também fica mais apertado.",
-    "url": "https://www.jornaldocomercio.com/economia/2026/12/1274664-inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-diz-serasa-experian.html",
-    "posicao": 3,
-    "batch_date": "2026-12-25"
-  },
-  {
-    "tag": "Startups",
-    "titulo": "Khal capta R$ 10 milhões para agentes de IA que automatizam atendimento",
-    "fonte": "Brazil Journal",
-    "data": "01 Dez",
-    "resumo": "Rodada seed liderada pela Big Bets financia startup que já processa mais de 3 milhões de interações por mês para clientes como Vivo e Hapvida.",
-    "conteudo": "A Khal, startup brasileira que desenvolve agentes de inteligência artificial para atendimento, vendas e retenção de clientes, captou R$ 10 milhões em rodada seed anunciada em 1º de dezembro, liderada pela gestora Big Bets e com participação da Vivo Ventures, Norte Ventures e Valutia. É a primeira rodada da empresa, que hoje atende seis grandes clientes — entre eles Vivo, Hapvida e Cogna — processando mais de 3 milhões de interações por mês, com a meta de chegar a 40 milhões até o fim de 2027. O dinheiro vai para expansão comercial e para o desenvolvimento de um modelo de IA proprietário.\n\nO caso ilustra um movimento que qualquer dono de negócio já sente na prática: atendimento automatizado por IA deixou de ser diferencial de grande empresa e virou ferramenta disputada por fornecedores que miram também o varejo e os serviços de médio porte. Antes de contratar uma solução do tipo, vale comparar não só o preço mas a integração com os canais que o cliente já usa (WhatsApp, site, call center) e exigir métricas claras de resolução no primeiro contato, para não trocar custo de atendente por retrabalho de cliente insatisfeito.",
-    "url": "https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai",
-    "posicao": 4,
-    "batch_date": "2026-12-25"
   }
 ]
