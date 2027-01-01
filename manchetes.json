@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Tributário",
+    "titulo": "STF adia início da cobrança de CBS e IBS para 1º de março",
+    "fonte": "CNN Brasil",
+    "data": "01 Jan",
+    "resumo": "Acordo homologado por Toffoli dá mais dois meses de prazo para empresas se adaptarem à reforma tributária.",
+    "conteudo": "O ministro Dias Toffoli, do STF, homologou em dezembro um acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, mantendo até lá as regras atuais de PIS/Cofins e IPI. Toffoli classificou a prorrogação como \"excepcional, única e improrrogável\" e definiu 2027 como um ano de adaptação operacional, em que o fisco deve priorizar orientação em vez de autuação imediata — decisão negociada entre o governo e confederações empresariais que ainda depende de referendo do plenário e deve custar até R$ 11,3 bilhões em arrecadação perdida pela União.\n\nPara quem empreende, os dois meses extras são tempo de ajuste, não de dispensa: os tributos continuam devidos, só a data de início da cobrança plena muda. Donos de negócio que ainda não adaptaram sistemas de emissão de nota fiscal e apuração ao novo modelo devem aproveitar a folga para testar processos antes de março, já que o cronograma de implementação total da reforma até 2033 segue mantido.",
+    "url": "https://www.cnnbrasil.com.br/noticias/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/",
+    "posicao": 1,
+    "batch_date": "2027-01-01"
+  },
+  {
+    "tag": "Trabalhista",
+    "titulo": "Novo salário mínimo de R$ 1.743 passa a valer a partir de hoje",
+    "fonte": "CNN Brasil",
+    "data": "01 Jan",
+    "resumo": "Reajuste de cerca de 7,5% eleva o piso nacional e pressiona a folha de pagamento de pequenas empresas logo na largada de 2027.",
+    "conteudo": "Passa a valer nesta sexta-feira (1º) o novo salário mínimo de R$ 1.743, fixado por decreto assinado por Lula em dezembro. O valor representa alta de R$ 122 ante os R$ 1.621 de 2026 — reajuste nominal de cerca de 7,5%, dos quais 2,5 pontos percentuais são ganho real, o teto permitido pela regra de valorização do mínimo em vigor desde 2025. O piso diário passa a ser R$ 58,10 e o valor-hora, R$ 8,30.\n\nO novo mínimo reajusta automaticamente benefícios do INSS, BPC e seguro-desemprego, além da contribuição mensal do MEI, e serve de referência para pisos salariais de diversas categorias. Donos de pequenos negócios que pagam perto do piso já sentem o impacto na folha a partir da competência de janeiro — o salário de dezembro, pago agora em janeiro, ainda segue a regra antiga —, o que reforça a necessidade de revisar o orçamento de custos trabalhistas logo no início do ano.",
+    "url": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/",
+    "posicao": 2,
+    "batch_date": "2027-01-01"
+  },
+  {
+    "tag": "Juros",
+    "titulo": "Copom define calendário de 2027 com Selic ainda sob pressão para cair",
+    "fonte": "InvestNews",
+    "data": "01 Jan",
+    "resumo": "Banco Central fixa oito reuniões no ano, a primeira em 27 de janeiro; mercado já precifica início de cortes de juros no primeiro trimestre.",
+    "conteudo": "O Banco Central divulgou o calendário de 2027 do Copom, com oito reuniões ao longo do ano — a primeira decisão sobre a Selic sai em 27 de janeiro, seguida por encontros em março, abril, junho, agosto, setembro e outubro. O Copom encerrou 2026 com a Selic em 15% ao ano e sinalizou possível início de cortes já nos primeiros encontros de 2027; o Boletim Focus mais recente trazia a mediana das projeções para o fim do ano caindo de 13,00% para 12,75%.\n\nCom juros ainda no patamar mais alto em quase duas décadas, o custo do crédito para capital de giro e financiamento de equipamentos segue pesado no início do ano — mas a perspectiva de cortes graduais ao longo de 2027 é um sinal para empresários planejarem renegociação de dívidas e novos investimentos conforme as primeiras decisões do Copom, a partir de 27 de janeiro, confirmem ou não o começo do ciclo de queda.",
+    "url": "https://investnews.com.br/economia/calendario-do-copom-2027-selic-juros/",
+    "posicao": 3,
+    "batch_date": "2027-01-01"
+  },
+  {
+    "tag": "Capital",
+    "titulo": "MEI e Simples Nacional têm novo prazo e novas regras em 2027",
+    "fonte": "Agência Sebrae",
+    "data": "01 Jan",
+    "resumo": "Empresas do Simples precisam decidir até setembro como vão recolher IBS e CBS, enquanto o MEI ganha novas regras de enquadramento no ano.",
+    "conteudo": "A partir de 2027, micro e pequenas empresas do Simples Nacional passam a conviver com a opção de recolher IBS e CBS dentro da guia unificada ou migrar para o regime regular desses tributos — decisão que, segundo orientação do Sebrae, precisa ser tomada até setembro, com efeito sobre a tributação de todo o primeiro semestre do ano seguinte caso não seja feita a tempo. Para o MEI, entram em vigor mudanças nas regras de reenquadramento e no limite de faturamento, com pedidos de adequação já podendo ser feitos pelo Portal do Simples Nacional neste início de ano.\n\nQuem toca um pequeno negócio ou um MEI não deve deixar para depois a conta de qual regime tributário compensa mais: a escolha errada pode significar pagar mais imposto por todo o primeiro semestre, sem possibilidade de correção no meio do caminho. Vale revisar o enquadramento com o contador logo nas primeiras semanas do ano, aproveitando também a folga de prazo aberta pelo adiamento da cobrança plena de CBS e IBS para março.",
+    "url": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
+    "posicao": 4,
+    "batch_date": "2027-01-01"
+  },
+  {
     "tag": "Trabalhista",
     "titulo": "Fim da escala 6x1 arrasta custo de mão de obra e exige ação já em 2027",
     "fonte": "Contábeis",
@@ -130,49 +174,5 @@
     "url": "https://startupi.com.br/sellera-ai-aporta-18-milhoes/",
     "posicao": 4,
     "batch_date": "2026-12-29"
-  },
-  {
-    "tag": "Orçamento",
-    "titulo": "Congresso aprova Orçamento de 2027 com R$ 7,5 tri em despesas e recorde de emendas",
-    "fonte": "Brasil61",
-    "data": "19 Dez",
-    "resumo": "Texto da LOA 2027 segue para sanção presidencial com superávit acima da meta fiscal e R$ 68,7 bilhões em emendas parlamentares.",
-    "conteudo": "O Congresso Nacional aprovou, em 17 de dezembro, os projetos da LDO e da LOA de 2027 (PLN 24/2026), com despesas previstas de R$ 7,5 trilhões. O superávit projetado ficou em R$ 108,5 bilhões, acima da meta fiscal de R$ 73,2 bilhões, e o texto trouxe um recorde de R$ 68,7 bilhões em emendas parlamentares. Agora a peça orçamentária segue para sanção do Executivo, que pode manter, ajustar ou vetar trechos antes de o orçamento valer oficialmente a partir de janeiro.\n\nPara quem empreende, o tamanho do orçamento e o volume recorde de emendas indicam onde o dinheiro público vai circular em 2027 — de obras e serviços contratados por prefeituras a programas de crédito e compras governamentais que passam por fornecedores locais. Ao mesmo tempo, um superávit acima da meta sinaliza menos espaço para novos incentivos fiscais ou socorro a setores específicos ao longo do ano, então negócios que dependem de desoneração ou de repasse via emenda devem acompanhar de perto os vetos da sanção presidencial nas próximas semanas.",
-    "url": "https://brasil61.com/n/congresso-aprova-orcamento-de-2027-com-despesas-de-r-7-5-trilhoes-e-salario-minimo-estimado-em-r-1-743-bras2617656",
-    "posicao": 1,
-    "batch_date": "2026-12-28"
-  },
-  {
-    "tag": "Startups",
-    "titulo": "Startups de IA no Brasil captam R$ 3,27 bi em 2026, mais que os dois anos anteriores somados",
-    "fonte": "Baguete",
-    "data": "22 Dez",
-    "resumo": "Levantamento da MSW Capital mapeou 282 startups e 45 gestoras de venture capital ativas no setor de inteligência artificial no país.",
-    "conteudo": "O Mapa IA Brasil, produzido pela gestora MSW Capital com dados até 15 de dezembro, mostra que startups brasileiras de inteligência artificial captaram R$ 3,27 bilhões em 2026 — volume maior do que a soma captada em 2024 e 2025. O levantamento identificou 282 startups do setor e a presença de 45 gestoras de venture capital fazendo aportes nessas empresas ao longo do ano, num movimento que destoa da retração observada no mercado geral de capital de risco no período.\n\nNa prática, o dado mostra que, mesmo com investidores mais seletivos, soluções de IA aplicadas a vendas, atendimento, operações e gestão continuam conseguindo dinheiro com mais facilidade do que outras categorias de startup. Para quem toca um pequeno ou médio negócio, isso tende a significar mais ferramentas de IA chegando ao mercado nos próximos meses — muitas pensadas justamente para PMEs —, o que vale a pena observar na hora de escolher fornecedores de tecnologia para automatizar tarefas em 2027.",
-    "url": "https://www.baguete.com.br/noticias/startups-de-ia-captam-r-3-27-bilhoes-em-2026",
-    "posicao": 2,
-    "batch_date": "2026-12-28"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Reforma tributária: empresas têm até 31/12 para fechar inventário e travar crédito de transição",
-    "fonte": "Contábeis",
-    "data": "28 Dez",
-    "resumo": "Com CBS e IBS valendo a partir de 1º de janeiro, o prazo para levantar o estoque de abertura e apurar o crédito presumido de transição termina nesta quinta-feira.",
-    "conteudo": "A partir de 1º de janeiro de 2027, a CBS e o IBS passam a conviver com os tributos atuais dentro da reforma tributária, e duas obrigações têm prazo fechado em 31 de dezembro de 2026: o inventário do estoque de abertura e a apuração do crédito presumido de transição, que servem de base para o aproveitamento de créditos nos novos tributos. A partir da virada do ano também entra em vigor a nota de antecipação de cinco dias, pela qual a CBS precisa ser recolhida antes mesmo da entrega da mercadoria ao cliente em determinadas operações.\n\nQuem tem estoque parado — do pequeno varejo à distribuição — precisa fechar a contagem física e contábil ainda esta semana, porque um inventário malfeito ou atrasado pode significar perda de crédito tributário logo na largada do novo sistema, em 2027. Vale o alerta também para quem usa nota de antecipação em vendas a prazo ou por encomenda: o caixa da empresa passa a sentir o recolhimento do imposto antes de receber do cliente, então ajustar o fluxo de caixa para esse novo timing já em janeiro evita aperto nos primeiros meses do ano.",
-    "url": "https://www.contabeis.com.br/noticias/77039/reforma-tributaria-10-regras-que-exigem-ajustes-imediatos-nas-empresas/",
-    "posicao": 3,
-    "batch_date": "2026-12-28"
-  },
-  {
-    "tag": "Varejo",
-    "titulo": "CNC projeta R$ 103,7 bi em vendas de Natal, mas alta real fica em apenas 0,4%",
-    "fonte": "Viva",
-    "data": "24 Dez",
-    "resumo": "Faturamento nominal do período deve bater recorde puxado por preços, enquanto o volume real de vendas avança pouco e o tíquete médio do e-commerce recua.",
-    "conteudo": "A Confederação Nacional do Comércio (CNC) estimou que o Natal de 2026 deve movimentar R$ 103,7 bilhões no comércio brasileiro, com alta real de apenas 0,4% sobre o ano anterior — ou seja, praticamente todo o crescimento em reais vem de preços mais altos, não de mais produtos vendidos. O comércio eletrônico deve faturar R$ 33,34 bilhões na data, avanço de 24,3%, mas com queda no valor médio do tíquete, e as contratações temporárias somaram 103,3 mil vagas no período.\n\nPara quem vende no varejo, o recado é que encher a loja de gente não necessariamente significa vender mais volume: o cliente está comprando, só que de forma mais fracionada e sensível a preço, o que pressiona margem se o aumento de custo for repassado sem controle. A forte migração para o digital, com tíquete menor, também reforça que 2027 tende a exigir mais eficiência logística e de frete do que aposta em preço cheio — e vale já decidir agora quantos dos temporários contratados no fim do ano valem a pena manter diante desse ritmo de vendas mais fraco.",
-    "url": "https://viva.com.br/dinheiro/comercio-deve-movimentar-r-1037-bilhoes-neste-natal-estima-cnc.html",
-    "posicao": 4,
-    "batch_date": "2026-12-28"
   }
 ]
