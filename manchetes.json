@@ -1,5 +1,49 @@
 [
   {
+    "tag": "Crédito",
+    "titulo": "MP que renegocia dívida de MEI com desconto de 90% aguarda sanção de Lula",
+    "fonte": "CNN Brasil",
+    "data": "17 Dez",
+    "resumo": "Câmara aprova Desenrola Brasil 3.0 incluindo microempreendedores individuais; texto segue para sanção presidencial.",
+    "conteudo": "A Câmara dos Deputados concluiu, na madrugada de 17 de dezembro, a votação da Medida Provisória 1.393/2026, que recria o programa Desenrola Brasil e, pela primeira vez, inclui os microempreendedores individuais (MEI) entre os beneficiados pela renegociação de dívidas bancárias. Pelo texto, a União vai comprar carteiras de dívidas em atraso dos bancos em leilões com deságio mínimo de 90%, repassando integralmente esse desconto ao devedor; o programa pode movimentar até R$ 15 bilhões, com os primeiros leilões previstos para janeiro de 2027. A MP aguarda agora a sanção do presidente Lula.\n\nPara o MEI inadimplente, a expectativa é quitar dívidas de cartão, cheque especial ou empréstimo por uma fração do valor original, sem precisar negociar diretamente com o gerente do banco — o desconto já sai definido no leilão. Quem toca um pequeno negócio e está com o nome sujo, travando o acesso a crédito novo, faz bem em acompanhar a sanção e o calendário dos leilões de janeiro para se inscrever assim que a plataforma abrir, já que o desconto de 90% tende a reduzir muito mais a dívida do que qualquer negociação feita por conta própria.",
+    "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/",
+    "posicao": 1,
+    "batch_date": "2027-01-02"
+  },
+  {
+    "tag": "Emprego",
+    "titulo": "Brasil fecha 12,7 mil vagas formais em novembro, 1º saldo negativo do ano",
+    "fonte": "Folha de Pernambuco",
+    "data": "30 Dez",
+    "resumo": "Dados do Novo Caged mostram desaceleração da contratação no fim de 2026, mesmo com o saldo do ano ainda positivo.",
+    "conteudo": "O Novo Caged, divulgado pelo Ministério do Trabalho e Emprego em 30 de dezembro, mostrou que o Brasil fechou 12.751 vagas formais com carteira assinada em novembro — primeiro resultado negativo do ano, puxado por demissões na construção civil, na indústria e no agro, com 1.922.509 desligamentos contra 1.909.758 admissões. Ainda assim, o saldo acumulado de janeiro a novembro ficou positivo em 1.248.384 vagas, volume 34,3% menor que o do mesmo período de 2025 e o pior resultado para o intervalo desde a pandemia, em 2020.\n\nA desaceleração reforça o que Selic ainda elevada e crédito caro já vinham sinalizando: empresas estão mais cautelosas para contratar no fim do ciclo. Para quem lidera um pequeno ou médio negócio, o dado funciona como termômetro — vale revisar o plano de contratações do primeiro trimestre de 2027 com expectativa de demanda mais fraca e folha mais enxuta, e acompanhar se a queda de novembro foi pontual, ligada ao fim de obras e safras, ou já indica o início de um ciclo mais fraco de geração de empregos.",
+    "url": "https://www.folhape.com.br/economia/brasil-perde-127-mil-empregos-formais-em-novembro/532237/",
+    "posicao": 2,
+    "batch_date": "2027-01-02"
+  },
+  {
+    "tag": "Inflação",
+    "titulo": "Prévia da inflação fecha 2026 em 5,08%, acima do teto da meta",
+    "fonte": "Agência Brasil",
+    "data": "23 Dez",
+    "resumo": "IPCA-15 de dezembro subiu 0,67%, puxado por alimentos, e deixa a inflação do ano fora da margem tolerada pelo Banco Central.",
+    "conteudo": "O IBGE divulgou em 23 de dezembro o IPCA-15, prévia da inflação oficial, com alta de 0,67% em dezembro, levando o acumulado em 12 meses a 5,08% — acima do teto de 4,5% tolerado pela meta de inflação do Banco Central. Alimentos e bebidas foram o principal motor da alta, com avanço de 1,34% no mês e impacto de 0,3 ponto percentual no índice geral, somados à pressão dos combustíveis. O resultado fechado de dezembro e do ano, apurado pelo IPCA cheio, só sai em 12 de janeiro de 2027.\n\nUma inflação de alimentos rodando acima de 8% no ano pressiona direto o caixa de quem vende para o consumidor final, de restaurantes a pequenos mercados, com o cliente cada vez mais seletivo na hora de gastar. Para quem toca um negócio que depende de insumo alimentício ou de energia, vale repassar reajustes de forma gradual nos primeiros meses de 2027 e ficar atento ao número oficial de 12 de janeiro, que deve confirmar mais um ano de inflação fora da meta e manter pressão sobre o Copom para não acelerar os cortes de Selic.",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "posicao": 3,
+    "batch_date": "2027-01-02"
+  },
+  {
+    "tag": "Startups",
+    "titulo": "Mottu vira unicórnio brasileiro após aporte de US$ 125 milhões liderado pela Uber",
+    "fonte": "Bloomberg Línea",
+    "data": "08 Dez",
+    "resumo": "Locadora de motos para entregadores e motoristas de app passa a valer US$ 1,2 bilhão e fecha parceria comercial com a Uber.",
+    "conteudo": "A Mottu, locadora de motocicletas voltada a entregadores e motoristas de aplicativo, anunciou em 8 de dezembro uma rodada de US$ 125 milhões liderada pela Uber, com participação da Baillie Gifford e da Valor Capital Group, que elevou sua avaliação a US$ 1,2 bilhão e a tornou o mais novo unicórnio brasileiro. Além do aporte, as empresas fecharam um acordo comercial que dá a motoristas e entregadores da Uber acesso facilitado à frota de cerca de 250 mil motos da Mottu, com preço de aluguel preferencial e cashback. A empresa diz ter lucro líquido desde 2024 e já atende o iFood desde 2025.\n\nO caso mostra investidor internacional disposto a apostar em negócios que resolvem um problema concreto do brasileiro — o custo de ter moto própria para trabalhar em apps —, e não só em tecnologia pura. Para quem empreende na economia de entregas e mobilidade, vale observar essa parceria entre startup e plataforma grande como modelo: em vez de competir, a Mottu virou fornecedora de ativos para a própria Uber, caminho que pequenos negócios de locação, manutenção ou suporte a entregadores também podem tentar replicar com players maiores do setor.",
+    "url": "https://www.bloomberglinea.com.br/startups/uber-lidera-aporte-de-us-125-milhoes-na-mottu-com-valuation-de-us-12-bilhao/",
+    "posicao": 4,
+    "batch_date": "2027-01-02"
+  },
+  {
     "tag": "Tributário",
     "titulo": "STF adia início da cobrança de CBS e IBS para 1º de março",
     "fonte": "CNN Brasil",
@@ -130,49 +174,5 @@
     "url": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/ifriend-anuncia-rodada-de-r-59-milhoes-para-acelerar-ia-e-entrada-na-china_234770.html",
     "posicao": 4,
     "batch_date": "2026-12-30"
-  },
-  {
-    "tag": "Tributário",
-    "titulo": "Lei sancionada cria Cide-Digital de 5% e eleva CSLL dos bancos para 25%",
-    "fonte": "Teletime",
-    "data": "16 Dez",
-    "resumo": "Sem vetos, nova lei taxa grandes plataformas digitais e aumenta o imposto sobre o lucro dos bancos, com cobranças começando em 2027.",
-    "conteudo": "O governo sancionou, em 16 de dezembro, a Lei 15.588/2026, resultado do PL 6.155/2026 aprovado pelo Congresso dentro do pacote de ajuste fiscal. A sanção, feita sem vetos pelo vice-presidente Geraldo Alckmin na condição de presidente em exercício, criou a Cide-Digital, contribuição de 5% sobre a receita de grandes plataformas digitais com publicidade, intermediação e exploração de dados, que passa a valer a partir de abril de 2027. A mesma lei eleva de 20% para 25% a alíquota da CSLL cobrada dos bancos.\n\nPara quem empreende, o efeito prático tende a chegar por dois caminhos: empresas que anunciam em redes como Google e Meta podem sentir repasse do novo tributo no custo da publicidade paga a partir do ano que vem, e tomadores de crédito bancário podem ver esse aumento de imposto embutido em spreads e tarifas, já que os bancos costumam repassar custo tributário extra ao cliente final. Vale revisar com antecedência o orçamento de marketing digital e comparar linhas de crédito de bancos tradicionais com cooperativas e fintechs, que não entram na nova alíquota de CSLL.",
-    "url": "https://teletime.com.br/16/12/2026/governo-sanciona-cide-digital/",
-    "posicao": 1,
-    "batch_date": "2026-12-29"
-  },
-  {
-    "tag": "Juros",
-    "titulo": "Focus reduz PIB de 2027 pela 10ª semana seguida e eleva projeção de inflação",
-    "fonte": "Correio Braziliense",
-    "data": "21 Dez",
-    "resumo": "Boletim do Banco Central mostra mercado mais pessimista com o crescimento e mais cauteloso com os juros para o próximo ano.",
-    "conteudo": "O Boletim Focus divulgado em 21 de dezembro pelo Banco Central, com dados coletados até 18/12, reduziu pela décima semana seguida a projeção de crescimento do PIB em 2027, de 0,70% para 0,60%. No mesmo levantamento, a mediana das projeções de inflação para 2027 subiu de 5,32% para 5,38%, acima do teto da meta, enquanto a estimativa da Selic para o fim do próximo ano recuou de 13% para 12,75% e a do dólar médio subiu de R$ 5,50 para R$ 5,55. O próximo encontro do Copom está marcado para 26 e 27 de janeiro de 2027.\n\nNa prática, o mercado financeiro está projetando um 2027 com economia crescendo pouco, inflação mais alta e juros caindo bem devagar — uma combinação que mantém o crédito caro e a demanda fraca batendo na porta de quem vende bens e serviços. Quem depende de insumo importado ganha um motivo a mais para travar câmbio ou renegociar contratos em reais diante da alta na projeção do dólar, e vale montar o orçamento de vendas de 2027 com um cenário mais conservador do que o fechamento de 2026.",
-    "url": "https://www.correiobraziliense.com.br/economia/2026/12/amp/7557626-mercado-eleva-projecao-da-inflacao-de-2027-e-reduz-pib-pela-10-semana-seguida.html",
-    "posicao": 2,
-    "batch_date": "2026-12-29"
-  },
-  {
-    "tag": "Pagamentos",
-    "titulo": "Novas regras de crédito no Pix dão ao lojista opção de receber à vista",
-    "fonte": "Letsmoney",
-    "data": "26 Out",
-    "resumo": "Resoluções do Banco Central passam a permitir que o comerciante repasse o crédito concedido ao cliente a uma instituição financeira e receba o valor na hora.",
-    "conteudo": "O Banco Central publicou em 26 de outubro as Resoluções BCB 601, 602 e 603, que regulamentam o crédito oferecido dentro do Pix. Para o comerciante que hoje financia o cliente por conta própria — o chamado fiado via Pix —, a mudança central é poder optar por repassar esse crédito a uma instituição financeira parceira e receber o valor da venda à vista, em vez de assumir sozinho o risco de inadimplência. Já as proteções voltadas ao consumidor, como simulação obrigatória do impacto da parcela no orçamento mensal e alerta quando a dívida atingir 40% da capacidade de pagamento, só entram em vigor a partir de julho de 2027.\n\nPara quem vende a prazo informalmente — do pequeno varejo a prestadores de serviço —, a regra abre uma alternativa de fluxo de caixa: trocar o risco de levar calote pelo recebimento imediato, mediante uma taxa cobrada pela instituição que assume o crédito. Vale já simular, junto ao banco ou à fintech que oferece esse repasse, se o custo da operação compensa frente à margem do produto ou serviço vendido, e organizar os sistemas de cobrança antes de a regulação completa valer para o consumidor em julho do ano que vem.",
-    "url": "https://www.letsmoney.com.br/noticias/bc-credito-pix-autorizacao-previa-2027/",
-    "posicao": 3,
-    "batch_date": "2026-12-29"
-  },
-  {
-    "tag": "Capital",
-    "titulo": "Sellera.AI capta R$ 18 milhões para expandir vendas com IA a médias empresas",
-    "fonte": "Startupi",
-    "data": "24 Dez",
-    "resumo": "Aporte de family office vai acelerar plataforma de inteligência artificial voltada a empresas com faturamento de até R$ 500 milhões.",
-    "conteudo": "A Sellera.AI, plataforma de inteligência artificial voltada a vendas, anunciou em 24 de dezembro um aporte de R$ 18 milhões feito por um family office, destinado a acelerar a operação comercial e o desenvolvimento da tecnologia. A empresa mira empresas com faturamento anual de até R$ 500 milhões e promete cuidar de todo o funil de vendas, da geração de leads à conversão, usando IA para personalizar abordagem e estratégia. O CEO José Paulo Emsenhuber projeta cerca de R$ 7 milhões de receita no primeiro ano após o aporte, com potencial de superar essa marca.\n\nO caso confirma uma tendência que já aparece em outras rodadas do fim de 2026: fornecedores de IA para vendas estão mirando cada vez mais empresas de porte médio, não só gigantes, com promessa de automatizar prospecção e negociação. Antes de contratar esse tipo de ferramenta, vale pedir ao fornecedor números concretos de conversão e taxa de acerto em clientes do mesmo setor e porte, e negociar um piloto de poucos meses antes de assinar contrato anual — já que parte dessas startups ainda está testando o modelo com os primeiros clientes.",
-    "url": "https://startupi.com.br/sellera-ai-aporta-18-milhoes/",
-    "posicao": 4,
-    "batch_date": "2026-12-29"
   }
 ]
